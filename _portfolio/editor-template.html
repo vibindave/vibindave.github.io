@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Portfolio editor · Vibin Dave D</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#111937;background:#f5f7ff}main{margin:auto;padding:0 5% 70px;max-width:1100px}header,.bar,.tools,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:32px 0 12px}h1,h2,h3,p{margin:0}h1{letter-spacing:-.06em;font-size:1.85rem}h2{font-size:1.34rem;letter-spacing:-.04em}p{color:#505d78;margin:8px 0 12px}button,.button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #c9d1e6;border-radius:10px;padding:10px 14px}button,.button{font-weight:570;line-height:1.3;min-height:43px;cursor:pointer;text-decoration:none;display:inline-grid;place-items:center}button:hover,.button:hover{border-color:#374bef}button:disabled{opacity:.48;cursor:default}.primary,button[aria-pressed=true]{background:#3e50ea;border-color:#3e50ea;color:white}a{color:#3245d9}nav{position:sticky;top:0;background:#f5f7ff;padding:16px 0;z-index:1}nav button,.tools button{font-size:.925rem}label{font-weight:610;font-size:.91rem;min-width:0}input,textarea,select{display:block;width:100%;margin-top:6px;font-size:1rem;font-weight:400}textarea{resize:vertical}input[type=file]{padding:7px;font-size:.89rem}article{margin:15px 0;border:1px solid #dce3f3;border-radius:15px;background:white;padding:23px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.wide{grid-column:1/-1}.tools{justify-content:flex-end;margin-top:18px}.bar{justify-content:space-between;margin-top:15px}#message{font-weight:570;color:#1b5c52;font-size:.945rem;min-height:1.45em}dialog{width:96vw;height:94dvh;padding:0;border:0;border-radius:16px}dialog::backdrop{background:#11193777}dialog .bar{margin:8px 14px}iframe{width:100%;height:calc(100% - 64px);border:0;background:#fff;display:block;margin:auto}#frame.mobile{width:min(390px,100%)}.hint{background:#e7edff;padding:14px 16px;border-radius:12px}#savebar{background:#fff;border-top:1px solid #dce3f3;position:sticky;bottom:0;padding:13px;border-radius:15px 15px 0 0;box-shadow:0 -7px 25px #12246f06}
+@media(max-width:690px){.fields{grid-template-columns:1fr}nav{flex-wrap:nowrap;overflow:auto;gap:7px}nav button{white-space:nowrap}article{padding:16px}.bar{gap:6px}#savebar{justify-content:space-between}button,.button{font-size:.925rem;padding:10px 12px}}
+</style>
+<main>
+<header><h1>Portfolio editor</h1><div class="tools"><button id="open">Load index.html</button><input hidden style="display:none" type="file" id="load" accept=".html,.json"></div></header>
+<p>Edit your profile, add work or reorder projects. The first role supplies the company line. The résumé updates from these fields.</p>
+<p class="hint">Your edits stay in this browser. Download <b>index.html</b> and replace that one file at the root of <a href="https://github.com/vibindave/vibindave.github.io/upload/main" target="_blank" rel="noopener">your GitHub repository</a> to publish. Only people with repository write access can publish.</p>
+<div id="restore" hidden><button id="restoreButton">Restore local draft</button> <button id="discard">Discard draft</button></div>
+<nav aria-label="Editor tabs"></nav>
+<div class="bar"><h2 id="title"></h2><button id="add">Add item</button></div>
+<div id="rows"></div>
+<div class="bar" id="savebar"><button id="preview">Preview</button><span id="message" role="status"></span><button class="primary" id="save">Download index.html</button></div>
+<p>On a computer, keep the editor alongside the <b>vdd</b> folder for a styled preview. Load your latest index.html before starting new edits offline.</p>
+</main>
+<dialog><div class="bar"><button id="screen">Phone width</button><button id="done">Close preview</button></div><iframe sandbox="allow-scripts allow-downloads allow-popups" title="Portfolio preview" id="frame"></iframe></dialog>
+<script id="base" type="application/json">__BASE__</script>
+<script>
+__RENDER__
+const $=s=>document.querySelector(s),base=JSON.parse($('#base').textContent);
+let data=structuredClone(base),active='profile',dirty=false;
+const sectionNames={profile:'Profile',expertise:'Expertise',projects:'Projects',positions:'Roles',credentials:'Credentials',awards:'Awards',links:'Links'};
+const fieldNames={headline:'Headline, first line',specialism:'Headline, second line',intro:'Introduction',photo:'Portrait file or HTTPS URL',personal:'About, second paragraph',educationDates:'Education dates',contact:'Contact invitation',skills:'Skills, separated by commas',brief:'Card description',kind:'Project category',image:'Illustration or image URL',tech:'Tools, separated by commas',url:'Link URL',link:'Credential URL',action:'Project type',details:'Additional résumé details',text:'Description'};
+const images=['layers','cloud','policy','task','bus','code','photo','guard'];
+const key='vdd-portfolio-draft-v1';
+function note(s){$('#message').textContent=s}
+function change(){
+ dirty=true;
+ try{localStorage.setItem(key,JSON.stringify(data));note('Draft saved locally')}catch{note('Download to save changes')}
+}
+function create(name,text){let el=document.createElement(name);if(text!==undefined)el.textContent=text;return el}
+function button(label,fn,disabled=false){const b=create('button',label);b.onclick=fn;b.disabled=disabled;return b}
+function option(menu,value,text){const o=create('option',text);o.value=value;menu.append(o)}
+function field(row,k){
+ const label=create('label',fieldNames[k]||k.slice(0,1).toUpperCase()+k.slice(1));
+ const long=['intro','personal','about','chip','contact','text','details','brief','description'].includes(k);
+ const el=create(long?'textarea':k==='action'?'select':'input');
+ if(long){label.className='wide';el.rows=Math.max(3,Math.ceil(row[k].length/85)+1)}
+ if(k==='action'){option(el,'details','Project details');option(el,'demo','Interactive property demo')}
+ if(['url','link','website','linkedin','github'].includes(k))el.placeholder='https://…';
+ if(k==='icon'||k==='image'){
+  const l=create('datalist');l.id='choices'+Math.random().toString(36).slice(2);
+  images.forEach(s=>option(l,s,s));el.setAttribute('list',l.id);label.append(l);
+ }
+ el.value=row[k];el.oninput=()=>{row[k]=el.value;change()};label.append(el);
+ if(['photo','image','icon'].includes(k)){
+  const upload=create('input');upload.type='file';upload.accept="image/png,image/jpeg,image/webp";upload.setAttribute('aria-label','Embed an image below 1 MB');
+  upload.onchange=()=>{let f=upload.files[0];if(!f)return;if(f.size>1048576||!['image/png','image/jpeg','image/webp'].includes(f.type)){note('Use a JPG, PNG or WebP under 1 MB');return}const r=new FileReader();r.onload=()=>{row[k]=el.value=r.result;change()};r.readAsDataURL(f)};
+  label.append(upload);
+ }
+ return label;
+}
+function panel(focusIndex=null){
+ const rows=$('#rows');rows.replaceChildren();
+ const profile=active==='profile',items=profile?[data.profile]:data[active];
+ $('#title').textContent=sectionNames[active];$('#add').hidden=profile;
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.tab===active);
+ items.forEach((item,i)=>{
+  const card=create('article'),heading=create('h3',item.title||item.name||item.role||'New item'),box=create('div');box.className='fields';card.append(heading,box);
+  for(const k of Object.keys(profile?base.profile:base[active][0]))box.append(field(item,k));
+  const move=j=>{[items[i],items[j]]=[items[j],items[i]];change();panel(j)};
+  if(!profile){
+   const bar=create('div');bar.className='tools';bar.append(button('Move up',()=>move(i-1),!i),button('Move down',()=>move(i+1),i===items.length-1),
+   button('Remove',()=>{if(confirm('Remove this item from the local draft?')){items.splice(i,1);change();panel()}},items.length<2));card.append(bar)
+  }
+  rows.append(card);
+ });
+ if(focusIndex!==null){const el=rows.children[focusIndex];el.scrollIntoView({block:'center'});el.querySelector('input,textarea').focus({preventScroll:true})}
+}
+Object.entries(sectionNames).forEach(([k,v])=>{const b=button(v,()=>{active=k;panel();window.scrollTo(0,0)});b.dataset.tab=k;$('nav').append(b)});
+$('#add').onclick=()=>{
+ const row=Object.fromEntries(Object.keys(base[active][0]).map(k=>[k,'']));
+ if(active==='projects')Object.assign(row,{kind:'Full stack',action:'details',image:'code'});
+ if(active==='expertise')row.icon='layers';
+ data[active].push(row);change();panel(data[active].length-1)
+};
+function valid(obj){
+ const check=(item,model)=>item&&Object.keys(model).every(k=>typeof item[k]==='string');
+ return obj&&check(obj.profile,base.profile)&&Object.keys(base).filter(k=>k!=='profile').every(k=>Array.isArray(obj[k])&&obj[k].length&&obj[k].every(r=>check(r,base[k][0])));
+}
+function loadHTML(t){
+ const m=t.match(/<script type="application\/json" id="portfolio-data">([\s\S]*?)<\/script>/);
+ const parsed=JSON.parse(m?m[1]:t);
+ if(!valid(parsed))throw Error('Invalid portfolio');
+ data=parsed;panel();
+}
+$('#open').onclick=()=>$('#load').click();
+$('#load').onchange=async e=>{
+ if(!e.target.files.length)return;
+ try{loadHTML(await e.target.files[0].text());change();note('Portfolio loaded')}catch{note('Choose an exported portfolio file')}
+ e.target.value='';
+};
+function exportPage(){
+ const a=data.profile;
+ if(!a.name.trim()||!a.email.includes('@')){note('Check your name and email');return}
+ if(data.projects.filter(p=>p.action==='demo').length>1){note('Choose only one live demo');return}
+ const req={profile:'name',expertise:'title',projects:'title',positions:'role',credentials:'name',awards:'name',links:'name'};
+ for(const k of Object.keys(req)){
+  const rows=k==='profile'?[a]:data[k];
+  if(rows.some(item=>!item[req[k]].trim())){note('Fill the missing title in '+sectionNames[k]);return}
+  for(const row of rows)for(const field of ['website','link','url','github','linkedin']){
+   if(row[field]&&!/^https:\/\//i.test(row[field])){note('Use an HTTPS link in '+sectionNames[k]);return}
+  }
+ }
+ return render(data);
+}
+$('#preview').onclick=()=>{const html=exportPage();if(!html)return;$('#frame').srcdoc=html;$('dialog').showModal()};
+$('#done').onclick=()=>$('dialog').close();
+$('#screen').onclick=()=>{$('#screen').textContent=$('#frame').classList.toggle('mobile')?'Full width':'Phone width'};
+$('#save').onclick=()=>{const html=exportPage();if(!html)return;const a=create('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);note('File ready for GitHub')};
+try{const draft=localStorage.getItem(key);if(draft){$('#restore').hidden=false;$('#restoreButton').onclick=()=>{loadHTML(draft);dirty=true;$('#restore').hidden=true;note('Draft restored')};$('#discard').onclick=()=>{localStorage.removeItem(key);$('#restore').hidden=true}}}catch{}
+panel();
+if(location.protocol.startsWith('http'))fetch('index.html',{cache:'no-store'}).then(r=>r.text()).then(t=>{if(!dirty){loadHTML(t);note('Loaded current site')}}).catch(()=>note('Using bundled copy'));
+</script></html>

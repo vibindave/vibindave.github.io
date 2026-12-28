@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Portfolio editor · Vibin Dave D</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#111937;background:#f5f7ff}main{margin:auto;padding:0 5% 70px;max-width:1100px}header,.bar,.tools,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:32px 0 12px}h1,h2,h3,p{margin:0}h1{letter-spacing:-.06em;font-size:1.85rem}h2{font-size:1.34rem;letter-spacing:-.04em}p{color:#505d78;margin:8px 0 12px}button,.button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #c9d1e6;border-radius:10px;padding:10px 14px}button,.button{font-weight:570;line-height:1.3;min-height:43px;cursor:pointer;text-decoration:none;display:inline-grid;place-items:center}button:hover,.button:hover{border-color:#374bef}button:disabled{opacity:.48;cursor:default}.primary,button[aria-pressed=true]{background:#3e50ea;border-color:#3e50ea;color:white}a{color:#3245d9}nav{position:sticky;top:0;background:#f5f7ff;padding:16px 0;z-index:1}nav button,.tools button{font-size:.925rem}label{font-weight:610;font-size:.91rem;min-width:0}input,textarea,select{display:block;width:100%;margin-top:6px;font-size:1rem;font-weight:400}textarea{resize:vertical}input[type=file]{padding:7px;font-size:.89rem}article{margin:15px 0;border:1px solid #dce3f3;border-radius:15px;background:white;padding:23px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.wide{grid-column:1/-1}.tools{justify-content:flex-end;margin-top:18px}.bar{justify-content:space-between;margin-top:15px}#message{font-weight:570;color:#1b5c52;font-size:.945rem;min-height:1.45em}dialog{width:96vw;height:94dvh;padding:0;border:0;border-radius:16px}dialog::backdrop{background:#11193777}dialog .bar{margin:8px 14px}iframe{width:100%;height:calc(100% - 64px);border:0;background:#fff;display:block;margin:auto}#frame.mobile{width:min(390px,100%)}.hint{background:#e7edff;padding:14px 16px;border-radius:12px}#savebar{background:#fff;border-top:1px solid #dce3f3;position:sticky;bottom:0;padding:13px;border-radius:15px 15px 0 0;box-shadow:0 -7px 25px #12246f06}
+@media(max-width:690px){.fields{grid-template-columns:1fr}nav{flex-wrap:nowrap;overflow:auto;gap:7px}nav button{white-space:nowrap}article{padding:16px}.bar{gap:6px}#savebar{justify-content:space-between}button,.button{font-size:.925rem;padding:10px 12px}}
+</style>
+<main>
+<header><h1>Portfolio editor</h1><div class="tools"><button id="open">Load index.html</button><input hidden style="display:none" type="file" id="load" accept=".html,.json"></div></header>
+<p>Edit your profile, add work or reorder projects. The first role supplies the company line. The résumé updates from these fields.</p>
+<p class="hint">Your edits stay in this browser. Download <b>index.html</b> and replace that one file at the root of <a href="https://github.com/vibindave/vibindave.github.io/upload/main" target="_blank" rel="noopener">your GitHub repository</a> to publish. Only people with repository write access can publish.</p>
+<div id="restore" hidden><button id="restoreButton">Restore local draft</button> <button id="discard">Discard draft</button></div>
+<nav aria-label="Editor tabs"></nav>
+<div class="bar"><h2 id="title"></h2><button id="add">Add item</button></div>
+<div id="rows"></div>
+<div class="bar" id="savebar"><button id="preview">Preview</button><span id="message" role="status"></span><button class="primary" id="save">Download index.html</button></div>
+<p>On a computer, keep the editor alongside the <b>vdd</b> folder for a styled preview. Load your latest index.html before starting new edits offline.</p>
+</main>
+<dialog><div class="bar"><button id="screen">Phone width</button><button id="done">Close preview</button></div><iframe sandbox="allow-scripts allow-downloads allow-popups" title="Portfolio preview" id="frame"></iframe></dialog>
+<script id="base" type="application/json">{"profile":{"name":"Vibin Dave D","headline":"Duck Creek","specialism":"Policy Specialist","intro":"I’m a full-stack developer at Capgemini. I build commercial insurance software, from rating rules and policy forms to the .NET APIs behind them.","location":"Bengaluru, India","email":"vibindave@gmail.com","photo":"vdd/vibin.webp","linkedin":"https://www.linkedin.com/in/vibin-dave-d/","github":"https://github.com/crazy-corp","about":"I started in electrical engineering, connecting RFID readers to a web app so people could track a bus. These days I’m usually following a piece of policy data from an Express 3 screen through a business rule to a rating worksheet or form.","personal":"I like teaching the things that took me a while to understand. I built an XSLT course for my team and share lessons online. Away from code, I write short stories and poems for Tales of Life.","school":"National Institute of Technology Andhra Pradesh","degree":"B.Tech in Electrical and Electronics Engineering","educationDates":"2018 – 2022","languages":"English, Malayalam, Tamil, Hindi","contact":"Looking for a Duck Creek Policy specialist who can also work across the stack? I’d love to hear what your team is building.","website":"https://vibindave.github.io/"},"expertise":[{"title":"Duck Creek Policy","icon":"layers","text":"I configure rating, worksheets, forms, rules and workflows for General Liability, Commercial Auto, Property and Crime.","skills":"Express 3, Theme Maker, XSLT, Server Requests, Express Events"},{"title":"Full-stack development","icon":"code","text":"I build APIs in .NET and connect business logic to the screens people use. I also create tools to simplify repetitive development work.","skills":"C#, .NET Web API, Angular, SQL, SCSS, Python, Django"},{"title":"AI, cloud & automation","icon":"cloud","text":"My side projects range from evaluating tasks with language models to bringing live data from connected devices into web apps.","skills":"Azure, AWS, Google Cloud, Docker, Gemini, Keras"}],"positions":[{"role":"Associate Consultant","company":"Capgemini","from":"Oct 2023","to":"Present","location":"Bengaluru","text":"I configure Duck Creek Policy for General Liability, Commercial Auto, Property and Crime. My work spans rating worksheets, forms, workflows, server requests and XSLT.","details":"I build .NET APIs and developer tools and customize Express 3 screens with Theme Maker, events and SCSS. I also designed and taught my team’s XSLT course."},{"role":"Senior Software Engineer","company":"Capgemini","from":"Feb 2023","to":"Nov 2023","location":"Bengaluru","text":"Received Capgemini’s Innovation Award in the ASP.NET and Duck Creek domain in September 2023.","details":""},{"role":"Senior Analyst / Software Engineer","company":"Capgemini","from":"Sep 2022","to":"Feb 2023","location":"Bhubaneswar · Remote","text":"Joined Capgemini after completing my engineering degree at NIT Andhra Pradesh.","details":""}],"awards":[{"name":"Innovation Award","issuer":"Capgemini","date":"Sep 2023"},{"name":"GEM Award · Client Value Creator","issuer":"Capgemini","date":"Aug 2024"},{"name":"WOW Award · Talent Magnet","issuer":"Capgemini","date":"Dec 2024"}],"credentials":[{"name":"Duck Creek Policy Configurator 2024","issuer":"Duck Creek","date":"Aug 2024","link":"https://duckcreek.sumtotal.host/OpenBadges/api/v1/assertionpage/66cdb9f13d6cfabe0c65967f"},{"name":"Duck Creek Fundamentals 2024","issuer":"Duck Creek","date":"Aug 2024","link":"https://duckcreek.sumtotal.host/OpenBadges/api/v1/assertionpage/652fa83e7c6c1738ccb612e4"},{"name":"Machine Learning with Python (Honors)","issuer":"IBM","date":"Mar 2024","link":"https://www.coursera.org/account/accomplishments/records/7YKJBVLGRAJN"},{"name":"Introduction to Deep Learning & Neural Networks with Keras","issuer":"IBM","date":"Mar 2024","link":"https://www.coursera.org/account/accomplishments/records/SZ4D2CGEFG97"},{"name":"Cloud Computing · Silver, Top 2%","issuer":"NPTEL","date":"","link":""},{"name":"Salesforce Certified AI Associate","issuer":"Salesforce","date":"","link":""}],"projects":[{"title":"Policy change simulator","kind":"Insurance","image":"policy","brief":"See how a midterm change in insured property value affects premium, review rules and forms.","description":"This interactive example uses a fictional commercial property policy. Change the insured value and effective date to see the premium adjustment, follow the numbers through a rating worksheet and inspect a sample XML request.","tech":"Rating, Workflow rules, XML","url":"","action":"demo"},{"title":"Task priority analyzer","kind":"AI","image":"task","brief":"Turns a free-form task description into a structured assessment of priority, complexity and missing detail.","description":"A short task description can sound urgent while still leaving the work unclear. I used Gemini 1.5 Flash through Google AI Studio to assess priority, complexity and completeness independently. I defined the model’s behavior in a semantic kernel and used JSON Schema to give downstream tools a consistent response shape.","tech":"Gemini, Google AI Studio, JSON Schema","url":"","action":"details"},{"title":"Bus tracking with LoRa","kind":"Full stack","image":"bus","brief":"Connects RFID bus-stop readers to a Django dashboard using low-power radio and cloud APIs.","description":"A bus stop reads an RFID tag as a bus passes. An STM32 node transmits the identifier to a gateway over LoRa and receives an acknowledgement. I connected these events to a Django web app where riders can look up stops and schedules. I used Bootstrap for the interface and deployed on AWS and Azure.","tech":"Django, LoRa, RFID, AWS","url":"https://github.com/crazy-corp/BUS_TRACKING_SYSTEM_WEB_APPLICATION_DJANGO","action":"details"},{"title":"XSLT lessons","kind":"Insurance","image":"code","brief":"A collection of nine XSLT examples that take learners from XML templates to a styled profile.","description":"I designed and delivered an XSLT course for colleagues. My public examples give learners small transformations to inspect and run. The final lesson turns structured XML into a formatted HTML profile, a useful way to see how a data change can affect the output.","tech":"XML, XSLT, HTML","url":"https://github.com/crazy-corp/XSLT-Beginner-to-Advanced","action":"details"},{"title":"Image optimization dashboard","kind":"Full stack","image":"photo","brief":"Resizes large uploads and converts them to WebP in batches before they reach a website.","description":"I built a Django dashboard for galleries with oversized images. The tool applies a width limit, preserves aspect ratio with Lanczos resampling and writes WebP versions. I packaged the application in Docker for deployment on Google Cloud.","tech":"Python, Django, Docker, GCP","url":"https://github.com/crazy-corp/OPTIMIZE","action":"details"},{"title":"AI content moderation","kind":"AI","image":"guard","brief":"Checks text and images for unsafe content before a social post is published.","description":"I connected Azure AI Content Safety’s image and text analysis APIs to a publishing workflow. Treating text and images as separate inputs makes it possible to flag an unsafe part of a post before it reaches readers.","tech":"Azure AI Content Safety, REST APIs","url":"","action":"details"}],"links":[{"name":"Tales of Life","url":"https://vibindave.github.io/TalesOfLife/"},{"name":"Udemy","url":"https://www.udemy.com/user/vibin-dave-d/"},{"name":"HackerRank","url":"https://www.hackerrank.com/profile/crazycorp007"}]}</script>
+<script>
+function render(data){
+ const {profile:p,positions,expertise,awards,credentials,projects,links}=data;
+ const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+ const url=u=>/^https:\/\//i.test(u)?esc(u):'#';
+ const img=u=>/^(?:https:\/\/|vdd\/|data:image\/(webp|jpeg|png);base64,)/i.test(u)?esc(u):'vdd/vibin.webp';
+ const json=o=>JSON.stringify(o,null,2).replaceAll('<','\\u003c');
+ const email='mailto:'+encodeURIComponent(p.email).replace('%40','@');
+ const icons={
+  mail:'<rect x="2.5" y="4.7" width="19" height="14.6" rx="2.5"/><path d="m3 6 9 7 9-7"/>',
+  linkedin:'<path stroke="none" fill="currentColor" d="M20.45 1.8H3.55c-.96 0-1.75.77-1.75 1.72v16.96c0 .95.79 1.72 1.75 1.72h16.9c.96 0 1.75-.77 1.75-1.72V3.52c0-.95-.79-1.72-1.75-1.72ZM7.8 19.23H4.72V9.48H7.8zM6.26 8.14a1.78 1.78 0 1 1 0-3.56 1.78 1.78 0 0 1 0 3.56Zm13 11.09h-3.05v-4.74c0-1.14-.03-2.59-1.59-2.59-1.58 0-1.83 1.23-1.83 2.51v4.82H9.75V9.48h2.92v1.33h.04a3.2 3.2 0 0 1 2.87-1.58c3.09 0 3.68 2.03 3.68 4.69Z"/>',
+  github:'<path stroke="none" fill="currentColor" d="M12 .9C5.8.9.8 6 .8 12.2c0 4.96 3.19 9.17 7.65 10.65.56.1.76-.24.76-.54v-2.09c-3.11.67-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.69.08-.68.08-.68 1.12.08 1.72 1.15 1.72 1.15.99 1.72 2.62 1.22 3.26.94.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.56 0-1.23.44-2.24 1.16-3.02-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.71 10.71 0 0 1 5.61 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.55.23 2.7.11 2.98.72.78 1.16 1.79 1.16 3.02 0 4.33-2.62 5.27-5.11 5.55.4.35.76 1.03.76 2.08v3.07c0 .3.21.65.78.54A11.25 11.25 0 0 0 12 .9Z"/>',
+  loc:'<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>',
+  file:'<path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L13.5 2Z"/><path d="M13 2v7h7M8 13h8M8 17h5"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>',
+  menu:'<path d="M3 6h18M3 12h18M3 18h18"/>',close:'<path d="m5 5 14 14M5 19 19 5"/>',
+  rotate:'<path d="M3 13c-2-2 1.2-6 9-6 6 0 10 2.1 10 5s-4 5-10 5H6m3-3-3 3 3 3"/><path d="M12 3v3m0 4v4m0 4v3" opacity=".58"/>',
+  star:'<path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m0-15.6L4.2 19.8" stroke-width="3.1" stroke-linecap="butt"/>',
+  download:'<path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/>',
+  tick:'<path d="m5 12 5 5 9-10"/>',
+  copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/>',
+  trophy:'<path d="M6 3h12v6a6 6 0 1 1-12 0V3ZM6 5H2c0 4 1 6 4.5 6M18 5h4c0 4-1 6-4.5 6M12 16v5m-4 0h8"/>',
+  award:'<circle cx="12" cy="9" r="7"/><path d="m8 15-1 7 5-3 5 3-1-7m-7-6 2 2 4-4"/>',
+  plus:'<path d="M12 4v16M4 12h16"/>',
+  play:'<path d="M6 4v16l14-8Z" fill="currentColor"/>',
+  briefcase:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V3h8v4M2 12q10 4 20 0m-10 1v3"/>'
+ };
+ const icon=(k)=>`<svg width="22" height="22" class="ic ic-${k}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">${icons[k]}</svg>`;
+ const logo=`<a href="#home" class="brand" aria-label="${esc(p.name)} home"><svg width="39" height="36" viewBox="0 0 44 38" fill="none" aria-hidden="true"><path d="M0 3h11.7l10.6 22.6L32.8 3H44L27.1 36h-10z" fill="#384def"/><path d="M16 3h11.8L22 15.6z" fill="#859aff"/><path d="M22.3 25.6 27.1 36h-10z" fill="#2438b5"/></svg>${esc(p.name)}</a>`;
+ const socials=`<div class="socials">${p.linkedin?`<a href="${url(p.linkedin)}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">${icon('linkedin')}</a>`:''}${p.github?`<a href="${url(p.github)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub">${icon('github')}</a>`:''}<a href="${email}" aria-label="Email ${esc(p.name)}">${icon('mail')}</a></div>`;
+ const tags=t=>`<div class="tags">${t.split(',').map(s=>s.trim()).filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join('')}</div>`;
+ const images=['layers','policy','code','bus','task','guard','photo','cloud'];
+ const art=(k,cls)=>`<img loading="lazy" decoding="async" class="${cls}" width="490" height="422" src="${images.includes(k)?'vdd/'+k+'.webp':img(k)}" alt="">`;
+ const star='<svg aria-hidden="true" viewBox="0 0 50 50"><path d="M25 0Q27 23 50 25Q27 27 25 50Q23 27 0 25Q23 23 25 0" fill="currentColor"/></svg>';
+ const navlinks=[['home','Home'],['expertise','Expertise'],['projects','Projects'],['about','About']];
+ const head=s=>`<h2>${esc(s)}<span>.</span></h2>`;
+ const filters=['All',...new Set(projects.map(x=>x.kind).filter(Boolean))];
+ const dialog=(id,title,body)=>`<dialog id="${id}" aria-labelledby="${id}Title"><div class="dialog-top"><h2 id="${id}Title">${esc(title)}</h2><button class="icon-btn close" aria-label="Close" type="button">${icon('close')}</button></div><div class="dialog-inner">${body}</div></dialog>`;
+ const sample=`<form id="calculator"><p class="disclaimer">Illustrative example only. These are fictional rates and rules, independent of Duck Creek and any insurer.</p>
+ <label for="value">New insured value <output id="valueLabel" for="value">$750,000</output></label>
+ <input id="value" type="range" min="100000" max="2000000" step="50000" value="750000">
+ <label for="days">Days left on the policy <output id="daysLabel" for="days">180</output></label>
+ <input id="days" type="range" min="1" max="365" value="180">
+ <div class="result" aria-live="polite"><div><span id="premiumType">Additional premium</span><strong id="premium">$493.15</strong></div><span id="review">Within limit</span></div>
+ <details open><summary>Rating worksheet</summary><dl id="worksheet"></dl></details>
+ <details><summary>Rules and forms</summary><p id="workflow"></p></details>
+ <details><summary>Sample XML request</summary><pre id="xml"></pre></details>
+ <button type="reset" class="secondary btn">Reset example</button></form>`;
+ const resume=`<div class="cv"><h3>${esc(p.name)}</h3><p>${esc(p.location)} · ${esc(p.email)}</p><p>${esc(p.intro)}</p><h4>Professional experience</h4>${positions.map(j=>`<h3>${esc(j.role)} · ${esc(j.company)}</h3><small>${esc(j.from)} – ${esc(j.to)} · ${esc(j.location)}</small><p>${esc(j.text)} ${esc(j.details)}</p>`).join('')}<h4>Technical skills</h4>${expertise.map(r=>`<p><b>${esc(r.title)}</b> · ${esc(r.skills)}</p>`).join('')}<h4>Education</h4><p>${esc(p.degree)}, ${esc(p.school)} · ${esc(p.educationDates)}</p><h4>Credentials</h4><ul>${credentials.map(c=>`<li>${esc(c.name)} · ${esc(c.issuer)}</li>`).join('')}</ul><h4>Recognition</h4><p>${awards.map(a=>esc(a.name)).join(' · ')}</p></div>`;
+ return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(p.name)} — ${esc(p.headline)} ${esc(p.specialism)} &amp; Full-Stack Developer</title>
+<meta name="description" content="${esc(p.intro)}">
+<meta name="theme-color" content="#f7f9ff">
+<link rel="icon" href="vdd/mark.svg" type="image/svg+xml">
+<link rel="preload" href="vdd/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vdd/site.css">
+<meta property="og:title" content="${esc(p.name)} · ${esc(p.headline)} ${esc(p.specialism)}">
+<meta property="og:description" content="${esc(p.intro)}">
+<meta property="og:image" content="${url(p.website)}vdd/scene/desk.webp">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">${json({'@context':'https://schema.org','@type':'Person',name:p.name,jobTitle:p.headline+' '+p.specialism,sameAs:[p.github,p.linkedin].filter(Boolean),knowsAbout:expertise.map(x=>x.title)})}<\/script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main"><div class="cover" id="home">
+<header><div class="wrap top">${logo}
+<nav id="nav" aria-label="Main navigation">${navlinks.map(([id,l],i)=>`<a href="#${id}"${i===0?' aria-current="location"':''}>${l}</a>`).join('')}</nav>
+<div class="topbuttons"><a href="#contact" class="talk">${icon('mail')}Let’s talk</a><button id="menu" class="icon-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">${icon('menu')}${icon('close')}</button></div></div></header>
+<section class="hero wrap" aria-labelledby="heading">
+ <div class="intro">
+ <div class="hello"><img src="${img(p.photo)}" alt="" width="50" height="50">Hi, I’m ${esc(p.name)}</div>
+ <h1 id="heading">${esc(p.headline)}<br><span>${esc(p.specialism)}.</span></h1>
+ <p>${esc(p.intro)}</p>
+ <div class="actions"><a href="#projects" class="btn primary">${icon('grid')}View my work</a><button type="button" class="btn secondary" data-dialog="resume">${icon('file')}Résumé</button></div>
+ <div class="meta">${socials}<span class="location">${icon('loc')}${esc(p.location)}</span></div>
+ </div>
+ <div class="art">
+ <span class="spark s1">${star}</span><span class="spark s2">${star}</span><span class="spark s3">${star}</span>
+ <div id="desk" tabindex="0" role="slider" aria-label="Rotate the 3D workstation with the left and right keys" aria-valuemin="0" aria-valuemax="354" aria-valuenow="0" aria-valuetext="Front view">
+ <div class="shadows" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <img id="computer" width="1296" height="1187" alt="A miniature 3D computer with a rubber duck, mechanical keyboard and plant" draggable="false" fetchpriority="high" src="vdd/scene/desk.webp">
+ </div><button class="spin" type="button" aria-label="Rotate the workstation one full turn">${icon('rotate')}<span>Drag to rotate</span></button>
+ </div>
+</section>
+</div>
+<section id="expertise" class="block wrap"><div class="section-head">${head('Technical expertise')}<div class="status">${icon('briefcase')}${esc(positions[0]?.role)} at ${esc(positions[0]?.company)}</div></div>
+<div class="skills">${expertise.map(e=>`<article>${art(e.icon,'symbol')}<h3>${esc(e.title)}</h3><p>${esc(e.text)}</p>${tags(e.skills)}</article>`).join('')}</div>
+</section>
+<section id="projects" class="tint"><div class="wrap block"><div class="section-head">${head('Selected projects')}<div class="filters" role="group" aria-label="Filter projects">${filters.map((f,i)=>`<button type="button" data-filter="${esc(f)}" aria-pressed="${i===0}">${esc(f)}</button>`).join('')}</div></div>
+<div class="projects">${projects.map((r,i)=>`<article class="project" data-kind="${esc(r.kind)}"><div class="thumb color${i%6}">${art(r.image,'render')}</div><div class="desc"><h3><button type="button" data-dialog="project${i}">${esc(r.title)}</button></h3><p>${esc(r.brief)}</p><div class="joblink">${r.action==='demo'?icon('play')+'Try live demo':icon('plus')+'View project'}</div></div></article>`).join('')}</div></div></section>
+<section class="block wrap" id="about"><div class="about"><div><div class="profilepic"><img loading="lazy" src="${img(p.photo)}" alt="${esc(p.name)}" width="600" height="602"></div></div>
+<div class="aboutcopy">${head('A bit about me')}<p>${esc(p.about)}</p><p>${esc(p.personal)}</p><p class="mini">${esc(p.languages)}</p><div class="outlinks">${links.map(r=>`<a target="_blank" rel="noopener noreferrer" href="${url(r.url)}">${esc(r.name)}</a>`).join('')}</div></div></div>
+<div class="recognition"><details><summary>${icon('award')}Certifications${icon('plus')}</summary>${credentials.map(c=>`<div><strong>${c.link?`<a target="_blank" rel="noopener noreferrer" href="${url(c.link)}">${esc(c.name)}</a>`:esc(c.name)}</strong><small>${esc(c.issuer)} ${c.date?'· '+esc(c.date):''}</small></div>`).join('')}</details>
+<details><summary>${icon('trophy')}Awards${icon('plus')}</summary>${awards.map(c=>`<div><strong>${esc(c.name)}</strong><small>${esc(c.issuer)} · ${esc(c.date)}</small></div>`).join('')}</details></div>
+</section>
+</main><footer id="contact"><div class="wrap"><div class="reach"><div><h2>Let’s talk<span>.</span></h2><p>${esc(p.contact)}</p></div><div class="mailbox"><a href="${email}">${esc(p.email)}</a><button id="copy" class="icon-btn" aria-label="Copy email address">${icon('copy')}${icon('tick')}</button><span id="copied" role="status"></span></div></div>
+<div class="bottom">${logo}<span>${esc(p.location)}</span>${socials}</div></div></footer>
+${dialog('resume','Résumé',`<div class="download"><button class="btn primary" id="pdf">${icon('download')}Download PDF</button></div>`+resume)}
+${projects.map((pr,i)=>dialog('project'+i,pr.title,pr.action==='demo'?sample:`<div class="thumb color${i%6}">${art(pr.image,'render')}</div><p>${esc(pr.description)}</p>${tags(pr.tech)}${pr.url?`<a class="btn primary" target="_blank" rel="noopener noreferrer" href="${url(pr.url)}">${pr.url.includes('github.com')?icon('github')+'View on GitHub':'Visit project'}</a>`:''}`)).join('')}
+<noscript><style>button,.spin,.joblink,.filters{display:none!important}.project h3 button{display:inline!important}#desk{cursor:default}</style><p>Enable JavaScript for the interactive model, examples and PDF download.</p></noscript>
+<script type="application/json" id="portfolio-data">${json(data)}<\/script>
+<script src="vdd/pdf.js" defer><\/script><script src="vdd/site.js" defer><\/script>
+</body></html>`
+}
+const $=s=>document.querySelector(s),base=JSON.parse($('#base').textContent);
+let data=structuredClone(base),active='profile',dirty=false;
+const sectionNames={profile:'Profile',expertise:'Expertise',projects:'Projects',positions:'Roles',credentials:'Credentials',awards:'Awards',links:'Links'};
+const fieldNames={headline:'Headline, first line',specialism:'Headline, second line',intro:'Introduction',photo:'Portrait file or HTTPS URL',personal:'About, second paragraph',educationDates:'Education dates',contact:'Contact invitation',skills:'Skills, separated by commas',brief:'Card description',kind:'Project category',image:'Illustration or image URL',tech:'Tools, separated by commas',url:'Link URL',link:'Credential URL',action:'Project type',details:'Additional résumé details',text:'Description'};
+const images=['layers','cloud','policy','task','bus','code','photo','guard'];
+const key='vdd-portfolio-draft-v1';
+function note(s){$('#message').textContent=s}
+function change(){
+ dirty=true;
+ try{localStorage.setItem(key,JSON.stringify(data));note('Draft saved locally')}catch{note('Download to save changes')}
+}
+function create(name,text){let el=document.createElement(name);if(text!==undefined)el.textContent=text;return el}
+function button(label,fn,disabled=false){const b=create('button',label);b.onclick=fn;b.disabled=disabled;return b}
+function option(menu,value,text){const o=create('option',text);o.value=value;menu.append(o)}
+function field(row,k){
+ const label=create('label',fieldNames[k]||k.slice(0,1).toUpperCase()+k.slice(1));
+ const long=['intro','personal','about','chip','contact','text','details','brief','description'].includes(k);
+ const el=create(long?'textarea':k==='action'?'select':'input');
+ if(long){label.className='wide';el.rows=Math.max(3,Math.ceil(row[k].length/85)+1)}
+ if(k==='action'){option(el,'details','Project details');option(el,'demo','Interactive property demo')}
+ if(['url','link','website','linkedin','github'].includes(k))el.placeholder='https://…';
+ if(k==='icon'||k==='image'){
+  const l=create('datalist');l.id='choices'+Math.random().toString(36).slice(2);
+  images.forEach(s=>option(l,s,s));el.setAttribute('list',l.id);label.append(l);
+ }
+ el.value=row[k];el.oninput=()=>{row[k]=el.value;change()};label.append(el);
+ if(['photo','image','icon'].includes(k)){
+  const upload=create('input');upload.type='file';upload.accept="image/png,image/jpeg,image/webp";upload.setAttribute('aria-label','Embed an image below 1 MB');
+  upload.onchange=()=>{let f=upload.files[0];if(!f)return;if(f.size>1048576||!['image/png','image/jpeg','image/webp'].includes(f.type)){note('Use a JPG, PNG or WebP under 1 MB');return}const r=new FileReader();r.onload=()=>{row[k]=el.value=r.result;change()};r.readAsDataURL(f)};
+  label.append(upload);
+ }
+ return label;
+}
+function panel(focusIndex=null){
+ const rows=$('#rows');rows.replaceChildren();
+ const profile=active==='profile',items=profile?[data.profile]:data[active];
+ $('#title').textContent=sectionNames[active];$('#add').hidden=profile;
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.tab===active);
+ items.forEach((item,i)=>{
+  const card=create('article'),heading=create('h3',item.title||item.name||item.role||'New item'),box=create('div');box.className='fields';card.append(heading,box);
+  for(const k of Object.keys(profile?base.profile:base[active][0]))box.append(field(item,k));
+  const move=j=>{[items[i],items[j]]=[items[j],items[i]];change();panel(j)};
+  if(!profile){
+   const bar=create('div');bar.className='tools';bar.append(button('Move up',()=>move(i-1),!i),button('Move down',()=>move(i+1),i===items.length-1),
+   button('Remove',()=>{if(confirm('Remove this item from the local draft?')){items.splice(i,1);change();panel()}},items.length<2));card.append(bar)
+  }
+  rows.append(card);
+ });
+ if(focusIndex!==null){const el=rows.children[focusIndex];el.scrollIntoView({block:'center'});el.querySelector('input,textarea').focus({preventScroll:true})}
+}
+Object.entries(sectionNames).forEach(([k,v])=>{const b=button(v,()=>{active=k;panel();window.scrollTo(0,0)});b.dataset.tab=k;$('nav').append(b)});
+$('#add').onclick=()=>{
+ const row=Object.fromEntries(Object.keys(base[active][0]).map(k=>[k,'']));
+ if(active==='projects')Object.assign(row,{kind:'Full stack',action:'details',image:'code'});
+ if(active==='expertise')row.icon='layers';
+ data[active].push(row);change();panel(data[active].length-1)
+};
+function valid(obj){
+ const check=(item,model)=>item&&Object.keys(model).every(k=>typeof item[k]==='string');
+ return obj&&check(obj.profile,base.profile)&&Object.keys(base).filter(k=>k!=='profile').every(k=>Array.isArray(obj[k])&&obj[k].length&&obj[k].every(r=>check(r,base[k][0])));
+}
+function loadHTML(t){
+ const m=t.match(/<script type="application\/json" id="portfolio-data">([\s\S]*?)<\/script>/);
+ const parsed=JSON.parse(m?m[1]:t);
+ if(!valid(parsed))throw Error('Invalid portfolio');
+ data=parsed;panel();
+}
+$('#open').onclick=()=>$('#load').click();
+$('#load').onchange=async e=>{
+ if(!e.target.files.length)return;
+ try{loadHTML(await e.target.files[0].text());change();note('Portfolio loaded')}catch{note('Choose an exported portfolio file')}
+ e.target.value='';
+};
+function exportPage(){
+ const a=data.profile;
+ if(!a.name.trim()||!a.email.includes('@')){note('Check your name and email');return}
+ if(data.projects.filter(p=>p.action==='demo').length>1){note('Choose only one live demo');return}
+ const req={profile:'name',expertise:'title',projects:'title',positions:'role',credentials:'name',awards:'name',links:'name'};
+ for(const k of Object.keys(req)){
+  const rows=k==='profile'?[a]:data[k];
+  if(rows.some(item=>!item[req[k]].trim())){note('Fill the missing title in '+sectionNames[k]);return}
+  for(const row of rows)for(const field of ['website','link','url','github','linkedin']){
+   if(row[field]&&!/^https:\/\//i.test(row[field])){note('Use an HTTPS link in '+sectionNames[k]);return}
+  }
+ }
+ return render(data);
+}
+$('#preview').onclick=()=>{const html=exportPage();if(!html)return;$('#frame').srcdoc=html;$('dialog').showModal()};
+$('#done').onclick=()=>$('dialog').close();
+$('#screen').onclick=()=>{$('#screen').textContent=$('#frame').classList.toggle('mobile')?'Full width':'Phone width'};
+$('#save').onclick=()=>{const html=exportPage();if(!html)return;const a=create('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);note('File ready for GitHub')};
+try{const draft=localStorage.getItem(key);if(draft){$('#restore').hidden=false;$('#restoreButton').onclick=()=>{loadHTML(draft);dirty=true;$('#restore').hidden=true;note('Draft restored')};$('#discard').onclick=()=>{localStorage.removeItem(key);$('#restore').hidden=true}}}catch{}
+panel();
+if(location.protocol.startsWith('http'))fetch('index.html',{cache:'no-store'}).then(r=>r.text()).then(t=>{if(!dirty){loadHTML(t);note('Loaded current site')}}).catch(()=>note('Using bundled copy'));
+</script></html>
