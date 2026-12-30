@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-31-02",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T02:00:00+05:30",
+  "windowEnd": "2026-12-31T03:00:00+05:30",
+  "window": "31 Dec 2026 · 02:00–03:00 IST",
+  "title": "Russia and Ukraine enter a 48-hour New Year ceasefire",
+  "summary": "The truce took effect at 02:31 IST. Its terms extend to the Black Sea. In London, Arsenal held on to beat Fulham 2–1 and move six points clear.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 02:00–03:00 IST. Story labels show report times. LLM-generated coverage. Check the linked sources.",
+  "intro": "It was still Wednesday in Kyiv and already Thursday in Moscow when the two-day ceasefire began. Here’s what the agreement covers and what remains unverified.",
+  "sections": [
+    {
+      "id": "new-year-truce",
+      "category": "World · Ukraine",
+      "timeLabel": "Levant Today report at 02:56 IST",
+      "title": "The truce runs through New Year’s Day in Ukraine",
+      "summary": "The 48-hour pause is due to end at 02:31 IST on 2 January. Whether both sides are observing it across the front remains unverified.",
+      "paragraphs": [
+        "The US-brokered ceasefire took effect at 11:01 pm in Kyiv on 30 December. In Moscow, it was one minute past midnight. Anadolu reports that this is the second of three agreed holiday pauses.",
+        "The Ukrainian military said the agreement covers every weapon type across Ukraine and on the Black Sea, according to AFP. Both sides had reported deadly attacks in the hours leading up to the deadline."
+      ],
+      "why": "The agreed start time tells us when the fighting was supposed to stop. The reports available for this bulletin do not establish whether it stopped everywhere. The pause is scheduled to end at 02:31 IST on 2 January.",
+      "sources": [
+        {
+          "publisher": "Levant Today",
+          "title": "Start of the two-day truce",
+          "url": "https://www.levant.today/politics-diplomacy/russia-and-ukraine-begin-a-two-day-new-year-ceasefire",
+          "dateLabel": "30 Dec 2026 · 23:26 Nicosia time"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Start and end times in Kyiv and Moscow",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306",
+          "dateLabel": "31 Dec 2026"
+        },
+        {
+          "publisher": "AFP via Jamaica Observer",
+          "title": "Scope of the ceasefire and reports before the deadline",
+          "url": "https://www.jamaicaobserver.com/2026/12/30/new-year-ceasefire-russia-ukraine-begins/",
+          "dateLabel": "30 Dec 2026"
+        }
+      ],
+      "sourceNote": "Levant Today cites Anadolu. AFP provides separate reporting on the start and terms of the ceasefire."
+    },
+    {
+      "id": "fulham-arsenal",
+      "category": "Sport · Premier League",
+      "timeLabel": "Full-time report at 02:55 IST",
+      "title": "Arsenal hold on at Fulham and go six points clear",
+      "summary": "The 2–1 lead in our half-time report became the final score at Craven Cottage. Fulham have now gone ten league games without a win.",
+      "paragraphs": [
+        "Arsenal took all three points at Craven Cottage. Neither side scored after the break, so Christos Tzolis’s first-half goal proved decisive in a 2–1 win.",
+        "The result left Arsenal six points ahead at the top of the Premier League, Sky Sports reported. For Fulham, a fourth straight league defeat stretched their winless run to ten matches."
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Full-time entry for Fulham and Arsenal",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+          "dateLabel": "30 Dec 2026 · 16:25 EST"
+        },
+        {
+          "publisher": "Sky Sports",
+          "title": "Match report and league standings after the result",
+          "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+          "dateLabel": "30 Dec 2026 · 21:55 GMT (later context)"
+        }
+      ]
+    }
+  ],
+  "published": "2026-12-31T03:58:17+05:30"
+}

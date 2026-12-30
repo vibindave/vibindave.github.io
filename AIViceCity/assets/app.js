@@ -62,7 +62,44 @@ async function archive(){
 }
 function sharing(){
  const canonical=$('link[rel="canonical"]')?.href||location.href;
- document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(canonical);setText(".share-status","Link copied.")}catch(e){const el=make("textarea");el.value=canonical;el.style.position="fixed";el.style.left="-9999px";document.body.append(el);el.select();try{if(!document.execCommand("copy"))throw Error();setText(".share-status","Link copied.")}catch{setText(".share-status","Copy this link: "+canonical)}el.remove()}}));
+ function enableCopy(button,url,status){
+  button.addEventListener("click",async()=>{
+   try{
+    await navigator.clipboard.writeText(url);
+   }catch{
+    const field=make("textarea");
+    field.value=url;
+    field.style.cssText="position:fixed;left:-9999px";
+    document.body.append(field);
+    try{
+     field.select();
+     if(!document.execCommand("copy"))throw Error();
+    }catch{
+     status.textContent="Copy this link: "+url;
+     return;
+    }finally{
+     field.remove();
+     button.focus({preventScroll:true});
+    }
+   }
+   status.textContent="Link copied.";
+  });
+ }
+ const editionStatus=$(".share-status");
+ if(editionStatus)document.querySelectorAll("[data-copy]").forEach(b=>enableCopy(b,canonical,editionStatus));
+ const stories=document.querySelectorAll(".article-body > section[id]");
+ if(stories.length>1)stories.forEach(section=>{
+  const heading=$("h2",section);
+  if(!heading)return;
+  const controls=make("div","share"),button=make("button","","Copy story link"),status=make("span","share-status");
+  button.type="button";
+  button.setAttribute("aria-label","Copy story link for "+heading.textContent);
+  status.setAttribute("role","status");
+  status.style.overflowWrap="anywhere";
+  controls.append(button,status);
+  section.append(controls);
+  enableCopy(button,canonical.split("#")[0]+"#"+encodeURIComponent(section.id),status);
+ });
  document.querySelectorAll("[data-share]").forEach(b=>{if(!navigator.share){b.hidden=true;return}b.addEventListener("click",async()=>{try{await navigator.share({title:document.title,url:canonical})}catch(e){if(e.name!=="AbortError")setText(".share-status","Sharing unavailable. Use Copy link.")}})});
 }
 const today=$("[data-today]");if(today)today.textContent=dateFmt(new Date(),{weekday:"long",month:"long"});

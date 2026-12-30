@@ -36,3 +36,9 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Reproduced two matches before the change. Afterward the simulated DOM returned the 01:00 permalink alone. Also checked midnight, 22:00, dates, topics, an entire range and news/fiction filters. JS syntax, duplicate rejection, previous archive entries, all six RSS and sitemap links, JSON-LD, sources and disclosures passed.
 - PLAYBOOK adds adjacent-window and permalink tests plus a reminder to time-stamp live sports snapshots. The football report uses the first half only. An NCERT item duplicated earlier coverage and was omitted.
 - No matching issues surfaced. Previous Pages build was still pending before commit. Check live search and keyboard access after deployment. If search regresses, revert the archive.html and assets/app.js edits together.
+
+## 2026-12-31 — Direct links for individual stories
+
+- The 02:00 bulletin covers a ceasefire and a football result. Readers could navigate to either heading, but both copy buttons always shared the entire edition. Added a Copy story link button per section on multi-section articles in assets/app.js. Existing edition controls retain the canonical URL.
+- Verified both generated targets and all five source links in the rendered article. JS syntax and simulated DOM tests passed for both story URLs, full-edition links, accessible labels, clipboard failure with manual copy, legacy copy and single-section pages. Duplicate prevention, structured headline, disclosures and seven archive entries in RSS and sitemap passed.
+- The previous Pages run was queued. Live mobile and clipboard checks remain pending. No matching issues surfaced. Test a shared link on mobile after deployment and revert the scoped sharing change if it impedes reading or copying.
