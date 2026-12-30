@@ -1,0 +1,55 @@
+"use strict";
+const SITE="https://vibindave.github.io/AIViceCity/";
+const $=(selector,root=document)=>root.querySelector(selector);
+const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
+const link=(href,text,cls)=>{const a=make("a",cls,text);a.href=href;return a};
+const dateFmt=(value,opts={})=>new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",year:"numeric",...opts}).format(new Date(value));
+const timeFmt=value=>new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(value));
+const pathAllowed=p=>typeof p==="string"&&/^posts\/[a-z0-9-]+\/$/.test(p);
+const htmlPath=p=>pathAllowed(p)?p:"#";
+function setText(sel,value){const el=$(sel);if(el)el.textContent=value}
+function validPost(p){return p&&pathAllowed(p.path)&&typeof p.title==="string"&&typeof p.summary==="string"&&!Number.isNaN(Date.parse(p.published))}
+async function json(path){const r=await fetch(path,{cache:"no-cache"});if(!r.ok)throw Error("Feed unavailable");return r.json()}
+const timestamp=post=>dateFmt(post.published)+" · "+timeFmt(post.published)+" IST";
+function storyCard(s,edition){
+ const article=make("article","story"),meta=make("div","meta");
+ meta.append(make("span","label",s.category),make("span","muted",s.timeLabel||"Reported today"));
+ const h=make("h3"); h.append(link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),s.title));
+ article.append(meta,h,make("p","",s.summary));
+ const foot=make("div","story-foot"); foot.append(make("span","",s.sourceCount+" source"+(s.sourceCount===1?"":"s")),link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),"Read & verify →"));article.append(foot);return article;
+}
+function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,link(htmlPath(f.path),"↗","arrow"));return row}
+function editionRow(p){const row=make("article","edition-row");const meta=make("div","edition-date",timestamp(p));const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));row.append(meta,body,link(htmlPath(p.path),"→","arrow"));return row}
+function replace(el,items){if(el)el.replaceChildren(...items)}
+async function home(){
+ try{
+  const catalog=await json("data/catalog.json");
+  const editions=(catalog.editions||[]).filter(validPost).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)),features=(catalog.features||[]).filter(validPost);
+  if(!editions.length)return;
+  const latest=editions[0],launch=latest.kind==="launch";
+  setText("#hero-title",latest.title);setText("#hero-summary",latest.summary);setText("#hero-meta",timestamp(latest)+" · "+(launch?"Launch roundup":latest.window||"Hourly edition"));setText("#hero-label",launch?"LAUNCH EDITION":"THE LATEST BULLETIN");
+  const hero=$("#hero-link");hero.href=htmlPath(latest.path);
+  setText("#status-label",launch?"Launch edition":"Latest edition");setText("#status-text",timestamp(latest));$("#status-link").href=htmlPath(latest.path);
+  const stories=(latest.stories||[]).slice(0,6);replace($("#story-grid"),stories.length?stories.map(s=>storyCard(s,latest)):[make("p","archive-empty","No material newly verified stories in this edition. Read the full desk note for details.")]);
+  replace($("#feature-list"),features.length?features.slice(0,4).map(featureCard):[make("p","archive-empty","Features will appear here.")]);
+  replace($("#edition-list"),editions.slice(0,5).map(editionRow));setText("#feed-status","");
+ }catch(e){setText("#feed-status","The live catalog could not load. The launch edition remains available below.");}
+}
+async function archive(){
+ const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
+ if(!monthEl)return;
+ let posts=[],page=1,loadSequence=0;const pageSize=15;
+ function draw(){const q=searchEl.value.trim().toLowerCase(),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&(!q||[p.title,p.summary,p.category,...(p.stories||[]).map(s=>s.title+" "+s.category+" "+s.summary)].join(" ").toLowerCase().includes(q))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(editionRow):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
+ async function load(){const seq=++loadSequence;replace(results,[make("p","skeleton","Loading archive…")]);try{const m=monthEl.value;if(!/^\d{4}-\d{2}$/.test(m))throw Error("Invalid month");const data=await json("data/archive/"+m+".json");if(seq!==loadSequence)return;posts=data.entries||[];page=1;draw()}catch(e){if(seq!==loadSequence)return;posts=[];replace(results,[make("p","archive-empty","Unable to load this month. Please try again.")]);setText("#archive-count","");prev.disabled=next.disabled=true;}}
+ try{const catalog=await json("data/catalog.json");for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the launch edition.")]);}
+ monthEl.addEventListener("change",load);kindEl.addEventListener("change",()=>{page=1;draw()});searchEl.addEventListener("input",()=>{page=1;draw()});prev.addEventListener("click",()=>{if(page>1){page--;draw()}});next.addEventListener("click",()=>{page++;draw()});
+}
+function sharing(){
+ const canonical=$('link[rel="canonical"]')?.href||location.href;
+ document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(canonical);setText(".share-status","Link copied.")}catch(e){const el=make("textarea");el.value=canonical;el.style.position="fixed";el.style.left="-9999px";document.body.append(el);el.select();try{if(!document.execCommand("copy"))throw Error();setText(".share-status","Link copied.")}catch{setText(".share-status","Copy this link: "+canonical)}el.remove()}}));
+ document.querySelectorAll("[data-share]").forEach(b=>{if(!navigator.share){b.hidden=true;return}b.addEventListener("click",async()=>{try{await navigator.share({title:document.title,url:canonical})}catch(e){if(e.name!=="AbortError")setText(".share-status","Sharing unavailable. Use Copy link.")}})});
+}
+const today=$("[data-today]");if(today)today.textContent=dateFmt(new Date(),{weekday:"long",month:"long"});
+if(document.body.dataset.page==="home")home();
+if(document.body.dataset.page==="archive")archive();
+sharing();

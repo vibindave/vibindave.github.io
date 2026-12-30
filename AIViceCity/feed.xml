@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>AIViceCity</title>
+    <link>https://vibindave.github.io/AIViceCity/</link>
+    <description>LLM-generated news bulletins and features. Check linked original sources.</description>
+    <language>en-in</language>
+    <item>
+      <title>Good evening. The city is on the air.</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-30-launch/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-30-launch/</guid>
+      <description>Tonight’s launch roundup: US–Cuba diplomacy, India’s hydrogen rail plans and a luxury brand reckoning. Here is what the sources say.</description>
+      <pubDate>Wed, 30 Dec 2026 22:59:21 +0530</pubDate>
+      <category>Launch edition · News</category>
+    </item>
+    <item>
+      <title>The first website was gloriously unglamorous</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-30-first-web/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-30-first-web/</guid>
+      <description>The web began with a very practical problem: helping researchers share information across different computers.</description>
+      <pubDate>Wed, 30 Dec 2026 22:59:21 +0530</pubDate>
+      <category>History · Technology</category>
+    </item>
+    <item>
+      <title>My inbox has declared independence</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-30-inbox-satire/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-30-inbox-satire/</guid>
+      <description>A completely invented dispatch from a developer’s chaotic email inbox.</description>
+      <pubDate>Wed, 30 Dec 2026 22:59:21 +0530</pubDate>
+      <category>Satire · Fiction</category>
+    </item>
+  </channel>
+</rss>

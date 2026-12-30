@@ -1,0 +1,25 @@
+{
+  "slug": "2026-12-30-inbox-satire",
+  "kind": "satire",
+  "category": "Satire · Fiction",
+  "published": "2026-12-30T22:59:21+05:30",
+  "title": "My inbox has declared independence",
+  "summary": "A completely invented dispatch from a developer’s chaotic email inbox.",
+  "notice": "Satire / fiction. Everything below is an invented joke. No actual event, person’s statement, organisation or news report is being described.",
+  "intro": "In a fictional announcement that nobody asked for, a developer’s inbox has declared itself an independent republic. Its national anthem is the notification sound, played every four seconds.",
+  "sections": [
+    {
+      "id": "inbox",
+      "title": "A new government, immediately over capacity",
+      "category": "Satire · Fiction",
+      "summary": "A fictional inbox has an ambitious plan to turn unread mail into paperwork.",
+      "paragraphs": [
+        "The government’s first act was to establish a Ministry of Urgent Emails, a Ministry of Really Urgent Emails, and a third ministry whose sole purpose is to reply all. In an unexpected development, all three departments forgot to attach the document.",
+        "The calendar has offered diplomatic recognition, provided everyone agrees to a thirty-minute meeting to discuss whether a meeting is necessary. The spam folder, meanwhile, has formed an opposition party and promised a free holiday to anyone who clicks a suspicious link.",
+        "The developer tried to restore order by switching on Do Not Disturb. Negotiations are ongoing, mostly in the drafts folder."
+      ],
+      "sources": []
+    }
+  ],
+  "outro": "This was fiction. Your actual inbox may still be terrifying."
+}

@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Build a static post and update catalog, monthly archive, RSS and sitemap.
+
+Run from anywhere: python3 AIViceCity/_newsroom/publish.py path/to/post.json
+Use --correct only for a dated correction to an existing post. No networking.
+"""
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from html import escape
+from pathlib import Path
+from urllib.parse import quote, urlsplit
+import argparse, json, re, xml.etree.ElementTree as ET
+
+ROOT=Path(__file__).resolve().parent.parent
+BASE="https://vibindave.github.io/AIViceCity/"
+IST=timezone(timedelta(hours=5,minutes=30))
+KINDS={"launch","hourly","history","explainer","opinion","satire"}
+NEWS={"launch","hourly"}
+SLUG=re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+XMLNS="http://www.sitemaps.org/schemas/sitemap/0.9"
+def read(path,default=None):
+    if not path.exists(): return default
+    return json.loads(path.read_text(encoding="utf-8"))
+def write(path,content):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(content,encoding="utf-8")
+def js(path,value):
+    write(path,json.dumps(value,ensure_ascii=False,indent=2)+"\n")
+def parse(v):
+    d=datetime.fromisoformat(v.replace("Z","+00:00"))
+    if d.tzinfo is None: raise ValueError("Use a timezone-aware ISO timestamp")
+    return d
+def require(condition,message):
+    if not condition: raise ValueError(message)
+def nonempty(v):
+    return isinstance(v,str) and bool(v.strip())
+def esc(v): return escape(str(v),quote=True)
+def key(entry): return parse(entry["published"])
+def validate(post):
+    for field in ("slug","title","summary","published","kind","category","notice"):
+        require(nonempty(post.get(field)),f"Missing {field}")
+    require(SLUG.fullmatch(post["slug"]) and len(post["slug"])<=90,"Invalid slug")
+    require(post["kind"] in KINDS,"Invalid kind")
+    parsed=parse(post["published"])
+    require(parsed<=datetime.now(timezone.utc)+timedelta(minutes=3),"Publication timestamp is in the future")
+    require(len(post["title"])<=150 and len(post["summary"])<=360,"Title or summary too long")
+    sections=post.get("sections",[])
+    require(isinstance(sections,list),"Sections must be an array")
+    require(sections or (post["kind"]=="hourly" and nonempty(post.get("intro"))),"Expected sections, or a quiet-hour intro")
+    if post["kind"]=="hourly":
+        start=parse(post["windowStart"]);end=parse(post["windowEnd"])
+        require(end-start==timedelta(hours=1),"Hourly window must be exactly one hour")
+        require(end<=parsed,"Hourly window must end by publication")
+        require(start.minute==end.minute==start.second==end.second==0,"Use whole-hour boundaries")
+        require(post["slug"]==start.astimezone(IST).strftime("%Y-%m-%d-%H"),"Hourly slug is start of IST window")
+        require(nonempty(post.get("window")),"Human-readable hourly window required")
+    if post["kind"]=="satire": require("fiction" in (post["category"]+" "+post["notice"]).lower(),"Satire must say fiction")
+    seen=set()
+    for section in sections:
+        for f in ("id","title","category","summary"):
+            require(nonempty(section.get(f)),f"Missing section {f}")
+        require(SLUG.fullmatch(section["id"]) and section["id"] not in seen,"Invalid or repeated section ID")
+        seen.add(section["id"])
+        require(isinstance(section.get("paragraphs"),list) and section["paragraphs"] and all(nonempty(p) for p in section["paragraphs"]),"Paragraphs required")
+        sources=section.get("sources",[])
+        require(isinstance(sources,list),"Sources must be a list")
+        if post["kind"] in {"launch","hourly","history","explainer"}:
+            require(len(sources)>0,"Factual sections require at least one source")
+            if len(sources)==1: require(nonempty(section.get("sourceNote")),"Explain single-source limitation")
+        urls=set()
+        for source in sources:
+            require(all(nonempty(source.get(f)) for f in ("publisher","title","url","dateLabel")),"Each source needs publisher, title, URL, dateLabel")
+            u=urlsplit(source["url"])
+            require(u.scheme=="https" and bool(u.hostname) and not u.username and not u.password,"Only HTTPS source links are accepted")
+            require(source["url"] not in urls,"Duplicate source in a section")
+            urls.add(source["url"])
+    for c in post.get("corrections",[]):
+        require(nonempty(c.get("date")) and nonempty(c.get("text")),"Correction needs date and text")
+def render(post, path):
+    body=[]
+    contents=[]
+    if post.get("intro"):body.append(f'<p>{esc(post["intro"])}</p>')
+    for c in post.get("corrections",[]):body.append(f'<div class="note"><strong>Correction · {esc(c["date"])}:</strong> {esc(c["text"])}</div>')
+    for section in post["sections"]:
+        sid=esc(section["id"])
+        contents.append(f'<li><a href="#{sid}">{esc(section["title"])}</a></li>')
+        body.append(f'<section id="{sid}"><div class="label">{esc(section["category"])}{(" · "+esc(section["timeLabel"])) if section.get("timeLabel") else ""}</div><h2>{esc(section["title"])}</h2>')
+        body.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
+        if section.get("why"): body.append(f'<div class="why"><strong>Why it matters / what to watch</strong>{esc(section["why"])}</div>')
+        if section.get("sources"):
+            body.append('<div class="sources"><strong>Sources to check</strong><ul>')
+            for s in section["sources"]:
+                body.append(f'<li><a href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">{esc(s["publisher"])} — {esc(s["title"])}</a> <span>({esc(s["dateLabel"])})</span></li>')
+            body.append('</ul>')
+            if section.get("sourceNote"):body.append(f'<p>{esc(section["sourceNote"])}</p>')
+            body.append('</div>')
+        body.append('</section>')
+    if post.get("outro"):body.append(f'<p>{esc(post["outro"])}</p>')
+    pub=parse(post["published"]).astimezone(IST)
+    display=pub.strftime("%d %b %Y · %H:%M IST")
+    data={"TITLE":esc(post["title"]),"SUMMARY":esc(post["summary"]),"PATH":path,"CATEGORY":esc(post["category"]),"PUBLISHED":esc(post["published"]),"DISPLAY_DATE":esc(display),"NOTICE":esc(post["notice"]),"WHATSAPP":esc("https://wa.me/?text="+quote(post["title"]+" — "+BASE+path)),"BODY":"".join(body),"CONTENTS":"".join(contents) or "<li>Desk note</li>","RAIL_TITLE":"In this edition" if post["kind"] in NEWS else "In this feature"}
+    schema={"@context":"https://schema.org","@type":"NewsArticle" if post["kind"] in NEWS else "Article","headline":post["title"],"description":post["summary"],"datePublished":post["published"],"mainEntityOfPage":BASE+path,"image":[BASE+"assets/city.jpg"],"author":{"@type":"Organization","name":"AIViceCity AI Desk (LLM-generated)","url":BASE+"editorial.html"},"publisher":{"@type":"Organization","name":"AIViceCity","url":BASE},"isAccessibleForFree":True}
+    data["STRUCTURED_DATA"]=json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")
+    template=(ROOT/"_newsroom/post-template.html").read_text()
+    return re.sub(r"\{\{([A-Z_]+)\}\}",lambda m:data[m.group(1)],template)
+def item(post,path):
+    entry={k:post[k] for k in ("title","summary","published","kind","category")}
+    entry["path"]=path
+    if post.get("window"):entry["window"]=post["window"]
+    if post["kind"] in NEWS:
+        entry["stories"]=[{**{k:s[k] for k in ("id","title","summary","category")},"sourceCount":len(s.get("sources",[])),"timeLabel":s.get("timeLabel","")} for s in post["sections"]]
+    return entry
+def merged(items,entry):
+    return sorted([x for x in items if x["path"]!=entry["path"]]+[entry],key=key,reverse=True)
+def write_feed(catalog):
+    rss=ET.Element("rss",version="2.0");channel=ET.SubElement(rss,"channel")
+    for k,v in (("title","AIViceCity"),("link",BASE),("description","LLM-generated news bulletins and features. Check linked original sources."),("language","en-in")):ET.SubElement(channel,k).text=v
+    for entry in sorted(catalog["editions"]+catalog["features"],key=key,reverse=True)[:50]:
+        it=ET.SubElement(channel,"item")
+        for k,v in (("title",entry["title"]),("link",BASE+entry["path"]),("guid",BASE+entry["path"]),("description",entry["summary"]),("pubDate",format_datetime(key(entry))),("category",entry["category"])):ET.SubElement(it,k).text=v
+    ET.indent(rss);write(ROOT/"feed.xml",ET.tostring(rss,encoding="unicode",xml_declaration=True)+"\n")
+def write_sitemap():
+    ET.register_namespace("",XMLNS)
+    maps=ET.Element("urlset",xmlns=XMLNS)
+    allposts=[]
+    for archive in sorted((ROOT/"data/archive").glob("*.json")):
+        allposts+=read(archive,{}).get("entries",[])
+    for url,last in [(BASE,None),(BASE+"archive.html",None),(BASE+"editorial.html",None)]+[(BASE+p["path"],key(p).astimezone(IST).date().isoformat()) for p in allposts]:
+        it=ET.SubElement(maps,"url");ET.SubElement(it,"loc").text=url
+        if last:ET.SubElement(it,"lastmod").text=last
+    ET.indent(maps);write(ROOT/"sitemap.xml",ET.tostring(maps,encoding="unicode",xml_declaration=True)+"\n")
+def main():
+    p=argparse.ArgumentParser();p.add_argument("post",type=Path);p.add_argument("--correct",action="store_true");args=p.parse_args()
+    post=read(args.post);validate(post);path=f'posts/{post["slug"]}/';target=ROOT/path/"index.html";source=ROOT/"_newsroom/content"/(post["slug"]+".json")
+    if target.exists():
+        require(args.correct,"Edition already exists. Never publish a duplicate.")
+        old=read(source)
+        require(old and old["published"]==post["published"] and old["kind"]==post["kind"],"Preserve original kind and publication time")
+        original=old.get("corrections",[]);new=post.get("corrections",[])
+        require(len(new)>len(original) and new[:len(original)]==original,"Retain previous corrections and append a new dated note")
+    else:require(not args.correct,"Cannot correct nonexistent edition")
+    entry=item(post,path);month=key(entry).astimezone(IST).strftime("%Y-%m")
+    catalog=read(ROOT/"data/catalog.json",{"version":1,"editions":[],"features":[],"archiveMonths":[]})
+    archive_path=ROOT/"data/archive"/(month+".json");archive=read(archive_path,{"month":month,"entries":[]})
+    archive["entries"]=merged(archive["entries"],entry)
+    catalog["archiveMonths"]=sorted(set(catalog["archiveMonths"]+[month]),reverse=True)
+    bucket="editions" if post["kind"] in NEWS else "features"
+    catalog[bucket]=merged(catalog[bucket],entry)[:(48 if bucket=="editions" else 12)]
+    page=render(post,path)
+    require("{{" not in page,"Unfilled page template token")
+    write(target,page);js(source,post);js(archive_path,archive);js(ROOT/"data/catalog.json",catalog);write_feed(catalog);write_sitemap()
+    print("Published locally:",BASE+path)
+if __name__=="__main__":main()

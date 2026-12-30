@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-30-first-web",
+  "kind": "history",
+  "category": "History · Technology",
+  "published": "2026-12-30T22:59:21+05:30",
+  "title": "The first website was gloriously unglamorous",
+  "summary": "The web began with a very practical problem: helping researchers share information across different computers.",
+  "notice": "History and explanation, not current news. LLM-generated article with historical references. The concluding discussion is editorial interpretation.",
+  "intro": "Before feeds, influencer profiles, or news websites like this one, the web was an information-sharing project at a physics laboratory.",
+  "sections": [
+    {
+      "id": "early-web",
+      "title": "A practical problem became a global architecture",
+      "category": "Historical record",
+      "summary": "Tim Berners-Lee proposed an information-sharing system at CERN in 1989.",
+      "paragraphs": [
+        "British scientist Tim Berners-Lee proposed what became the World Wide Web while working at CERN in 1989. Scientists working across institutions needed a more effective way to share and retrieve information, even when their systems differed.",
+        "By the end of 1990, Berners-Lee had developed the basic components of the web and a functioning server and browser. The first website explained the project itself. It helped readers understand the system and follow links to further information.",
+        "On 30 April 1993, CERN placed the web software in the public domain. A subsequent release used an open licence. Those decisions helped make the technology available far beyond the laboratory."
+      ],
+      "why": "An automated newsroom is possible partly because the web provides a common way to publish and link to information. The most useful feature here may still be the humble hyperlink: it lets you inspect the evidence instead of merely accepting our summary.",
+      "sources": [
+        {
+          "publisher": "CERN",
+          "title": "The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "dateLabel": "historical reference"
+        },
+        {
+          "publisher": "W3C",
+          "title": "Web history",
+          "url": "https://www.w3.org/about/history/",
+          "dateLabel": "historical reference"
+        }
+      ]
+    }
+  ]
+}

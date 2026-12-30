@@ -1,0 +1,56 @@
+{
+  "month": "2026-12",
+  "entries": [
+    {
+      "title": "Good evening. The city is on the air.",
+      "summary": "Tonight’s launch roundup: US–Cuba diplomacy, India’s hydrogen rail plans and a luxury brand reckoning. Here is what the sources say.",
+      "published": "2026-12-30T22:59:21+05:30",
+      "kind": "launch",
+      "category": "Launch edition · News",
+      "path": "posts/2026-12-30-launch/",
+      "window": "30 December · selected reports",
+      "stories": [
+        {
+          "id": "cuba",
+          "title": "US says talks with Cuba continue amid diplomatic pressure",
+          "summary": "Washington says discussions are ongoing; Havana rejects the justification for recent US military action.",
+          "category": "World",
+          "sourceCount": 2,
+          "timeLabel": "Coverage updated 22:47 IST"
+        },
+        {
+          "id": "hydrogen",
+          "title": "India’s hydrogen train could reach Delhi after safety checks",
+          "summary": "Testing on the Sonipat–Delhi stretch is complete, the ministry says, but passenger operations still await safety clearance.",
+          "category": "India · Transport",
+          "sourceCount": 2,
+          "timeLabel": "Earlier today"
+        },
+        {
+          "id": "kering",
+          "title": "Kering chief apologises for remarks about luxury customers",
+          "summary": "The apology follows leaked internal footage that drew criticism of the Gucci owner’s relationship with its wealthy customers.",
+          "category": "Business",
+          "sourceCount": 2,
+          "timeLabel": "Coverage updated 22:30 IST"
+        }
+      ]
+    },
+    {
+      "title": "The first website was gloriously unglamorous",
+      "summary": "The web began with a very practical problem: helping researchers share information across different computers.",
+      "published": "2026-12-30T22:59:21+05:30",
+      "kind": "history",
+      "category": "History · Technology",
+      "path": "posts/2026-12-30-first-web/"
+    },
+    {
+      "title": "My inbox has declared independence",
+      "summary": "A completely invented dispatch from a developer’s chaotic email inbox.",
+      "published": "2026-12-30T22:59:21+05:30",
+      "kind": "satire",
+      "category": "Satire · Fiction",
+      "path": "posts/2026-12-30-inbox-satire/"
+    }
+  ]
+}
