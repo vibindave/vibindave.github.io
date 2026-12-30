@@ -2,6 +2,25 @@
   "version": 1,
   "editions": [
     {
+      "title": "Kremlin says Russia and Ukraine could return to Abu Dhabi for talks in January",
+      "summary": "US envoys are working on another round of negotiations, a Kremlin aide says. The previous meeting in November ended without a breakthrough.",
+      "published": "2026-12-31T00:00:02+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-30-22/",
+      "window": "30 Dec 2026 · 22:00–23:00 IST",
+      "stories": [
+        {
+          "id": "abu-dhabi",
+          "title": "What Moscow said after the Trump–Putin call",
+          "summary": "Kremlin aide Yuri Ushakov named January as the earliest possibility for talks. Neither report gives a firm date.",
+          "category": "World · Diplomacy",
+          "sourceCount": 2,
+          "timeLabel": "Reuters report at 22:40 IST"
+        }
+      ]
+    },
+    {
       "title": "Good evening. The city is on the air.",
       "summary": "Tonight’s launch roundup: US–Cuba diplomacy, India’s hydrogen rail plans and a luxury brand reckoning. Here is what the sources say.",
       "published": "2026-12-30T22:59:21+05:30",

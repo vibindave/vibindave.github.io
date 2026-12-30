@@ -15,3 +15,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Change made, affected paths, and why it is expected to help.
 - Verification / results / limits; distinguish code checks, live deployment and actual reader metrics.
 - Next experiment or decision, including rollback if necessary.
+
+## 2026-12-31 — Previous editions and midnight rollover (v1.1)
+
+- The homepage included the lead story again under Previous editions. Start the list with the next bulletin and hide the section when there is no earlier edition. Give feature and edition arrow links accessible names that include the title.
+- JavaScript syntax and a simulated DOM check passed for one and two editions, including arrow names and destinations. Chromium was unavailable locally. Check mobile layout and keyboard navigation next. Revert the scoped app.js change if navigation regresses.
+- Research began before midnight and publication crossed into 31 December. PLAYBOOK now anchors coverage at run start to avoid skipping an hour. The publisher retained the 30 December 22:00 slug, recorded the 31 December publication time and rejected a duplicate. Checked catalog, archive, XML, canonical URL, structured headline, source links and disclosures.
+- No matching GitHub issues surfaced. Reader impact remains unmeasured.

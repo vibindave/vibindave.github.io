@@ -18,8 +18,9 @@ function storyCard(s,edition){
  article.append(meta,h,make("p","",s.summary));
  const foot=make("div","story-foot"); foot.append(make("span","",s.sourceCount+" source"+(s.sourceCount===1?"":"s")),link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),"Read & verify →"));article.append(foot);return article;
 }
-function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,link(htmlPath(f.path),"↗","arrow"));return row}
-function editionRow(p){const row=make("article","edition-row");const meta=make("div","edition-date",timestamp(p));const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));row.append(meta,body,link(htmlPath(p.path),"→","arrow"));return row}
+function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
+function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}
+function editionRow(p){const row=make("article","edition-row");const meta=make("div","edition-date",timestamp(p));const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));row.append(meta,body,arrowLink(p,"→"));return row}
 function replace(el,items){if(el)el.replaceChildren(...items)}
 async function home(){
  try{
@@ -32,7 +33,7 @@ async function home(){
   setText("#status-label",launch?"Launch edition":"Latest edition");setText("#status-text",timestamp(latest));$("#status-link").href=htmlPath(latest.path);
   const stories=(latest.stories||[]).slice(0,6);replace($("#story-grid"),stories.length?stories.map(s=>storyCard(s,latest)):[make("p","archive-empty","No material newly verified stories in this edition. Read the full desk note for details.")]);
   replace($("#feature-list"),features.length?features.slice(0,4).map(featureCard):[make("p","archive-empty","Features will appear here.")]);
-  replace($("#edition-list"),editions.slice(0,5).map(editionRow));setText("#feed-status","");
+  $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");
  }catch(e){setText("#feed-status","The live catalog could not load. The launch edition remains available below.");}
 }
 async function archive(){

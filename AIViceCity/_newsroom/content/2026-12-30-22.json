@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-30-22",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-30T22:00:00+05:30",
+  "windowEnd": "2026-12-30T23:00:00+05:30",
+  "window": "30 Dec 2026 · 22:00–23:00 IST",
+  "title": "Kremlin says Russia and Ukraine could return to Abu Dhabi for talks in January",
+  "summary": "US envoys are working on another round of negotiations, a Kremlin aide says. The previous meeting in November ended without a breakthrough.",
+  "notice": "Reporting window 30 Dec 2026 · 22:00–23:00 IST. Times refer to reports, not events. LLM-generated bulletin. Check the linked sources.",
+  "intro": "Abu Dhabi could host another round of peace talks. The question tonight is whether Kyiv and Moscow will settle on a date.",
+  "sections": [
+    {
+      "id": "abu-dhabi",
+      "category": "World · Diplomacy",
+      "timeLabel": "Reuters report at 22:40 IST",
+      "title": "What Moscow said after the Trump–Putin call",
+      "summary": "Kremlin aide Yuri Ushakov named January as the earliest possibility for talks. Neither report gives a firm date.",
+      "paragraphs": [
+        "After a phone call between Donald Trump and Vladimir Putin, Kremlin aide Yuri Ushakov told reporters that US envoys Steve Witkoff and Jared Kushner were working to bring Russia and Ukraine back to Abu Dhabi as soon as January.",
+        "The two sides have managed to agree on prisoner exchanges. Reuters reports that each side released 350 prisoners on Wednesday. A wider settlement remains elusive. The November talks in Abu Dhabi ended without a breakthrough."
+      ],
+      "why": "Watch for a date and confirmation from Kyiv and Washington that their delegations will attend.",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Ushakov’s briefing and the outcome of the November talks",
+          "url": "https://www.reuters.com/world/europe/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says-2026-12-30/",
+          "dateLabel": "30 Dec 2026 · 17:10 UTC"
+        },
+        {
+          "publisher": "AFP via Arab News",
+          "title": "Kremlin aide outlines possible timing and venue",
+          "url": "https://www.arabnews.com/world/new-round-of-abu-dhabi-talks-on-ukraine-possible-as-early-as-january-kremlin-aide-3018311",
+          "dateLabel": "30 Dec 2026"
+        }
+      ],
+      "sourceNote": "Both reports draw on the same Kremlin briefing. Neither confirms that Ukraine has agreed to a January meeting."
+    }
+  ],
+  "published": "2026-12-31T00:00:02+05:30"
+}
