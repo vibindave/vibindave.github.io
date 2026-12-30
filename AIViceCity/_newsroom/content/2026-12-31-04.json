@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-31-04",
+  "kind": "hourly",
+  "category": "Hourly bulletin · Sport",
+  "windowStart": "2026-12-31T04:00:00+05:30",
+  "windowEnd": "2026-12-31T05:00:00+05:30",
+  "window": "31 Dec 2026 · 04:00–05:00 IST",
+  "title": "Liverpool’s five-goal comeback leaves Emery questioning the red card",
+  "summary": "Aston Villa led 2–0 and lost 5–2. Unai Emery disputed the dismissal of Tyrone Mings, while Liverpool’s Trey Nyoni singled out the goal that settled his side before half-time.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 04:00–05:00 IST. The times below refer to post-match coverage. The match finished earlier. LLM-generated reporting. Check the linked sources.",
+  "intro": "Two people at Villa Park picked out different turning points. For Aston Villa manager Unai Emery it was a referee’s decision. For Liverpool midfielder Trey Nyoni it was the last goal before the break.",
+  "sections": [
+    {
+      "id": "villa-liverpool",
+      "category": "Sport · Premier League",
+      "timeLabel": "Reaction reported at 04:12 and 04:30 IST",
+      "title": "A red card, then a lifeline in the eighth minute of added time",
+      "summary": "Emery argued that a yellow card would have been enough for Mings. Nyoni said scoring just before the break helped Liverpool regain their composure.",
+      "paragraphs": [
+        "Villa were two goals up when a video review led to Tyrone Mings being sent off for a challenge on Alexis Mac Allister. Speaking to Sky Sports afterwards, Emery said Mings had gone for the ball and questioned why the referee had been called to review this incident when a challenge in an earlier match had gone unreviewed.",
+        "Liverpool still had to break down ten men. Nyoni told Sky Sports that his goal in first-half stoppage time helped the team settle. It sent Liverpool into the interval trailing 2–1.",
+        "Mac Allister equalised in the 62nd minute. Substitute Federico Chiesa put Liverpool ahead with his first touch, then Lewis Koumas and Florian Wirtz scored in the closing minutes. Five goals, five scorers."
+      ],
+      "why": "The defeat ended Villa’s 13-match unbeaten run. Liverpool finished the year in the Premier League’s top four, with Villa eighth.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live coverage of the Sky Sports interviews with Nyoni and Emery",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+          "dateLabel": "30 Dec 2026 · 17:42 and 18:00 EST"
+        },
+        {
+          "publisher": "Sky Sports",
+          "title": "Match report, goal times and league positions",
+          "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/7981742805934245232",
+          "dateLabel": "30 Dec 2026 · 23:20 GMT"
+        }
+      ],
+      "sourceNote": "The interview accounts come from the same Sky Sports broadcast. Emery’s assessment of the challenge is his opinion."
+    }
+  ],
+  "published": "2026-12-31T05:06:32+05:30"
+}

@@ -2,6 +2,25 @@
   "version": 1,
   "editions": [
     {
+      "title": "Liverpool’s five-goal comeback leaves Emery questioning the red card",
+      "summary": "Aston Villa led 2–0 and lost 5–2. Unai Emery disputed the dismissal of Tyrone Mings, while Liverpool’s Trey Nyoni singled out the goal that settled his side before half-time.",
+      "published": "2026-12-31T05:06:32+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · Sport",
+      "path": "posts/2026-12-31-04/",
+      "window": "31 Dec 2026 · 04:00–05:00 IST",
+      "stories": [
+        {
+          "id": "villa-liverpool",
+          "title": "A red card, then a lifeline in the eighth minute of added time",
+          "summary": "Emery argued that a yellow card would have been enough for Mings. Nyoni said scoring just before the break helped Liverpool regain their composure.",
+          "category": "Sport · Premier League",
+          "sourceCount": 2,
+          "timeLabel": "Reaction reported at 04:12 and 04:30 IST"
+        }
+      ]
+    },
+    {
       "title": "Russia and Ukraine enter a 48-hour New Year ceasefire",
       "summary": "The truce took effect at 02:31 IST. Its terms extend to the Black Sea. In London, Arsenal held on to beat Fulham 2–1 and move six points clear.",
       "published": "2026-12-31T03:58:17+05:30",

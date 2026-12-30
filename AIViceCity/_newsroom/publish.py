@@ -112,6 +112,44 @@ def item(post,path):
     return entry
 def merged(items,entry):
     return sorted([x for x in items if x["path"]!=entry["path"]]+[entry],key=key,reverse=True)
+def render_front(catalog):
+    """Keep the static lead and headlines usable before or without JavaScript."""
+    front=(ROOT/"index.html").read_text(encoding="utf-8")
+    if not catalog["editions"]:return front
+    lead=catalog["editions"][0]
+    path=lead["path"]
+    require(re.fullmatch(r"posts/[a-z0-9-]+/",path),"Bad front-page path")
+    stamp=key(lead).astimezone(IST).strftime("%d %b %Y · %H:%M IST")
+    label="Launch edition" if lead["kind"]=="launch" else "Latest edition"
+    strip=(f'<div class="strip"><span class="pill" id="status-label">{label}</span>'
+           f'<span><strong id="status-text">{stamp}</strong> · Newsroom publication time</span>'
+           f'<a id="status-link" href="{path}">Open edition →</a></div>')
+    hero=(f'<div class="hero-copy"><div class="eyebrow" id="hero-label">{label}</div>'
+          f'<h1 id="hero-title">{esc(lead["title"])}</h1><p id="hero-summary">{esc(lead["summary"])}</p>'
+          f'<span class="hero-meta" id="hero-meta">{stamp} · {esc(lead.get("window",""))}</span>'
+          f'<a class="primary" id="hero-link" href="{path}">Read the full bulletin →</a></div>')
+    cards=[]
+    for story in lead.get("stories",[])[:6]:
+        require(SLUG.fullmatch(story["id"]),"Invalid story anchor")
+        url=path+"#"+story["id"]
+        count=int(story["sourceCount"])
+        sources="source" if count==1 else "sources"
+        cards.append(f'<article class="story"><div class="meta"><span class="label">{esc(story["category"])}</span>'
+                     f'<span class="muted">{esc(story.get("timeLabel",""))}</span></div>'
+                     f'<h3><a href="{url}">{esc(story["title"])}</a></h3><p>{esc(story["summary"])}</p>'
+                     f'<div class="story-foot"><span>{count} {sources}</span><a href="{url}">Read &amp; verify →</a></div></article>')
+    grid='<div class="story-grid" id="story-grid">'+("\n".join(cards) or
+          f'<p class="archive-empty"><a href="{path}">Read the quiet-hour desk note</a></p>')+'</div>'
+    for start,end,block in [('<div class="strip">','<section class="hero"',strip),
+                            ('<div class="hero-copy">','<figure class="hero-visual"',hero),
+                            ('<div class="story-grid" id="story-grid">','</section>',grid)]:
+        require(front.count(start)==1,"Missing or repeated homepage marker "+start)
+        i=front.index(start)
+        j=front.index(end,i)
+        require('<section ' not in front[i:j],"Homepage section boundary changed")
+        front=front[:i]+block+"\n"+front[j:]
+    return front
+
 def write_feed(catalog):
     rss=ET.Element("rss",version="2.0");channel=ET.SubElement(rss,"channel")
     for k,v in (("title","AIViceCity"),("link",BASE),("description","LLM-generated news bulletins and features. Check linked original sources."),("language","en-in")):ET.SubElement(channel,k).text=v
@@ -148,6 +186,8 @@ def main():
     catalog[bucket]=merged(catalog[bucket],entry)[:(48 if bucket=="editions" else 12)]
     page=render(post,path)
     require("{{" not in page,"Unfilled page template token")
+    front=render_front(catalog)
     write(target,page);js(source,post);js(archive_path,archive);js(ROOT/"data/catalog.json",catalog);write_feed(catalog);write_sitemap()
+    write(ROOT/"index.html",front)
     print("Published locally:",BASE+path)
 if __name__=="__main__":main()
