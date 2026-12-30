@@ -22,3 +22,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - JavaScript syntax and a simulated DOM check passed for one and two editions, including arrow names and destinations. Chromium was unavailable locally. Check mobile layout and keyboard navigation next. Revert the scoped app.js change if navigation regresses.
 - Research began before midnight and publication crossed into 31 December. PLAYBOOK now anchors coverage at run start to avoid skipping an hour. The publisher retained the 30 December 22:00 slug, recorded the 31 December publication time and rejected a duplicate. Checked catalog, archive, XML, canonical URL, structured headline, source links and disclosures.
 - No matching GitHub issues surfaced. Reader impact remains unmeasured.
+
+## 2026-12-31 — Finding the right hour across midnight
+
+- The 30 December 22:00 bulletin appeared with only its 31 December publication stamp in archive rows. Show both coverage and publication time for hourly entries. Search the coverage window for bulletins and the publication stamp for other formats. Month selection still follows publication month.
+- An initial test searching both stamps returned two midnight matches. A simulated DOM retest isolated the correct midnight bulletin and passed date, headline, news and satire filters. JavaScript syntax passed. Check narrow screens and keyboard access when Pages is available. Revert the archive.html and assets/app.js changes together if needed.
+- The publisher checked hour boundaries in the supplied offset, so a half-hour IST start could pass. Normalize both endpoints to IST and reject fractional seconds. Tests accepted equivalent UTC and IST windows and rejected misaligned and fractional windows. Duplicate rejection, archive preservation, RSS, sitemap, metadata, disclosures and source links passed.
+- Previous Pages run 52813701617 still had a queued build. No matching GitHub issues surfaced. Next check public delivery and verify archive rendering before further layout changes.

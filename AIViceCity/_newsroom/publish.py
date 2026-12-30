@@ -48,10 +48,10 @@ def validate(post):
     require(isinstance(sections,list),"Sections must be an array")
     require(sections or (post["kind"]=="hourly" and nonempty(post.get("intro"))),"Expected sections, or a quiet-hour intro")
     if post["kind"]=="hourly":
-        start=parse(post["windowStart"]);end=parse(post["windowEnd"])
+        start=parse(post["windowStart"]).astimezone(IST);end=parse(post["windowEnd"]).astimezone(IST)
         require(end-start==timedelta(hours=1),"Hourly window must be exactly one hour")
         require(end<=parsed,"Hourly window must end by publication")
-        require(start.minute==end.minute==start.second==end.second==0,"Use whole-hour boundaries")
+        require(start.minute==start.second==start.microsecond==0,"Use whole-hour boundaries in IST")
         require(post["slug"]==start.astimezone(IST).strftime("%Y-%m-%d-%H"),"Hourly slug is start of IST window")
         require(nonempty(post.get("window")),"Human-readable hourly window required")
     if post["kind"]=="satire": require("fiction" in (post["category"]+" "+post["notice"]).lower(),"Satire must say fiction")

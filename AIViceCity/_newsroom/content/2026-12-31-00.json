@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-31-00",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T00:00:00+05:30",
+  "windowEnd": "2026-12-31T01:00:00+05:30",
+  "window": "31 Dec 2026 · 00:00–01:00 IST",
+  "title": "Fed minutes show near agreement on more US rate rises in 2027",
+  "summary": "Almost everyone at the December meeting expected more increases. Two participants were open to bigger steps if inflation stayed stubbornly high.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 00:00–01:00 IST. The time below marks the release of the minutes. LLM-generated reporting. Check the original sources.",
+  "intro": "At half past midnight in India, the US Federal Reserve opened a window into a debate from three weeks ago. How fast might it raise interest rates if inflation refuses to budge?",
+  "sections": [
+    {
+      "id": "fed-minutes",
+      "category": "Economy · United States",
+      "timeLabel": "Minutes released at 00:30 IST",
+      "title": "Why two officials weighed a bigger step",
+      "summary": "The Fed raised rates by a quarter point in December. Its newly released minutes show that two participants also considered half a point.",
+      "paragraphs": [
+        "At the 8–9 December meeting, two participants saw a case for raising rates by half a percentage point. Both ultimately favoured a quarter point. Every voting member backed that smaller increase, taking the target range to 4%–4.25%.",
+        "The minutes show why the size of the next move is still in play. Some officials saw price pressures spreading and lasting longer than expected. Two said a rise larger than a quarter point could make sense if inflation failed to move convincingly towards the Fed’s 2% goal.",
+        "Almost all participants expected to need further increases under their most likely economic scenarios. They left the timing and size of future moves open."
+      ],
+      "why": "A quarter-point rise takes a 4% rate to 4.25%. A half-point rise takes it to 4.5%. Those examples illustrate the choice officials debated. The release itself left rates unchanged.",
+      "sources": [
+        {
+          "publisher": "Federal Reserve",
+          "title": "December meeting minutes, especially page 10 (PDF)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf?mod=livecoverage_web",
+          "dateLabel": "Meeting held 8–9 Dec 2026"
+        },
+        {
+          "publisher": "Federal Reserve",
+          "title": "December calendar and release time",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "dateLabel": "30 Dec 2026 · 14:00 EST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "How inflation shaped the Fed’s outlook for 2027",
+          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+          "dateLabel": "30 Dec 2026"
+        }
+      ]
+    }
+  ],
+  "published": "2026-12-31T01:01:35+05:30"
+}
