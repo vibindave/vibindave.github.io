@@ -2,6 +2,25 @@
   "version": 1,
   "editions": [
     {
+      "title": "From Raya’s hands to Tzolis’s feet, how Arsenal took a 2–1 lead at Fulham",
+      "summary": "Fulham struck first. Then Piero Hincapié equalised and a throw from Arsenal goalkeeper David Raya set up a 41st-minute turnaround.",
+      "published": "2026-12-31T03:00:29+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · Sport",
+      "path": "posts/2026-12-31-01/",
+      "window": "31 Dec 2026 · 01:00–02:00 IST",
+      "stories": [
+        {
+          "id": "raya-throw",
+          "title": "One throw took midfield out of the move",
+          "summary": "David Raya found Kai Havertz beyond halfway. Havertz drew out Bernd Leno and squared for Christos Tzolis to put Arsenal ahead before the break.",
+          "category": "Sport · Premier League",
+          "sourceCount": 2,
+          "timeLabel": "Goal reported at 01:43 IST"
+        }
+      ]
+    },
+    {
       "title": "Fed minutes show near agreement on more US rate rises in 2027",
       "summary": "Almost everyone at the December meeting expected more increases. Two participants were open to bigger steps if inflation stayed stubbornly high.",
       "published": "2026-12-31T01:01:35+05:30",

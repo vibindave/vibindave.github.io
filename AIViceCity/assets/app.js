@@ -39,11 +39,23 @@ async function home(){
   $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");
  }catch(e){setText("#feed-status","The live catalog could not load. The launch edition remains available below.");}
 }
+function matchesArchive(p,q){
+ if(!q)return true;
+ const hourly=p.kind==="hourly" && p.window;
+ // A bare clock time selects the start, never the previous edition's end.
+ if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
+  const start=hourly && p.window.match(/(\d{2}:\d{2})\s*[–-]/);
+  return Boolean(start && start[1]===q);
+ }
+ const fields=[p.title,p.summary,p.category,hourly?p.window:timestamp(p),
+  ...(p.stories||[]).map(s=>s.title+" "+s.category+" "+s.summary)];
+ return fields.join(" ").toLowerCase().includes(q);
+}
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
  let posts=[],page=1,loadSequence=0;const pageSize=15;
- function draw(){const q=searchEl.value.trim().toLowerCase(),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&(!q||[p.title,p.summary,p.category,p.kind==="hourly"&&p.window?p.window:timestamp(p),...(p.stories||[]).map(s=>s.title+" "+s.category+" "+s.summary)].join(" ").toLowerCase().includes(q))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(editionRow):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
+ function draw(){const q=searchEl.value.trim().toLowerCase(),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(editionRow):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
  async function load(){const seq=++loadSequence;replace(results,[make("p","skeleton","Loading archive…")]);try{const m=monthEl.value;if(!/^\d{4}-\d{2}$/.test(m))throw Error("Invalid month");const data=await json("data/archive/"+m+".json");if(seq!==loadSequence)return;posts=data.entries||[];page=1;draw()}catch(e){if(seq!==loadSequence)return;posts=[];replace(results,[make("p","archive-empty","Unable to load this month. Please try again.")]);setText("#archive-count","");prev.disabled=next.disabled=true;}}
  try{const catalog=await json("data/catalog.json");for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the launch edition.")]);}
  monthEl.addEventListener("change",load);kindEl.addEventListener("change",()=>{page=1;draw()});searchEl.addEventListener("input",()=>{page=1;draw()});prev.addEventListener("click",()=>{if(page>1){page--;draw()}});next.addEventListener("click",()=>{page++;draw()});

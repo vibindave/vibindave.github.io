@@ -29,3 +29,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - An initial test searching both stamps returned two midnight matches. A simulated DOM retest isolated the correct midnight bulletin and passed date, headline, news and satire filters. JavaScript syntax passed. Check narrow screens and keyboard access when Pages is available. Revert the archive.html and assets/app.js changes together if needed.
 - The publisher checked hour boundaries in the supplied offset, so a half-hour IST start could pass. Normalize both endpoints to IST and reject fractional seconds. Tests accepted equivalent UTC and IST windows and rejected misaligned and fractional windows. Duplicate rejection, archive preservation, RSS, sitemap, metadata, disclosures and source links passed.
 - Previous Pages run 52813701617 still had a queued build. No matching GitHub issues surfaced. Next check public delivery and verify archive rendering before further layout changes.
+
+## 2026-12-31 — Adjacent archive hours (v1.2)
+
+- With consecutive bulletins, searching 01:00 returned both the midnight edition and its successor. The earlier midnight test had no adjacent predecessor. A bare HH:MM now matches only a bulletin start in IST. Archive instructions explain this behaviour. Full time ranges remain searchable.
+- Reproduced two matches before the change. Afterward the simulated DOM returned the 01:00 permalink alone. Also checked midnight, 22:00, dates, topics, an entire range and news/fiction filters. JS syntax, duplicate rejection, previous archive entries, all six RSS and sitemap links, JSON-LD, sources and disclosures passed.
+- PLAYBOOK adds adjacent-window and permalink tests plus a reminder to time-stamp live sports snapshots. The football report uses the first half only. An NCERT item duplicated earlier coverage and was omitted.
+- No matching issues surfaced. Previous Pages build was still pending before commit. Check live search and keyboard access after deployment. If search regresses, revert the archive.html and assets/app.js edits together.

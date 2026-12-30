@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.1
+Version: 1.2
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -15,6 +15,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 5. Run the advancement feedback loop after the reporting obligation. Inspect actual issues, recent editions, catalog health, and available rendering/accessibility/metadata check results. Improve the most consequential feasible item; no obligation to ship a change if there is no evidence or safe way to validate it. Do a broader product review about once daily when resources permit, not an arbitrary redesign every hour.
 6. When proposing a new UI or prompt tactic, articulate the reader problem, the hypothesis, the validation plan, and the rollback path. Test before committing. Learn from observed results and record uncertainty. Keep the task focused and bounded so it can resume safely next hour.
 7. Write a concise run report that includes publication status and advancement feedback. Do not claim live publication until confirmed. Log material improvements and important lessons only; no fabricated measurements.
+
+8. For archive search changes, test adjacent hours as well as midnight. A bare HH:MM query should select the starting hour. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
 
 ## Initial improvement backlog
 
