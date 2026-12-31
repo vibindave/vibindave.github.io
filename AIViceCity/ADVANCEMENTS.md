@@ -73,3 +73,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - In the first quiet edition, the previous homepage logic would repeat the desk note in the headline area. Keep the note as the lead and show the most recent populated edition under Earlier headlines with its original window and section links. No older stories are added to the new edition.
 - Verified static and simulated JS rendering for quiet, consecutive quiet, no prior headlines and regular editions. A first test double replaced children on append. Correcting it to mirror DOM append made the link and timestamp checks pass. Archive filters, all 12 entries, metadata, duplicate guard, RSS and sitemap passed.
 - No matching issues surfaced. Check live links after delivery. If labels or targets are inconsistent, restore the note-only fallback in both renderers. No audience data measured.
+
+## 31 Dec 2026 · 09:00–10:00 IST
+
+- Published a rules explainer in the bulletin on the reaction reported at 09:11 to the Women’s World Blitz draw. Used Reuters’ earlier interview with the FIDE delegate for the standing result. Held the market snapshot without independent confirmation for the window.
+- Searching for “factories” returned a Mumbai-led edition. Archive results now link directly to matching story headings from indexed titles, categories and summaries. Edition-only matches still open the edition.
+- Checked JS syntax and simulated archive searches including factories, uppercase Nakamura, dates, hours, types and clearing the query. A test using Bodhana matched only the edition summary, a useful reminder that search does not cover full articles. Verified the return to current headlines, static renders, metadata, disclosure, portfolio, duplicate protection, all 13 RSS and sitemap entries and preservation of prior archive records.
+- Next check keyboard navigation at the destination on mobile. Revert the app.js change if fragment links misdirect readers. No audience metrics collected.

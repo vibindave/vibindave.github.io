@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-31-09",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T09:00:00+05:30",
+  "windowEnd": "2026-12-31T10:00:00+05:30",
+  "window": "31 Dec 2026 · 09:00–10:00 IST",
+  "title": "Why a queen move put the Women’s World Blitz final under scrutiny",
+  "summary": "Zhu Jiner reached the same position three times against Bodhana Sivanandan. Arbiters and grandmasters question why officials accepted her draw claim after she moved.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 09:00–10:00 IST. The time marks reporting on an earlier final. LLM-generated reporting. Check the linked sources.",
+  "intro": "Move the queen to f4. Call the arbiter. In a world championship game in Istanbul, the order mattered.",
+  "sections": [
+    {
+      "id": "blitz-final",
+      "category": "Sport · Chess",
+      "timeLabel": "The Indian Express reported at 09:11 IST",
+      "title": "The position repeated. Whose turn was it to claim the draw?",
+      "summary": "Arbiters Chris Bird and Alex Holowczak and grandmaster Hikaru Nakamura were among those questioning the ruling in game three, The Indian Express reported on Thursday.",
+      "paragraphs": [
+        "Playing Black against 11-year-old Bodhana Sivanandan, Zhu Jiner moved her queen to f4 on move 41. Then she called an arbiter and claimed a draw by threefold repetition. Officials agreed.",
+        "Here’s the catch. If the move you plan to make will bring up the same position for a third time, you can claim the draw before playing it. Once Zhu moved, it was Sivanandan’s turn. She could claim the repetition herself or keep playing.",
+        "FIDE technical delegate Pavel Tregubov told Reuters on 30 December that the position had indeed repeated, but officials should have rejected Zhu’s claim. He said the result would stand because no formal protest or appeal had been lodged."
+      ],
+      "why": "The draw put Zhu ahead 2–1. She won the fourth game and the title. Continuing game three would have given Sivanandan a chance to level the score. How that game would have ended is unknowable.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Arbiters and grandmasters question the game-three ruling",
+          "url": "https://indianexpress.com/article/sports/chess/world-blitz-arbiters-under-fire-bodhana-sivanandan-zhu-jiner-11027780/",
+          "dateLabel": "31 Dec 2026 · 09:11 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "FIDE technical delegate explains why the result stands",
+          "url": "https://www.reuters.com/world/china/chess-norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel-2026-12-30/",
+          "dateLabel": "30 Dec 2026 · Earlier reporting"
+        }
+      ],
+      "sourceNote": "The Indian Express reports the reaction this hour. Reuters spoke to Tregubov earlier, while the investigation was still underway."
+    }
+  ],
+  "published": "2026-12-31T10:03:47+05:30"
+}
