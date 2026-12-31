@@ -2,6 +2,16 @@
   "month": "2026-12",
   "entries": [
     {
+      "title": "Quiet hour · The 8 am desk note for 31 December",
+      "summary": "We couldn’t verify a significant new development between 8 and 9 am IST. The earlier bulletin covers Mumbai’s station upgrades and China’s factory survey.",
+      "published": "2026-12-31T09:03:51+05:30",
+      "kind": "hourly",
+      "category": "Quiet hour · Desk note",
+      "path": "posts/2026-12-31-08/",
+      "window": "31 Dec 2026 · 08:00–09:00 IST",
+      "stories": []
+    },
+    {
       "title": "Mumbai looks above the tracks for space at 17 suburban stations",
       "summary": "Five of 17 stations have completed improvement work, a progress report says. At Dadar, a deck is taking shape above three platforms. In China, factories are making more even as new orders weaken.",
       "published": "2026-12-31T08:03:36+05:30",

@@ -67,3 +67,9 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The archive’s script-free view offered only the launch edition and left a loading message and inactive controls visible. The publisher now generates up to 12 recent links in archive.html and hides those controls without JavaScript. The full monthly JSON archive and interactive search remain unchanged.
 - Verified all 11 links and their order, satire label, coverage window, repeated rendering, a synthetic 12-entry cutoff, HTML escaping and path rejection. Simulated archive filters, story sharing and time-zone checks passed. Checked the bulletin, duplicate guard, source links, homepage, RSS, sitemap, disclosures and structured headline.
 - No matching feedback issues surfaced. Check the script-free mobile layout next. If the fallback regresses, revert the archive markup and render_archive calls together. Monthly navigation still needs JavaScript.
+
+## 2026-12-31 — Quiet-hour navigation (v1.6)
+
+- In the first quiet edition, the previous homepage logic would repeat the desk note in the headline area. Keep the note as the lead and show the most recent populated edition under Earlier headlines with its original window and section links. No older stories are added to the new edition.
+- Verified static and simulated JS rendering for quiet, consecutive quiet, no prior headlines and regular editions. A first test double replaced children on append. Correcting it to mirror DOM append made the link and timestamp checks pass. Archive filters, all 12 entries, metadata, duplicate guard, RSS and sitemap passed.
+- No matching issues surfaced. Check live links after delivery. If labels or targets are inconsistent, restore the note-only fallback in both renderers. No audience data measured.

@@ -34,7 +34,18 @@ async function home(){
   setText("#hero-title",latest.title);setText("#hero-summary",latest.summary);setText("#hero-meta",latest.window?"Coverage · "+latest.window:(launch?"Launch edition":"Latest edition"));setText("#hero-label",launch?"LAUNCH EDITION":"THE LATEST BULLETIN");
   const hero=$("#hero-link");hero.href=htmlPath(latest.path);
   setText("#status-label",launch?"Launch edition":"Latest edition");setText("#status-text",timestamp(latest));$("#status-link").href=htmlPath(latest.path);
-  const stories=(latest.stories||[]).slice(0,6);replace($("#story-grid"),stories.length?stories.map(s=>storyCard(s,latest)):[make("p","archive-empty","No material newly verified stories in this edition. Read the full desk note for details.")]);
+  const quiet=latest.kind==="hourly"&&!latest.stories?.length;
+  if(quiet){
+   setText("#hero-label","Quiet hour");
+   setText("#status-label","Quiet hour");
+  }
+  hero.textContent=quiet?"Read the desk note →":"Read the full bulletin →";
+  const source=editions.find(e=>e.stories?.length)||latest;
+  const earlier=source!==latest;
+  setText("#headlines",earlier?"Earlier headlines":quiet?"From the desk":"The headlines");
+  const cards=(source.stories||[]).slice(0,6).map(s=>storyCard(
+   earlier?{...s,timeLabel:source.window||timestamp(source)}:s,source));
+  replace($("#story-grid"),cards.length?cards:[link(htmlPath(latest.path),"Read the quiet-hour desk note","archive-empty")]);
   replace($("#feature-list"),features.length?features.slice(0,4).map(featureCard):[make("p","archive-empty","Features will appear here.")]);
   $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");
  }catch(e){setText("#feed-status","The live catalog could not load. You can still read the edition shown above.");}

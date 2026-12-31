@@ -133,21 +133,30 @@ def render_front(catalog):
     stamp=key(lead).astimezone(IST).strftime("%d %b %Y · %H:%M IST")
     label="Launch edition" if lead["kind"]=="launch" else "Latest edition"
     coverage="Coverage · "+lead["window"] if lead.get("window") else label
+    quiet=lead["kind"]=="hourly" and not lead.get("stories")
+    if quiet:label="Quiet hour"
+    cta="Read the desk note" if quiet else "Read the full bulletin"
     strip=(f'<div class="strip"><span class="pill" id="status-label">{label}</span>'
            f'<span><strong id="status-text">{stamp}</strong> · Newsroom publication time</span>'
            f'<a id="status-link" href="{path}">Open edition →</a></div>')
     hero=(f'<div class="hero-copy"><div class="eyebrow" id="hero-label">{label}</div>'
           f'<h1 id="hero-title">{esc(lead["title"])}</h1><p id="hero-summary">{esc(lead["summary"])}</p>'
           f'<span class="hero-meta" id="hero-meta">{esc(coverage)}</span>'
-          f'<a class="primary" id="hero-link" href="{path}">Read the full bulletin →</a></div>')
+          f'<a class="primary" id="hero-link" href="{path}">{cta} →</a></div>')
     cards=[]
-    for story in lead.get("stories",[])[:6]:
+    source=next((e for e in catalog["editions"] if e.get("stories")),lead)
+    story_path=source["path"]
+    require(re.fullmatch(r"posts/[a-z0-9-]+/",story_path),"Invalid headline path")
+    earlier=source is not lead
+    heading="Earlier headlines" if earlier else ("From the desk" if quiet else "The headlines")
+    for story in source.get("stories",[])[:6]:
         require(SLUG.fullmatch(story["id"]),"Invalid story anchor")
-        url=path+"#"+story["id"]
+        url=story_path+"#"+story["id"]
+        when=source["window"] if earlier else story.get("timeLabel","")
         count=int(story["sourceCount"])
         sources="source" if count==1 else "sources"
         cards.append(f'<article class="story"><div class="meta"><span class="label">{esc(story["category"])}</span>'
-                     f'<span class="muted">{esc(story.get("timeLabel",""))}</span></div>'
+                     f'<span class="muted">{esc(when)}</span></div>'
                      f'<h3><a href="{url}">{esc(story["title"])}</a></h3><p>{esc(story["summary"])}</p>'
                      f'<div class="story-foot"><span>{count} {sources}</span><a href="{url}">Read &amp; verify →</a></div></article>')
     grid='<div class="story-grid" id="story-grid">'+("\n".join(cards) or
@@ -171,7 +180,7 @@ def render_front(catalog):
         j=front.index(end,i)
         require('<section ' not in front[i:j],"Homepage section boundary changed")
         front=front[:i]+block+"\n"+front[j:]
-    return front
+    return re.sub(r'(<h2 id="headlines">)[^<]*(</h2>)',lambda m:m[1]+heading+m[2],front,count=1)
 
 def render_archive(catalog):
     """Offer direct links without scripts, bounded as the collection grows."""
