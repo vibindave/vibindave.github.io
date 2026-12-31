@@ -88,7 +88,18 @@ async function archive(){
  function draw(){const q=searchEl.value.trim().toLowerCase(),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q)):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
  async function load(){const seq=++loadSequence;replace(results,[make("p","skeleton","Loading archive…")]);try{const m=monthEl.value;if(!/^\d{4}-\d{2}$/.test(m))throw Error("Invalid month");const data=await json("data/archive/"+m+".json");if(seq!==loadSequence)return;posts=data.entries||[];page=1;draw()}catch(e){if(seq!==loadSequence)return;posts=[];replace(results,[make("p","archive-empty","Unable to load this month. Please try again.")]);setText("#archive-count","");prev.disabled=next.disabled=true;}}
  try{const catalog=await json("data/catalog.json");for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the latest bulletin.")]);}
- monthEl.addEventListener("change",load);kindEl.addEventListener("change",()=>{page=1;draw()});searchEl.addEventListener("input",()=>{page=1;draw()});prev.addEventListener("click",()=>{if(page>1){page--;draw()}});next.addEventListener("click",()=>{page++;draw()});
+ monthEl.addEventListener("change",load);kindEl.addEventListener("change",()=>{page=1;draw()});searchEl.addEventListener("input",()=>{page=1;draw()});
+ function changePage(step){
+  page+=step;
+  draw();
+  // Start keyboard navigation at the new results, above the first link.
+  const count=$("#archive-count");
+  count.tabIndex=-1;
+  count.focus({preventScroll:true});
+  count.scrollIntoView({block:"start"});
+ }
+ prev.addEventListener("click",()=>{if(!prev.disabled)changePage(-1)});
+ next.addEventListener("click",()=>{if(!next.disabled)changePage(1)});
 }
 function sharing(){
  const canonical=$('link[rel="canonical"]')?.href||location.href;

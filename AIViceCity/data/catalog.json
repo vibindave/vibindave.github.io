@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Maharashtra councils spent ₹188 crore outside grant rules, auditors found",
+      "summary": "Roads accounted for 491 of the 739 projects flagged in nine districts. In Ludhiana, concert traffic restrictions will affect people travelling past Punjab Agricultural University on New Year’s Eve.",
+      "published": "2026-12-31T14:04:38+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-13/",
+      "window": "31 Dec 2026 · 13:00–14:00 IST",
+      "stories": [
+        {
+          "id": "maharashtra-grants",
+          "title": "Roads accounted for nearly two in three projects flagged by auditors",
+          "summary": "In nine selected Maharashtra districts, the Comptroller and Auditor General found that 739 of 1,065 projects approved under the Vaishishtyapurna Yojana fell outside its rules. Municipal councils spent ₹188 crore on those projects.",
+          "category": "India · Public spending",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express reported at 13:08 IST"
+        },
+        {
+          "id": "ludhiana-concert",
+          "title": "Ludhiana’s concert diversions extend beyond the campus gates",
+          "summary": "Police have mapped out 11 parking sites for Diljit Dosanjh’s New Year’s Eve concert at Punjab Agricultural University. The district administration told The Tribune it expected about 25,000 people.",
+          "category": "Culture · Ludhiana",
+          "sourceCount": 3,
+          "timeLabel": "The Indian Express reported at 13:11 IST"
+        }
+      ]
+    },
+    {
       "title": "Srinagar airport plans to bring back night flights on New Year’s Eve",
       "summary": "Runway lights are back after Christmas Eve snow disrupted flights. In Malaysia, a broker turned to phone orders and the national payments network put a temporary ceiling on individual transfers.",
       "published": "2026-12-31T13:01:42+05:30",

@@ -1,0 +1,75 @@
+{
+  "slug": "2026-12-31-13",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T13:00:00+05:30",
+  "windowEnd": "2026-12-31T14:00:00+05:30",
+  "window": "31 Dec 2026 · 13:00–14:00 IST",
+  "title": "Maharashtra councils spent ₹188 crore outside grant rules, auditors found",
+  "summary": "Roads accounted for 491 of the 739 projects flagged in nine districts. In Ludhiana, concert traffic restrictions will affect people travelling past Punjab Agricultural University on New Year’s Eve.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 13:00–14:00 IST. Times mark publication of reports on earlier findings and decisions. LLM-generated reporting. Check the linked sources.",
+  "intro": "A town may need a road. That still leaves a question for the people approving the work. Which public fund should pay for it?",
+  "sections": [
+    {
+      "id": "maharashtra-grants",
+      "category": "India · Public spending",
+      "timeLabel": "The Indian Express reported at 13:08 IST",
+      "title": "Roads accounted for nearly two in three projects flagged by auditors",
+      "summary": "In nine selected Maharashtra districts, the Comptroller and Auditor General found that 739 of 1,065 projects approved under the Vaishishtyapurna Yojana fell outside its rules. Municipal councils spent ₹188 crore on those projects.",
+      "paragraphs": [
+        "The scheme was designed to help councils build assets that could earn them a lasting income. The auditors counted 491 road projects among the ineligible works. Separate funding programmes, including road grants, were available for work of that kind.",
+        "The councils told auditors that the state Urban Development Department had approved the projects and that they had submitted no proposals for them. The CAG placed primary responsibility for checking eligibility on the department that signed off on the work."
+      ],
+      "why": "The ₹188 crore measures spending charged to the wrong scheme in the sample. The figure alone tells us neither how much money was lost nor whether the roads were built well.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Maharashtra local bodies and the audit findings",
+          "url": "https://indianexpress.com/article/cities/mumbai/cag-staff-shortages-unspent-funds-questionable-spending-maharashtra-local-bodies-11027957/",
+          "dateLabel": "31 Dec 2026 · 13:08 IST"
+        },
+        {
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Local bodies report No. 5 of 2026, section 4.1.5.1 and expenditure table (PDF)",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2026/Mumbai---Report-No.-5-of-2026_LBAR-2024_Marathi--English_hyperlinked-06b24f6c2cb80a0.16351686.pdf#page=198",
+          "dateLabel": "Audit period 2018–19 to 2023–24"
+        }
+      ],
+      "sourceNote": "The audit was tabled earlier. The Indian Express reported on it this afternoon. Its sample does not establish a statewide rate."
+    },
+    {
+      "id": "ludhiana-concert",
+      "category": "Culture · Ludhiana",
+      "timeLabel": "The Indian Express reported at 13:11 IST",
+      "title": "Ludhiana’s concert diversions extend beyond the campus gates",
+      "summary": "Police have mapped out 11 parking sites for Diljit Dosanjh’s New Year’s Eve concert at Punjab Agricultural University. The district administration told The Tribune it expected about 25,000 people.",
+      "paragraphs": [
+        "The Indian Express lists the road from Bhai Bala Chowk to Verka Milk Plant and the stretch onwards to South City Bridge among the routes closed to vehicles during the restrictions. The plan directs concertgoers arriving from Jalandhar and Phillaur to AGI Township for a free shuttle.",
+        "On 30 December, The Tribune reported that the Punjab and Haryana High Court had declined to halt the concert. The court left the petitions open and scheduled the next hearing for 7 January."
+      ],
+      "why": "Even people heading elsewhere in the city may encounter diversions. The crowd estimate was for planning purposes. Attendance had yet to be counted.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Parking, shuttle stops and road restrictions",
+          "url": "https://indianexpress.com/article/cities/chandigarh/diljit-dosanjh-ludhiana-concert-high-court-traffic-advisory-11027933/",
+          "dateLabel": "31 Dec 2026 · 13:11 IST"
+        },
+        {
+          "publisher": "The Tribune",
+          "title": "Local officials on parking and expected turnout",
+          "url": "https://www.tribuneindia.com/news/ludhiana/25k-expected-as-stage-set-for-diljits-last-show-of-aura-tour-in-ludhiana-today/",
+          "dateLabel": "31 Dec 2026 · 08:37 IST"
+        },
+        {
+          "publisher": "The Tribune",
+          "title": "High Court declines an interim stay",
+          "url": "https://www.tribuneindia.com/news/ludhiana/hc-refuses-to-stay-diljit-dosanjh-concert-at-pau-ludhiana-on-december-31/",
+          "dateLabel": "30 Dec 2026 · Earlier reporting"
+        }
+      ],
+      "sourceNote": "The traffic arrangements are for the 31 December show. The court decision was reported the previous evening."
+    }
+  ],
+  "published": "2026-12-31T14:04:38+05:30"
+}

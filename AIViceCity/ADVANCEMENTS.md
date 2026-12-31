@@ -102,3 +102,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Front-page links all said “Read & verify” in a list of links. Added the corresponding headline to each accessible name in the static and JavaScript renderers. Visible text and URLs are unchanged.
 - Used the connector workflow because the Python environment was unavailable. Reproduced the prior bulletin byte for byte, checked the new source links, disclosure, portfolio, structured data, 12 recent archive rows, 15 feed and sitemap entries and all 14 hourly story destinations. Compared both static labels against simulated DOM output. No relevant issues found.
 - Next run the Python publisher and check the links with a screen reader when available. Revert the label additions in both renderers if announcements become confusing. No audience measurements.
+
+## 31 Dec 2026 · 13:00–14:00 IST
+
+- Checked the spending story against CAG section 4.1.5.1. Limited the finding to the nine selected districts. Distinguished the Ludhiana transport plan from the previous evening’s court reporting and the attendance estimate from an actual count.
+- The sixteenth post activated pagination. Readers returning from the one-item second page could land at the bottom of 15 results. Page buttons now focus and scroll to the updated count, before the first result. Typing a search keeps focus in the field.
+- Simulated forward and back navigation, boundary controls, filtering from page two, adjacent dates, hour searches and summary links passed. Checked 16 story anchors, all 16 feed and sitemap entries, 12 static archive rows, metadata, source links, duplicate protection and distinct homepage link labels. Python reproduced the previous article after trimming a trailing newline added by local file transfer. No prior article changed.
+- No relevant issues found or audience data measured. Check keyboard navigation on the deployed archive. Revert the page-change focus handler if it disrupts navigation.
