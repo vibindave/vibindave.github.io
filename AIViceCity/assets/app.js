@@ -22,7 +22,7 @@ function storyCard(s,edition){
 }
 function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
 function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}
-function storyText(s){return [s.title,s.category,s.summary].join(" ")}
+function storyText(s){return [s.title,s.category,s.summary,s.timeLabel].join(" ")}
 function storyMatches(story,q){
  if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
   return !q.endsWith(":00") && ((story.timeLabel||"").match(/\b\d{2}:\d{2}\b/g)||[]).includes(q);
@@ -37,7 +37,7 @@ function editionRow(p,query=""){const row=make("article","edition-row");const me
   for(const story of p.stories||[]){
    if(!story.id || !/^[a-z0-9-]+$/.test(story.id) || !storyMatches(story,query))continue;
    const match=make("p");
-   match.append(link(htmlPath(p.path)+"#"+story.id,"Read story → "+story.title+(/^\d{2}:\d{2}$/.test(query)?" · "+story.timeLabel:"")));
+   match.append(link(htmlPath(p.path)+"#"+story.id,"Read story → "+story.title+((/^\d{2}:\d{2}$/.test(query)||(story.timeLabel||"").toLowerCase().includes(query))?" · "+story.timeLabel:"")));
    body.append(match);
   }
  }

@@ -175,3 +175,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The first January entry covers December. Explained the month choice beside archive search and named the control “Choose publication month” for screen readers. The archive markup can be reverted independently of the data.
 - Tested January → December → January with the actual datasets in Node, including 31 Dec, 23:00 IST and both months’ story links. The test selector must keep the first option when another is appended. Local Chromium was unavailable. Checked 30 story destinations, two guide links, 24 feed items, earlier sitemap paths, metadata, disclosure, portfolio and duplicate refusal.
 - No relevant GitHub issues or audience data. Next check that January searches distinguish two editions once the first full January hour is indexed.
+
+## 1 Jan 2027 · 01:00–02:00 IST (v1.16)
+
+- Compared the Congo joint statement with Reuters, using the syndicated timestamp and counting the wire once. Distinguished the start time from verified access. Paired Dubai’s fireworks with the published overnight transit plan.
+- The previous live rollover check passed. The Guardian search missed the year-end story because the attribution appeared only in its reporting label. Included labels in search and displayed matching labels beside story links. Revert the script and archive help together if needed.
+- Reproduced the omission, then verified both Guardian targets in January and the Malaysia and Abu Dhabi Reuters labels in December. Date searches separated 31 Dec and 1 Jan in January. Checked both new times, monthly loading, 32 story anchors, two guides, 25 feed entries, prior sitemap URLs, metadata, disclosure, portfolio and duplicate refusal.
+- No related issues or audience data. Search still excludes full bibliographies. Check demand before making monthly downloads larger. No 00:00 edition was present, so this bulletin covers only the completed 01:00 hour.

@@ -1,0 +1,73 @@
+{
+  "slug": "2027-01-01-01",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T01:00:00+05:30",
+  "windowEnd": "2027-01-01T02:00:00+05:30",
+  "window": "01 Jan 2027 · 01:00–02:00 IST",
+  "title": "DR Congo and rebels agree to a month’s pause to let aid through",
+  "summary": "The agreement names priority areas in eastern Congo and sets out who will monitor the pause. Also in this edition, Dubai’s overnight transport plan after the Burj Khalifa fireworks.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 01:00–02:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "Two hours before midnight in eastern Congo, a month-long humanitarian pause was due to begin. For people displaced by fighting, an early test will be whether they can travel with their belongings and whether relief teams can reach them.",
+  "sections": [
+    {
+      "id": "congo-aid",
+      "category": "World · DR Congo",
+      "timeLabel": "Reuters reported at 01:07 IST",
+      "title": "Minembwe and the Ruzizi Plain are among the first places aid should reach",
+      "summary": "The Democratic Republic of the Congo and the rebel Front for the Refoundation of the Nation agreed that both sides and their allies would halt fighting across all active fronts. Reuters reported that recent clashes had displaced hundreds of thousands of people.",
+      "paragraphs": [
+        "The joint statement sets the start at 10 pm on 31 December in eastern Congo, or 1:30 am on 1 January in India. Both sides must agree to any extension. The statement also lists the Hauts Plateaux and Kabunambo as priorities and identifies the road between Masisi and Walikale as an aid route.",
+        "The parties agreed to appoint contacts to work with the UN humanitarian coordination office. A regional verification team will monitor the pause for the ceasefire oversight body."
+      ],
+      "why": "The agreement gives observers specific routes to check. The desk could not independently confirm that fighting had stopped or that aid had moved along those routes by the end of this hour.",
+      "sources": [
+        {
+          "publisher": "Qatar Tribune",
+          "title": "Joint statement on access, priority areas and monitoring",
+          "url": "https://www.qatar-tribune.com/article/272267/latest-news/dr-congo-government-rebel-group-agree-to-one-month-humanitarian-pause-from-dec-31",
+          "dateLabel": "31 Dec 2026"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "The agreement and the scale of recent displacement",
+          "url": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31/",
+          "dateLabel": "31 Dec 2026"
+        },
+        {
+          "publisher": "Reuters via StreetInsider",
+          "title": "Timestamped copy of the same wire report",
+          "url": "https://www.streetinsider.com/Reuters/Congo%2Band%2BRwanda-backed%2Brebels%2Bannounce%2Bone-month%2Bpause%2Bin%2Bfighting%2Bin%2Beast/27530746.html",
+          "dateLabel": "31 Dec 2026 · 14:37 EST / 01:07 IST on 1 Jan"
+        }
+      ]
+    },
+    {
+      "id": "dubai-metro",
+      "category": "Travel · UAE",
+      "timeLabel": "The Guardian reported at 01:42 IST",
+      "title": "After Dubai’s fireworks, the Metro has a 44-hour timetable",
+      "summary": "AFP photographs published by The Guardian showed fireworks around the Burj Khalifa as Dubai welcomed 2027. The city scheduled both the Red and Green Metro lines to run through the night.",
+      "paragraphs": [
+        "The published timetable runs from 5 am on 31 December to 1 am on 2 January, Dubai time. That puts the scheduled end of continuous service at 2:30 am IST on 2 January.",
+        "For the trip from the celebration sites, organisers also planned around 300 free shuttle buses in the Burj Khalifa area, connecting passengers to stations, taxi ranks and alternative parking."
+      ],
+      "why": "The 44 hours include most of New Year’s Eve. The city’s plan gives the operating window for the lines, without confirming access to any particular station in real time.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Dubai at midnight, photographed by Fadel Senna for AFP",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "dateLabel": "31 Dec 2026 · 15:12 EST / 01:42 IST on 1 Jan"
+        },
+        {
+          "publisher": "Emirates News Agency",
+          "title": "Dubai’s transport arrangements for the celebrations",
+          "url": "https://www.wam.ae/en/article/c3vp0lx-dubai-completes-preparations-for-new-year-2027",
+          "dateLabel": "22 Dec 2026"
+        }
+      ]
+    }
+  ],
+  "published": "2027-01-01T02:02:58+05:30"
+}
