@@ -95,6 +95,9 @@ def render(post, path):
         sid=esc(section["id"])
         contents.append(f'<li><a href="#{sid}">{esc(section["title"])}</a></li>')
         body.append(f'<section id="{sid}"><div class="label">{esc(section["category"])}{(" · "+esc(section["timeLabel"])) if section.get("timeLabel") else ""}</div><h2>{esc(section["title"])}</h2>')
+        # Keep the searchable card text visible at the story's fragment target.
+        if post["kind"] == "hourly" and section["summary"] not in section["paragraphs"]:
+            body.append(f'<p class="story-summary">{esc(section["summary"])}</p>')
         body.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
         if "schedule" in section:body.append(render_schedule(section["schedule"],section.get("scheduleCaption")))
         if section.get("why"): body.append(f'<div class="why"><strong>Why it matters / what to watch</strong>{esc(section["why"])}</div>')

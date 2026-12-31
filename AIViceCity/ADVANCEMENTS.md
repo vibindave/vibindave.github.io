@@ -80,3 +80,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Searching for “factories” returned a Mumbai-led edition. Archive results now link directly to matching story headings from indexed titles, categories and summaries. Edition-only matches still open the edition.
 - Checked JS syntax and simulated archive searches including factories, uppercase Nakamura, dates, hours, types and clearing the query. A test using Bodhana matched only the edition summary, a useful reminder that search does not cover full articles. Verified the return to current headlines, static renders, metadata, disclosure, portfolio, duplicate protection, all 13 RSS and sitemap entries and preservation of prior archive records.
 - Next check keyboard navigation at the destination on mobile. Revert the app.js change if fragment links misdirect readers. No audience metrics collected.
+
+## 31 Dec 2026 · Archive destinations (v1.7)
+
+- The 09:00–10:00 IST edition already existed. No duplicate published. No matching GitHub issues found.
+- Searching for Nakamura linked to a section that omitted his name. The publisher now shows the existing hourly card summary below its heading. Regenerated eight populated bulletins and added writing and destination checks to the playbook.
+- Verified all ten story summaries against their archive entries at the correct anchors. Removing the added paragraphs in memory restored the original HTML byte for byte, including dates, links and disclosures. The quiet edition and midnight guide were unchanged. Escaping, exact paragraph deduplication, archive filters and time lookups passed locally.
+- Review consecutive paragraphs for repetition as new editions arrive. If the layout regresses, revert this rendering change and regenerate affected pages from their current source. No readership data available.

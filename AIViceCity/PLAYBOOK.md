@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.6
+Version: 1.7
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -25,6 +25,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 11. Include the generated archive.html with changes to recent posts. Preserve the recent-posts comment pair. Check that the script-free list matches the latest 12 combined catalog entries (or all if fewer), in publication order, with coverage labels for hourly posts and explicit fiction labels for satire.
 
 12. For quiet hours, keep the note as the lead with an empty stories array. Check that Earlier headlines links to the most recent populated bulletin and shows its original coverage date. Exercise consecutive quiet hours, an empty history and the return to regular coverage when changing the homepage.
+
+13. For hourly stories, write the card summary as a short opening paragraph that adds information to the headline. The publisher also displays it at the story anchor. Avoid repeating it in the body. When testing archive search, follow a summary-only match and verify that the matched text is visible in the destination section.
 
 ## Initial improvement backlog
 
