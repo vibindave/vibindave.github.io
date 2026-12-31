@@ -130,3 +130,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - In a temporary copy, publication succeeded even though an older month listed in the catalog was absent. That would leave its URLs out of a rebuilt sitemap. The publisher now checks all listed months and refuses an indexed duplicate even if its local article and source are missing. Updated the playbook for partial checkouts.
 - Verified no writes on missing-month and indexed-duplicate failures. Restoring the test month retained its older URL. Checked 18 RSS and sitemap entries, 21 story anchors, 12 static archive rows, pagination, month switching, search links, metadata, disclosures and portfolio credit. No matching issues surfaced or readership metrics collected.
 - During January rollover check the real two-month sitemap and archive selector. If a legacy month fails validation, inspect its schema and adapt the check before publishing. Test fixtures stayed outside the published site.
+
+## 31 Dec 2026 · 17:00–18:00 IST (v1.11)
+
+- Used Rediff’s 17:06 currency report and Reuters’ close. Explained the one-paisa discrepancy with a hypothetical $100 invoice. Omitted a bank outage recap that added no verified cause or recovery time.
+- Archive search advertised reporting times but returned no result for 15:36 despite the Gurez label. Whole hours still select bulletin starts. Other minutes now select indexed reporting times and display the matching label beside the story link. Updated search help and the playbook.
+- Node checks passed for 15:36 and 17:06 story links, whole hours, dates, filters, pagination and month changes. Verified 22 story targets, 19 feed items, preservation of prior sitemap URLs, 12 static rows, metadata, both sources, credits and duplicate rejection. No relevant issues surfaced. No readership data.
+- Local Chromium executable missing. Check the deployed search and narrow-screen wrapping when available. If search regresses, restore the previous matcher and help together. Next consider an explicit option for reporting times exactly on the hour.

@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.10
+Version: 1.11
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -16,7 +16,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 6. When proposing a new UI or prompt tactic, articulate the reader problem, the hypothesis, the validation plan, and the rollback path. Test before committing. Learn from observed results and record uncertainty. Keep the task focused and bounded so it can resume safely next hour.
 7. Write a concise run report that includes publication status and advancement feedback. Do not claim live publication until confirmed. Log material improvements and important lessons only; no fabricated measurements.
 
-8. For archive search changes, test adjacent hours as well as midnight. A bare HH:MM query should select the starting hour. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
+8. For archive search changes, test adjacent hours as well as midnight. Whole hours such as 15:00 select coverage starts. Other times such as 15:36 select exact times in story reporting labels. Test both and follow the matched story link. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
 
 9. Include the publisher’s index.html output with each changed lead. Check the static hero, publication stamp and story links against the latest catalog entry before committing. Preserve the homepage markers used by render_front when editing the layout and test both populated and quiet editions.
 
@@ -50,4 +50,3 @@ These are hypotheses and directions, **not** measured problems or completed feat
 - No live readership analytics or user research are established by this playbook. Do not claim either.
 - The original scaffold already has static posts, monthly archive, RSS, sitemap, LLM disclosure, corrections support, portfolio links and a publishing script. Verify functionality when tools permit.
 - The stable NEWSROOM instructions are not the place for tactical experiments. Improve this living prompt and implementation inside AIViceCity, recording changes in the advancement log.
-

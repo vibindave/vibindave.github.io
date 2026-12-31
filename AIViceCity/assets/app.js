@@ -23,15 +23,21 @@ function storyCard(s,edition){
 function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
 function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}
 function storyText(s){return [s.title,s.category,s.summary].join(" ")}
+function storyMatches(story,q){
+ if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
+  return !q.endsWith(":00") && ((story.timeLabel||"").match(/\b\d{2}:\d{2}\b/g)||[]).includes(q);
+ }
+ return storyText(story).toLowerCase().includes(q);
+}
 function editionRow(p,query=""){const row=make("article","edition-row");const meta=make("div","edition-date");
  if(p.kind==="hourly" && p.window)meta.append(make("div","","Coverage "+p.window));
  meta.append(make("div","","Published "+timestamp(p)));
  const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));
  if(typeof query==="string" && query){
   for(const story of p.stories||[]){
-   if(!story.id || !/^[a-z0-9-]+$/.test(story.id) || !storyText(story).toLowerCase().includes(query))continue;
+   if(!story.id || !/^[a-z0-9-]+$/.test(story.id) || !storyMatches(story,query))continue;
    const match=make("p");
-   match.append(link(htmlPath(p.path)+"#"+story.id,"Read story → "+story.title));
+   match.append(link(htmlPath(p.path)+"#"+story.id,"Read story → "+story.title+(/^\d{2}:\d{2}$/.test(query)?" · "+story.timeLabel:"")));
    body.append(match);
   }
  }
@@ -65,8 +71,9 @@ async function home(){
 function matchesArchive(p,q){
  if(!q)return true;
  const hourly=p.kind==="hourly" && p.window;
- // A bare clock time selects the start, never the previous edition's end.
+ // Whole hours select coverage starts. Other minutes select reporting labels.
  if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
+  if(!q.endsWith(":00"))return (p.stories||[]).some(story=>storyMatches(story,q));
   const start=hourly && p.window.match(/(\d{2}:\d{2})\s*[–-]/);
   return Boolean(start && start[1]===q);
  }

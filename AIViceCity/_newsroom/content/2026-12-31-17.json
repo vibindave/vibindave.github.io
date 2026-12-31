@@ -1,0 +1,42 @@
+{
+  "slug": "2026-12-31-17",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T17:00:00+05:30",
+  "windowEnd": "2026-12-31T18:00:00+05:30",
+  "window": "31 Dec 2026 · 17:00–18:00 IST",
+  "title": "The rupee gained on Thursday. Why did it still lose 4% in 2026?",
+  "summary": "A dollar cost about ₹93.46 at the close, well below May’s ₹96.96 peak. The late recovery still left the rupee with a ninth consecutive annual loss.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 17:00–18:00 IST. The timestamp marks reporting. LLM-generated coverage. Check the linked sources.",
+  "intro": "Imagine a $100 invoice. At May’s worst exchange rate for the rupee, it would have cost ₹9,696. At Thursday’s close, the same bill came to ₹9,346 before fees. That ₹350 saving tells you how far the rupee has recovered since May. To judge the year, you need a different starting point.",
+  "sections": [
+    {
+      "id": "rupee-close",
+      "category": "Business · Currency",
+      "timeLabel": "Rediff reported at 17:06 IST",
+      "title": "Three ways to read the last exchange rate of the year",
+      "summary": "Start with Wednesday. A dollar then cost ₹93.71, according to Rediff. By Thursday’s close it bought about 25 paise less, a gain for the rupee.",
+      "paragraphs": [
+        "Now go back to the end of 2025. A dollar cost roughly ₹90 then. It took about ₹3.50 more to buy one at the end of 2026. That is how a strong final trading day fits into a losing year.",
+        "The swing since May was larger than the daily move. Reuters reported that rising oil costs and money leaving Indian markets put pressure on the currency. In the final two months, oil prices eased and foreign investors began bringing money back."
+      ],
+      "why": "The quote tells you how many rupees buy one dollar. When that number falls, a fixed dollar bill gets cheaper for someone paying in rupees.",
+      "sources": [
+        {
+          "publisher": "Rediff",
+          "title": "Thursday’s provisional rate, Wednesday’s close and the annual change",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/31/rupee-ends-2026-at-93.45us-dollar-registers-ninth-annual-drop/a24bea8714c687becc8792ce57f49980",
+          "dateLabel": "31 Dec 2026 · 17:06 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Closing rate, May low and the late recovery",
+          "url": "https://www.reuters.com/world/india/hawkish-fed-minutes-higher-oil-prices-weigh-indian-rupee-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · Closing report"
+        }
+      ],
+      "sourceNote": "Rediff marked ₹93.45 as provisional. We used Reuters’ ₹93.46 close for the illustrative invoice and the daily comparison. The one-paisa difference amounts to ₹1 on $100."
+    }
+  ],
+  "published": "2026-12-31T18:04:41+05:30"
+}
