@@ -1,0 +1,75 @@
+{
+  "slug": "2026-12-31-14",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T14:00:00+05:30",
+  "windowEnd": "2026-12-31T15:00:00+05:30",
+  "window": "31 Dec 2026 · 14:00–15:00 IST",
+  "title": "At least 28 dead as avalanche buries homes in Kashmir’s Gurez Valley",
+  "summary": "Heavy snow hampered efforts to reach a village in Bandipora district. The final death toll remained uncertain. In Delhi, Chief Minister Rekha Gupta announced plans for a Uniform Civil Code in 2027.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 14:00–15:00 IST. Times refer to reporting. LLM-generated reporting. Check the linked sources.",
+  "intro": "Several villages in Gurez had already been cut off for a week when an avalanche struck on Thursday. That isolation made it harder for rescuers to reach people trapped in their homes.",
+  "sections": [
+    {
+      "id": "gurez-avalanche",
+      "category": "India · Jammu and Kashmir",
+      "timeLabel": "Akashvani reported at 14:22 IST",
+      "title": "Snow slows rescue efforts in Bandipora district",
+      "summary": "An avalanche buried several houses in the Gurez Valley on 31 December. A local official told Reuters that rescuers had recovered at least 28 bodies. Greater Kashmir also reported at least 28 deaths, citing officials.",
+      "paragraphs": [
+        "The village lies about 200 kilometres from Srinagar. Gurez legislator Nazir Ahmad Khan told Reuters that heavy snowfall had isolated several communities in the area. Greater Kashmir reported that soldiers and district officials were working together as the weather deteriorated.",
+        "At 14:22 IST, Akashvani reported that Chief Minister Omar Abdullah feared the toll could be around 60. He said the number of deaths had yet to be established."
+      ],
+      "why": "The recovery count gives a lower bound on the number of deaths. The final toll remains uncertain while the search continues.",
+      "sources": [
+        {
+          "publisher": "Akashvani",
+          "title": "Rescue operation and the chief minister’s preliminary assessment",
+          "url": "https://newsonair.gov.in/massive-avalanche-strikes-in-jks-gurez-valley/",
+          "dateLabel": "31 Dec 2026 · 14:22 IST"
+        },
+        {
+          "publisher": "Greater Kashmir",
+          "title": "Local reporting on the deaths and rescue efforts",
+          "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-28-bodies-recovered-around-60-feared-dead-40-still-missing-12969278/amp",
+          "dateLabel": "31 Dec 2026 · 13:50 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Official reports recoveries as snow cuts off access",
+          "url": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · Corroborating coverage"
+        }
+      ],
+      "sourceNote": "The time above marks the Akashvani report. The avalanche and the first reports of deaths came earlier."
+    },
+    {
+      "id": "delhi-civil-code",
+      "category": "India · Public policy",
+      "timeLabel": "Moneycontrol reported at 14:20 IST",
+      "title": "Delhi’s chief minister sets a 2027 target for a Uniform Civil Code",
+      "summary": "In a New Year video message, Delhi Chief Minister Rekha Gupta said her government plans to introduce a Uniform Civil Code in the capital next year. She said the aim was to protect women’s rights.",
+      "paragraphs": [
+        "A uniform code would seek common rules for personal matters such as marriage, divorce and inheritance. India currently has a mix of personal laws specific to religious communities and secular laws.",
+        "Article 44 of the Constitution asks the state to work towards a uniform civil code. It is one of the Directive Principles of State Policy."
+      ],
+      "why": "The announcement gives a target year. The reports do not set out a Delhi bill or an effective date, so readers cannot yet tell which provisions would change for their families.",
+      "sources": [
+        {
+          "publisher": "Moneycontrol",
+          "title": "Gupta’s video message and the constitutional context",
+          "url": "https://www.moneycontrol.com/news/india/delhi-to-introduce-uniform-civil-code-in-2027-announces-cm-rekha-gupta-14114516.html",
+          "dateLabel": "31 Dec 2026 · 14:20 IST"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "The Delhi government’s stated priorities for 2027",
+          "url": "https://indianexpress.com/article/cities/delhi/delhi-bring-uniform-civil-code-in-2027-cm-rekha-gupta-women-reservation-assembly-delhi-lok-sabha-11028161/",
+          "dateLabel": "31 Dec 2026 · Updated 14:35 IST"
+        }
+      ],
+      "sourceNote": "Both outlets reported on the same public message. The proposal had yet to become law in the reporting reviewed here."
+    }
+  ],
+  "published": "2026-12-31T16:00:54+05:30"
+}

@@ -160,7 +160,19 @@ function sharing(){
   });
  }
  const editionStatus=$(".share-status");
- if(editionStatus)document.querySelectorAll("[data-copy]").forEach(b=>enableCopy(b,canonical,editionStatus));
+ document.querySelectorAll("[data-copy]").forEach((button,index)=>{
+  const controls=button.closest(".share");
+  let status=editionStatus;
+  if(controls && (index>0 || !status)){
+   status=make("p","share-status");
+   status.setAttribute("role","status");
+   controls.after(status);
+  }
+  if(status){
+   status.style.overflowWrap="anywhere";
+   enableCopy(button,canonical,status);
+  }
+ });
  const stories=document.querySelectorAll(".article-body > section[id]");
  if(stories.length>1)stories.forEach(section=>{
   const heading=$("h2",section);

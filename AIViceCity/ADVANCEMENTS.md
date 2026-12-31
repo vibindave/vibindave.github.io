@@ -116,3 +116,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - A delayed month response let a search redraw the previous month’s posts. Our new fixture initially returned an edition row instead of the loading message. The month selector also became interactive before its change handler was attached.
 - Registered handlers before loading, cleared the active dataset and count during transitions, disabled paging until success and kept failures visible with a Retry button. Filters remain available for the selected month.
 - Node tests passed for changes during the first request, filtering, out-of-order responses and failure recovery. Existing date, pagination, keyboard focus and search checks passed, as did all 16 story destinations. December and January data in the timing test are synthetic and confined to the test. Check real month switching in January. If controls regress, revert the archive handler changes. No readership data collected.
+
+## 31 Dec 2026 · 14:00–15:00 IST
+
+- Reported the Gurez rescue with the recovery count separated from the chief minister’s estimate. Used Akashvani’s 14:22 report for timing and Greater Kashmir and Reuters for corroboration. Treated Delhi’s UCC message as an announced plan.
+- The bottom edition copy button sent its confirmation and manual fallback to the top of the article. Added a nearby status message for the lower controls, with long URLs allowed to wrap. Existing story and edition URLs stay unchanged.
+- Simulated clipboard success, blocked access, manual copy, legacy fallback, focus restoration and single-story pages passed. Checked 18 story destinations, all 17 RSS and sitemap entries, 12 static archive rows, month changes, pagination, search, disclosure, source links, metadata and duplicate protection. No relevant GitHub issues found.
+- Check feedback on a deployed article and a narrow screen. Revert the edition status change if it interferes with story controls. No readership measurements.

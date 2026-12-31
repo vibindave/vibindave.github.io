@@ -2,6 +2,33 @@
   "month": "2026-12",
   "entries": [
     {
+      "title": "At least 28 dead as avalanche buries homes in Kashmir’s Gurez Valley",
+      "summary": "Heavy snow hampered efforts to reach a village in Bandipora district. The final death toll remained uncertain. In Delhi, Chief Minister Rekha Gupta announced plans for a Uniform Civil Code in 2027.",
+      "published": "2026-12-31T16:00:54+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-14/",
+      "window": "31 Dec 2026 · 14:00–15:00 IST",
+      "stories": [
+        {
+          "id": "gurez-avalanche",
+          "title": "Snow slows rescue efforts in Bandipora district",
+          "summary": "An avalanche buried several houses in the Gurez Valley on 31 December. A local official told Reuters that rescuers had recovered at least 28 bodies. Greater Kashmir also reported at least 28 deaths, citing officials.",
+          "category": "India · Jammu and Kashmir",
+          "sourceCount": 3,
+          "timeLabel": "Akashvani reported at 14:22 IST"
+        },
+        {
+          "id": "delhi-civil-code",
+          "title": "Delhi’s chief minister sets a 2027 target for a Uniform Civil Code",
+          "summary": "In a New Year video message, Delhi Chief Minister Rekha Gupta said her government plans to introduce a Uniform Civil Code in the capital next year. She said the aim was to protect women’s rights.",
+          "category": "India · Public policy",
+          "sourceCount": 2,
+          "timeLabel": "Moneycontrol reported at 14:20 IST"
+        }
+      ]
+    },
+    {
       "title": "Maharashtra councils spent ₹188 crore outside grant rules, auditors found",
       "summary": "Roads accounted for 491 of the 739 projects flagged in nine districts. In Ludhiana, concert traffic restrictions will affect people travelling past Punjab Agricultural University on New Year’s Eve.",
       "published": "2026-12-31T14:04:38+05:30",
