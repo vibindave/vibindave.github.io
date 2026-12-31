@@ -106,3 +106,24 @@ const today=$("[data-today]");if(today)today.textContent=dateFmt(new Date(),{wee
 if(document.body.dataset.page==="home")home();
 if(document.body.dataset.page==="archive")archive();
 sharing();
+
+function enableTimeGuide(table){
+ const header=$("thead th:last-child",table),times=Array.from(table.querySelectorAll("time"));
+ const zones=[["India (IST)","Asia/Kolkata"],["Dubai","Asia/Dubai"],["London","Europe/London"],["New York","America/New_York"],["Singapore","Asia/Singapore"],["Sydney","Australia/Sydney"],["UTC","UTC"]];
+ const label=make("label","guide-zone","Show times in "),select=make("select");
+ for(const [name,zone] of zones){
+  const option=make("option","",name);
+  option.value=zone;
+  select.append(option);
+ }
+ select.addEventListener("change",()=>{
+  const [name,zone]=zones[select.selectedIndex];
+  const fmt=new Intl.DateTimeFormat("en-GB",{timeZone:zone,day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  const values=times.map(t=>fmt.format(new Date(t.dateTime)).replace(", "," · "));
+  times.forEach((t,i)=>{t.textContent=values[i]});
+  header.textContent="Time in "+name;
+ });
+ label.append(select);
+ table.before(label);
+}
+document.querySelectorAll(".time-guide").forEach(enableTimeGuide);

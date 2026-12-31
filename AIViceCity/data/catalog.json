@@ -161,6 +161,14 @@
   ],
   "features": [
     {
+      "title": "When 2027 starts, it’ll be 3:30 pm in India",
+      "summary": "From Kiritimati to New York, find the right moment to call someone at midnight. The full trip around the world takes 26 hours.",
+      "published": "2026-12-31T06:59:17+05:30",
+      "kind": "explainer",
+      "category": "Explainer · Time zones",
+      "path": "posts/2026-12-31-new-year-midnights/"
+    },
+    {
       "title": "The first website was gloriously unglamorous",
       "summary": "The web began with a very practical problem: helping researchers share information across different computers.",
       "published": "2026-12-30T22:59:21+05:30",

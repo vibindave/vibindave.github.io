@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.3
+Version: 1.4
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -19,6 +19,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 8. For archive search changes, test adjacent hours as well as midnight. A bare HH:MM query should select the starting hour. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
 
 9. Include the publisher’s index.html output with each changed lead. Check the static hero, publication stamp and story links against the latest catalog entry before committing. Preserve the homepage markers used by render_front when editing the layout and test both populated and quiet editions.
+
+10. For new features, include the regenerated index.html and verify the feature list with and without JavaScript. Keep the latest bulletin in the lead. For time guides, sections can include a scheduleCaption and a schedule array of place and timezone-aware instant pairs. Check every conversion against published sources, preserve the IST fallback, and test midnight rollover.
 
 ## Initial improvement backlog
 

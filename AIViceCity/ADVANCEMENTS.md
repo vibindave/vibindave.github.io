@@ -54,3 +54,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The previous live homepage displayed the publication timestamp twice, with two dates side by side beneath the headline. Keep publication time in the top strip and label the reporting window under the headline in both _newsroom/publish.py and assets/app.js.
 - Verified the prior deployment and live archive search for 04:00. For this change all seven editions passed static and simulated homepage checks, including the cross-midnight example. Quiet-hour rendering, duplicate rejection, sharing simulation, source links, structured headline, disclosure, portfolio and all nine entries in RSS and sitemap passed.
 - No matching issues surfaced. Check mobile wrapping and screen reader order next. If either timestamp disappears, revert both rendering changes together and regenerate index.html.
+
+## 2026-12-31 — New Year call planner and feature discovery (v1.4)
+
+- The latest completed window already had a bulletin. Published a separate explainer for readers timing calls across the date line. The 14-row table defaults to IST and offers seven display zones with JavaScript. Each row retains its timestamp. No location permissions or external scripts.
+- The static feature list was fixed to the launch pair. The publisher now renders the four newest features, matching the catalog limit used on the homepage. Preserved the existing lead and satire label. PLAYBOOK records the new checks.
+- Compared 14 midnight conversions with the New Delhi timetable and checked the 1994 transition using zoneinfo. Simulated all seven selector options including New York midnight and restoration to IST. Verified static row headers, escaping, feature links, duplicate rejection, Article metadata, sources, disclosures and ten entries in both RSS and sitemap. No matching GitHub issues surfaced.
+- Next check the selector on narrow screens. If the selector misbehaves, disable its enhancement and retain the static IST table. No readership outcome measured.

@@ -76,6 +76,16 @@ def validate(post):
             urls.add(source["url"])
     for c in post.get("corrections",[]):
         require(nonempty(c.get("date")) and nonempty(c.get("text")),"Correction needs date and text")
+def render_schedule(rows,caption):
+    require(isinstance(rows,list) and rows,"Expected schedule rows")
+    require(nonempty(caption),'Expected schedule caption')
+    parts=[f'<table class="time-guide"><caption>{esc(caption)}</caption><thead><tr><th scope="col">Place</th><th scope="col">Time in India (IST)</th></tr></thead><tbody>']
+    for row in rows:
+        require(nonempty(row.get("place")),"Missing place")
+        instant=parse(row["instant"]).astimezone(IST)
+        parts.append(f'<tr><th scope="row">{esc(row["place"])}</th><td><time datetime="{instant.isoformat()}">{instant.strftime("%d %b · %H:%M")}</time></td></tr>')
+    return "".join(parts)+'</tbody></table>'
+
 def render(post, path):
     body=[]
     contents=[]
@@ -86,6 +96,7 @@ def render(post, path):
         contents.append(f'<li><a href="#{sid}">{esc(section["title"])}</a></li>')
         body.append(f'<section id="{sid}"><div class="label">{esc(section["category"])}{(" · "+esc(section["timeLabel"])) if section.get("timeLabel") else ""}</div><h2>{esc(section["title"])}</h2>')
         body.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
+        if "schedule" in section:body.append(render_schedule(section["schedule"],section.get("scheduleCaption")))
         if section.get("why"): body.append(f'<div class="why"><strong>Why it matters / what to watch</strong>{esc(section["why"])}</div>')
         if section.get("sources"):
             body.append('<div class="sources"><strong>Sources to check</strong><ul>')
@@ -141,7 +152,18 @@ def render_front(catalog):
                      f'<div class="story-foot"><span>{count} {sources}</span><a href="{url}">Read &amp; verify →</a></div></article>')
     grid='<div class="story-grid" id="story-grid">'+("\n".join(cards) or
           f'<p class="archive-empty"><a href="{path}">Read the quiet-hour desk note</a></p>')+'</div>'
-    for start,end,block in [('<div class="strip">','<section class="hero"',strip),
+    features='<div id="feature-list" class="feature-list">'
+    for feature in catalog.get("features",[])[:4]:
+        url=feature["path"]
+        require(re.fullmatch(r"posts/[a-z0-9-]+/",url),"Invalid feature path")
+        style=" satire" if feature["kind"]=="satire" else ""
+        title=esc(feature["title"])
+        features+=(f'<article class="feature"><div><div class="label{style}">{esc(feature["category"])}</div>'
+                   f'<h3><a href="{url}">{title}</a></h3><p>{esc(feature["summary"])}</p></div>'
+                   f'<a class="arrow" aria-label="Read {title}" href="{url}">↗</a></article>')
+    features+='</div>'
+    for start,end,block in [('<div id="feature-list" class="feature-list">','</section>',features),
+                            ('<div class="strip">','<section class="hero"',strip),
                             ('<div class="hero-copy">','<figure class="hero-visual"',hero),
                             ('<div class="story-grid" id="story-grid">','</section>',grid)]:
         require(front.count(start)==1,"Missing or repeated homepage marker "+start)
