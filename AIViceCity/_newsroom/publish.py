@@ -226,7 +226,10 @@ def write_feed(catalog):
     for k,v in (("title","AIViceCity"),("link",BASE),("description","LLM-generated news bulletins and features. Check linked original sources."),("language","en-in")):ET.SubElement(channel,k).text=v
     for entry in sorted(catalog["editions"]+catalog["features"],key=key,reverse=True)[:50]:
         it=ET.SubElement(channel,"item")
-        for k,v in (("title",entry["title"]),("link",BASE+entry["path"]),("guid",BASE+entry["path"]),("description",entry["summary"]),("pubDate",format_datetime(key(entry))),("category",entry["category"])):ET.SubElement(it,k).text=v
+        description=entry["summary"]
+        if entry["kind"]=="hourly" and entry.get("window"):
+            description+=f' Coverage · {entry["window"]}.'
+        for k,v in (("title",entry["title"]),("link",BASE+entry["path"]),("guid",BASE+entry["path"]),("description",description),("pubDate",format_datetime(key(entry))),("category",entry["category"])):ET.SubElement(it,k).text=v
     ET.indent(rss);write(ROOT/"feed.xml",ET.tostring(rss,encoding="unicode",xml_declaration=True)+"\n")
 def write_sitemap():
     ET.register_namespace("",XMLNS)

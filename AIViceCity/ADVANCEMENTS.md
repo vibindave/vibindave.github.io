@@ -182,3 +182,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The previous live rollover check passed. The Guardian search missed the year-end story because the attribution appeared only in its reporting label. Included labels in search and displayed matching labels beside story links. Revert the script and archive help together if needed.
 - Reproduced the omission, then verified both Guardian targets in January and the Malaysia and Abu Dhabi Reuters labels in December. Date searches separated 31 Dec and 1 Jan in January. Checked both new times, monthly loading, 32 story anchors, two guides, 25 feed entries, prior sitemap URLs, metadata, disclosure, portfolio and duplicate refusal.
 - No related issues or audience data. Search still excludes full bibliographies. Check demand before making monthly downloads larger. No 00:00 edition was present, so this bulletin covers only the completed 01:00 hour.
+
+## 1 Jan 2027 · 03:00–04:00 IST (v1.17)
+
+- Compared the US closing reports with the earlier Indian close. Calculated the share of the year’s gain lost in the final week from AP point changes and gave the weekly index move separately to prevent confusion.
+- The year-end bulletin appeared in RSS on 1 January with no explicit coverage window. Appended the IST window to hourly descriptions so readers can distinguish publication from coverage. Reverting the description change and regenerating the feed restores the old format.
+- Parsed all 26 items. Checked 22 hourly labels and unchanged launch and feature summaries. All 25 retained identifiers, publication times, titles, links and categories matched. Verified 33 story anchors, two guide links, monthly switching, AP and 03:36 searches, sitemap retention, metadata, disclosure, portfolio and duplicate rejection.
+- No matching issues or readership data. Feed readers may truncate descriptions or cache existing items. Check the first 50-item rollover for correct retention and ordering. No 02:00 edition was indexed, and the 03:00 bulletin covers only its own hour.

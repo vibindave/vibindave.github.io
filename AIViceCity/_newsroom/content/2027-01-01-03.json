@@ -1,0 +1,48 @@
+{
+  "slug": "2027-01-01-03",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T03:00:00+05:30",
+  "windowEnd": "2027-01-01T04:00:00+05:30",
+  "window": "01 Jan 2027 · 03:00–04:00 IST",
+  "title": "S&P 500 ends 2026 up 6.1% despite four straight losing months",
+  "summary": "Wall Street fell on the last trading day and finished ahead for the year. Mumbai did the reverse. The gap between the S&P 500 and the Sensex looks very different on those two clocks.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 03:00–04:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "A green screen in Mumbai and a red one in New York would have told you exactly the wrong story about which market gained ground in 2026. The final US figures, reported overnight in India, complete the comparison.",
+  "sections": [
+    {
+      "id": "year-end-markets",
+      "category": "Business · Markets",
+      "timeLabel": "Associated Press reported at 03:36 IST",
+      "title": "How much of the S&P 500’s gain survived the last week?",
+      "summary": "The S&P 500 lost 165.32 points in the final trading week, including 65.83 on Thursday. It still closed at 7,265.61, up 420.11 points from the end of 2025.",
+      "paragraphs": [
+        "That puts the index 585.43 points ahead for the year going into the week. The last four sessions erased about 28% of that cushion. The retreat had started months earlier. Reuters reported that the index fell in September, October, November and December, its first such finish since 1941.",
+        "The Nasdaq Composite ended 2026 up 5.4% and the Dow Jones Industrial Average gained 3.0%. Both fell on Thursday. Earlier that day in India, the Sensex rose 0.86% and the Nifty 50 added 0.92%, leaving them down about 3.5% and 3.1% respectively for the year."
+      ],
+      "why": "On 31 December alone, the Sensex beat the S&P 500 by about 1.8 percentage points. Over the full year, the S&P led by roughly 9.6 points. These comparisons use index levels and exclude dividends and currency conversion.",
+      "sources": [
+        {
+          "publisher": "Associated Press",
+          "title": "Daily, weekly and annual changes for four US indexes",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273",
+          "dateLabel": "31 Dec 2026 · 22:06 UTC / 03:36 IST on 1 Jan"
+        },
+        {
+          "publisher": "Reuters via MarketScreener",
+          "title": "Final US levels and the four-month decline",
+          "url": "https://www.marketscreener.com/news/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day-ce7959d9da81fe25",
+          "dateLabel": "31 Dec 2026 · Updated 16:31 EST / 03:01 IST on 1 Jan"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Earlier Indian close and full-year changes",
+          "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The desk added the weekly loss back to the annual gain, then divided the weekly loss by that sum. The 28% figure measures the share of the gain erased. The index itself fell 2.2% for the week."
+    }
+  ],
+  "published": "2027-01-01T04:02:31+05:30"
+}
