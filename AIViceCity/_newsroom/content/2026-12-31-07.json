@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-31-07",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T07:00:00+05:30",
+  "windowEnd": "2026-12-31T08:00:00+05:30",
+  "window": "31 Dec 2026 · 07:00–08:00 IST",
+  "title": "Mumbai looks above the tracks for space at 17 suburban stations",
+  "summary": "Five of 17 stations have completed improvement work, a progress report says. At Dadar, a deck is taking shape above three platforms. In China, factories are making more even as new orders weaken.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 07:00–08:00 IST. Times refer to publication or data releases. LLM-generated reporting. Check the linked sources.",
+  "intro": "At a crowded Mumbai station, where do you put a wider walkway when buildings already surround the tracks? Look up.",
+  "sections": [
+    {
+      "id": "mumbai-stations",
+      "category": "India · Mumbai transport",
+      "timeLabel": "Progress report published at 07:00 IST",
+      "title": "Dadar’s new walkway will stretch 200 metres above the platforms",
+      "summary": "The planned deck over platforms 1, 2 and 3 will connect footbridges at the north end of Dadar’s Western Railway station.",
+      "paragraphs": [
+        "Khar Road, Mira Road, Kandivali, Kasara and Neral have finished their share of a ₹950 crore programme covering 17 suburban stations, The Indian Express reported on Thursday. The work spans several years. At Neral, the southern footbridge was completed in November.",
+        "At Dadar, the Mumbai Railway Vikas Corporation is building an 8,500-square-metre deck over Western Railway platforms 1, 2 and 3. Plans call for ten escalators and three lifts to connect it with the platforms.",
+        "An MRVC official told the newspaper that space at street level is scarce. Moving some shops and facilities upstairs could free up room on the platforms for commuters waiting for trains."
+      ],
+      "why": "The programme aims to finish in phases by 2027. The report gives no specific opening date for Dadar’s new deck.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Station-by-station progress and the Dadar deck design",
+          "url": "https://indianexpress.com/article/cities/mumbai/more-space-wider-bridges-17-mumbai-suburban-stations-set-for-rs-950-crore-upgrade-11027518/",
+          "dateLabel": "31 Dec 2026 · 07:00 IST"
+        },
+        {
+          "publisher": "Free Press Journal",
+          "title": "Earlier coverage of Khar Road and the 17-station programme",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-news-khar-road-station-revamped-under-950-crore-mutp-3a-plan-becomes-first-of-17-to-be-upgraded",
+          "dateLabel": "26 Jun 2025"
+        }
+      ],
+      "sourceNote": "The current completion count and Dadar specifications come from The Indian Express. The earlier report corroborates the programme’s budget and scope."
+    },
+    {
+      "id": "china-factories",
+      "category": "Business · China",
+      "timeLabel": "Official figures released at 07:00 IST",
+      "title": "China’s factories made more, but new orders slipped",
+      "summary": "The manufacturing index edged up from 49.4 to 49.5 in December. Large firms reported expansion while smaller firms remained below the 50 mark.",
+      "paragraphs": [
+        "China’s official manufacturing purchasing managers’ index rose a tenth of a point to 49.5 in December. A reading below 50 signals that conditions worsened overall compared with the previous month.",
+        "The survey’s production index rose to 51.2, while new orders fell to 49.3. The split also ran through company sizes. Large manufacturers recorded 50.8, compared with 48.1 for medium-sized businesses and 47.0 for small firms."
+      ],
+      "why": "The survey asks managers which way business is moving. A reading of 49.5 describes the direction of change. It cannot tell us how much factory output rose or fell.",
+      "sources": [
+        {
+          "publisher": "National Bureau of Statistics of China",
+          "title": "December purchasing managers’ indices and breakdown by firm size (Chinese)",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
+          "dateLabel": "31 Dec 2026 · 09:30 Beijing time"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Manufacturing conditions and the gap between production and orders",
+          "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+          "dateLabel": "31 Dec 2026"
+        }
+      ]
+    }
+  ],
+  "published": "2026-12-31T08:03:36+05:30"
+}

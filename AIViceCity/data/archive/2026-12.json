@@ -2,6 +2,33 @@
   "month": "2026-12",
   "entries": [
     {
+      "title": "Mumbai looks above the tracks for space at 17 suburban stations",
+      "summary": "Five of 17 stations have completed improvement work, a progress report says. At Dadar, a deck is taking shape above three platforms. In China, factories are making more even as new orders weaken.",
+      "published": "2026-12-31T08:03:36+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-07/",
+      "window": "31 Dec 2026 · 07:00–08:00 IST",
+      "stories": [
+        {
+          "id": "mumbai-stations",
+          "title": "Dadar’s new walkway will stretch 200 metres above the platforms",
+          "summary": "The planned deck over platforms 1, 2 and 3 will connect footbridges at the north end of Dadar’s Western Railway station.",
+          "category": "India · Mumbai transport",
+          "sourceCount": 2,
+          "timeLabel": "Progress report published at 07:00 IST"
+        },
+        {
+          "id": "china-factories",
+          "title": "China’s factories made more, but new orders slipped",
+          "summary": "The manufacturing index edged up from 49.4 to 49.5 in December. Large firms reported expansion while smaller firms remained below the 50 mark.",
+          "category": "Business · China",
+          "sourceCount": 2,
+          "timeLabel": "Official figures released at 07:00 IST"
+        }
+      ]
+    },
+    {
       "title": "When 2027 starts, it’ll be 3:30 pm in India",
       "summary": "From Kiritimati to New York, find the right moment to call someone at midnight. The full trip around the world takes 26 hours.",
       "published": "2026-12-31T06:59:17+05:30",

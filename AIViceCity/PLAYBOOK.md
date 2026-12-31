@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.4
+Version: 1.5
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -21,6 +21,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 9. Include the publisher’s index.html output with each changed lead. Check the static hero, publication stamp and story links against the latest catalog entry before committing. Preserve the homepage markers used by render_front when editing the layout and test both populated and quiet editions.
 
 10. For new features, include the regenerated index.html and verify the feature list with and without JavaScript. Keep the latest bulletin in the lead. For time guides, sections can include a scheduleCaption and a schedule array of place and timezone-aware instant pairs. Check every conversion against published sources, preserve the IST fallback, and test midnight rollover.
+
+11. Include the generated archive.html with changes to recent posts. Preserve the recent-posts comment pair. Check that the script-free list matches the latest 12 combined catalog entries (or all if fewer), in publication order, with coverage labels for hourly posts and explicit fiction labels for satire.
 
 ## Initial improvement backlog
 

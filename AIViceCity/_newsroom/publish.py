@@ -173,6 +173,26 @@ def render_front(catalog):
         front=front[:i]+block+"\n"+front[j:]
     return front
 
+def render_archive(catalog):
+    """Offer direct links without scripts, bounded as the collection grows."""
+    page=(ROOT/"archive.html").read_text(encoding="utf-8")
+    start="<!-- recent-posts -->"
+    end="<!-- /recent-posts -->"
+    require(page.count(start)==page.count(end)==1,"Check archive markers")
+    before,tail=page.split(start)
+    _,after=tail.split(end)
+    recent=sorted(catalog["editions"]+catalog["features"],key=key,reverse=True)[:12]
+    rows=[]
+    for post in recent:
+        url=post["path"]
+        require(re.fullmatch(r"posts/[a-z0-9-]+/",url),"Invalid archive path")
+        date=key(post).astimezone(IST).strftime("%d %b %Y · %H:%M IST")
+        when="Coverage "+post["window"] if post["kind"]=="hourly" else "Published "+date
+        rows.append(f'<article class="edition-row"><div class="edition-date">{esc(when)}</div>'
+                    f'<div><div class="label">{esc(post["category"])}</div>'
+                    f'<h3><a href="{url}">{esc(post["title"])}</a></h3></div></article>')
+    return before+start+"\n"+"\n".join(rows)+"\n"+end+after
+
 def write_feed(catalog):
     rss=ET.Element("rss",version="2.0");channel=ET.SubElement(rss,"channel")
     for k,v in (("title","AIViceCity"),("link",BASE),("description","LLM-generated news bulletins and features. Check linked original sources."),("language","en-in")):ET.SubElement(channel,k).text=v
@@ -210,7 +230,9 @@ def main():
     page=render(post,path)
     require("{{" not in page,"Unfilled page template token")
     front=render_front(catalog)
+    archive_page=render_archive(catalog)
     write(target,page);js(source,post);js(archive_path,archive);js(ROOT/"data/catalog.json",catalog);write_feed(catalog);write_sitemap()
     write(ROOT/"index.html",front)
+    write(ROOT/"archive.html",archive_page)
     print("Published locally:",BASE+path)
 if __name__=="__main__":main()

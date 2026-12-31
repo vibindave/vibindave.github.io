@@ -61,3 +61,9 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The static feature list was fixed to the launch pair. The publisher now renders the four newest features, matching the catalog limit used on the homepage. Preserved the existing lead and satire label. PLAYBOOK records the new checks.
 - Compared 14 midnight conversions with the New Delhi timetable and checked the 1994 transition using zoneinfo. Simulated all seven selector options including New York midnight and restoration to IST. Verified static row headers, escaping, feature links, duplicate rejection, Article metadata, sources, disclosures and ten entries in both RSS and sitemap. No matching GitHub issues surfaced.
 - Next check the selector on narrow screens. If the selector misbehaves, disable its enhancement and retain the static IST table. No readership outcome measured.
+
+## 2026-12-31 — Recent posts without JavaScript (v1.5)
+
+- The archive’s script-free view offered only the launch edition and left a loading message and inactive controls visible. The publisher now generates up to 12 recent links in archive.html and hides those controls without JavaScript. The full monthly JSON archive and interactive search remain unchanged.
+- Verified all 11 links and their order, satire label, coverage window, repeated rendering, a synthetic 12-entry cutoff, HTML escaping and path rejection. Simulated archive filters, story sharing and time-zone checks passed. Checked the bulletin, duplicate guard, source links, homepage, RSS, sitemap, disclosures and structured headline.
+- No matching feedback issues surfaced. Check the script-free mobile layout next. If the fallback regresses, revert the archive markup and render_archive calls together. Monthly navigation still needs JavaScript.

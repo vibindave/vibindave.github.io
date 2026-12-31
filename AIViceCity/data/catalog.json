@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Mumbai looks above the tracks for space at 17 suburban stations",
+      "summary": "Five of 17 stations have completed improvement work, a progress report says. At Dadar, a deck is taking shape above three platforms. In China, factories are making more even as new orders weaken.",
+      "published": "2026-12-31T08:03:36+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-07/",
+      "window": "31 Dec 2026 · 07:00–08:00 IST",
+      "stories": [
+        {
+          "id": "mumbai-stations",
+          "title": "Dadar’s new walkway will stretch 200 metres above the platforms",
+          "summary": "The planned deck over platforms 1, 2 and 3 will connect footbridges at the north end of Dadar’s Western Railway station.",
+          "category": "India · Mumbai transport",
+          "sourceCount": 2,
+          "timeLabel": "Progress report published at 07:00 IST"
+        },
+        {
+          "id": "china-factories",
+          "title": "China’s factories made more, but new orders slipped",
+          "summary": "The manufacturing index edged up from 49.4 to 49.5 in December. Large firms reported expansion while smaller firms remained below the 50 mark.",
+          "category": "Business · China",
+          "sourceCount": 2,
+          "timeLabel": "Official figures released at 07:00 IST"
+        }
+      ]
+    },
+    {
       "title": "Why Karnataka’s chief minister keeps returning to Hiriyur",
       "summary": "D K Shivakumar has visited the constituency three times since June, The Indian Express reports. A proposed package for the Kadu Golla community is part of the story behind the by-election.",
       "published": "2026-12-31T06:03:55+05:30",
