@@ -95,7 +95,7 @@ async function archive(){
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
-  const q=searchEl.value.trim().toLowerCase(),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q)):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
+  const q=searchEl.value.trim().toLowerCase().replace(/^((?:[01]\d|2[0-3]):[0-5]\d)\s+ist$/, "$1"),kind=kindEl.value; const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)); const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q)):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
  async function load(retrying=false){
   const seq=++loadSequence;
   posts=null;

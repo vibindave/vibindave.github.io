@@ -1,0 +1,55 @@
+{
+  "slug": "2026-12-31-22",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T22:00:00+05:30",
+  "windowEnd": "2026-12-31T23:00:00+05:30",
+  "window": "31 Dec 2026 · 22:00–23:00 IST",
+  "title": "Bangkok rings in 2027 at the Temple of Dawn",
+  "summary": "Fireworks lit up Wat Arun 90 minutes before India’s midnight. Look below the fireworks for a piece of Bangkok’s history.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 22:00–23:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "At 10:30 on Thursday night in India, it was already Friday in Bangkok. Hanoi, Phnom Penh and Jakarta turned the calendar to 2027 at the same instant.",
+  "sections": [
+    {
+      "id": "bangkok-midnight",
+      "category": "World · Thailand",
+      "timeLabel": "The Guardian reported at 22:39 IST",
+      "title": "A closer look at the tower beneath Bangkok’s fireworks",
+      "summary": "Reuters photographer Chalinee Thirasupa captured fireworks above Wat Arun, the Temple of Dawn on the banks of the Chao Phraya River.",
+      "paragraphs": [
+        "The centrepiece of the riverfront countdown was the temple’s central tower, or prang. Thailand’s tourism authority had planned to project images onto it until 11:45 pm local time, leaving a quarter of an hour before the midnight fireworks.",
+        "A little history hides in the surface of the temple. Wat Arun dates back to the Ayutthaya period. Get close enough to its towers and you can pick out seashells and porcelain dishes among the decorations on the white brickwork."
+      ],
+      "why": "Calling friends across South Asia? On an Indian clock, midnight in Dhaka falls at 11:30 pm, Kathmandu at 11:45 pm and Colombo at the same moment as Mumbai.",
+      "relatedGuide": "2026-12-31-new-year-midnights#midnights",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Thailand reaches midnight, with photographs from Reuters",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "dateLabel": "31 Dec 2026 · 12:09 EST / 22:39 IST"
+        },
+        {
+          "publisher": "Tourism Authority of Thailand",
+          "title": "The riverfront countdown programme",
+          "url": "https://www.tatnews.org/2026/12/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ayutthaya-historical-park/",
+          "dateLabel": "28 Dec 2026"
+        },
+        {
+          "publisher": "Tourism Authority of Thailand",
+          "title": "Wat Arun’s history and decorative materials",
+          "url": "https://www.tourismthailand.org/Articles/top-5-must-visit-temples-in-bangkok-once-in-a-lifetime",
+          "dateLabel": "Background"
+        },
+        {
+          "publisher": "timeanddate",
+          "title": "New Year around the world in Indian time",
+          "url": "https://www.timeanddate.com/counters/firstnewyear.html?p0=176",
+          "dateLabel": "2026–27"
+        }
+      ],
+      "sourceNote": "The photographs confirm the fireworks. The projection schedule comes from the advance programme."
+    }
+  ],
+  "published": "2026-12-31T23:07:26+05:30"
+}

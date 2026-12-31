@@ -161,3 +161,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The archive searches the displayed window. Validation accepted a wrong start hour and a wrong date even when the underlying timestamps were correct. Now it checks that label against both IST boundaries before writing. Existing local posts still passed.
 - A temporary year-end test rejected a wrong date without changing outputs. The valid December 23:00 bulletin kept its December path and appeared in January’s publication archive, even with UTC input. Checked 28 story destinations, one guide link, both searches, pagination, month switching, 22 feed items, prior sitemap URLs, metadata, disclosure, portfolio links and duplicate refusal.
 - No matching issues or readership data. Check the real January selector after rollover. If the label format evolves, update the archive matcher and validation together.
+
+## 31 Dec 2026 · 22:00–23:00 IST (v1.15)
+
+- Covered Bangkok’s midnight, distinguishing Reuters photographs from the advance projection schedule. Added temple history and linked the call planner. Held Kashmir reports that repeated earlier information.
+- Copying “19:00 IST” into search returned the 18:00 edition because its window ended at 19:00. Strip the suffix on valid standalone clocks before matching and building story links. Revert the query change and archive script version together if necessary.
+- Confirmed the corrected 19:00 permalink, midnight, 20:23 and 22:39 story searches, dates, pagination and month loading. Checked 29 story targets, two guide links, 23 feed items, prior sitemap URLs, structured data, disclosure, portfolio, four source links and duplicate rejection.
+- One result can still be the wrong result. Test copied labels against destinations. No matching issues or audience measurements. Next check December coverage in the January publication archive after rollover.
