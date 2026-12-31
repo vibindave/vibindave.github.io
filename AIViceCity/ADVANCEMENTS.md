@@ -109,3 +109,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The sixteenth post activated pagination. Readers returning from the one-item second page could land at the bottom of 15 results. Page buttons now focus and scroll to the updated count, before the first result. Typing a search keeps focus in the field.
 - Simulated forward and back navigation, boundary controls, filtering from page two, adjacent dates, hour searches and summary links passed. Checked 16 story anchors, all 16 feed and sitemap entries, 12 static archive rows, metadata, source links, duplicate protection and distinct homepage link labels. Python reproduced the previous article after trimming a trailing newline added by local file transfer. No prior article changed.
 - No relevant issues found or audience data measured. Check keyboard navigation on the deployed archive. Revert the page-change focus handler if it disrupts navigation.
+
+## 31 Dec 2026 · Archive month changes (v1.9)
+
+- The 13:00–14:00 IST bulletin was already present once in both indexes. Kept its two stories and publication time intact. No matching GitHub issues found.
+- A delayed month response let a search redraw the previous month’s posts. Our new fixture initially returned an edition row instead of the loading message. The month selector also became interactive before its change handler was attached.
+- Registered handlers before loading, cleared the active dataset and count during transitions, disabled paging until success and kept failures visible with a Retry button. Filters remain available for the selected month.
+- Node tests passed for changes during the first request, filtering, out-of-order responses and failure recovery. Existing date, pagination, keyboard focus and search checks passed, as did all 16 story destinations. December and January data in the timing test are synthetic and confined to the test. Check real month switching in January. If controls regress, revert the archive handler changes. No readership data collected.
