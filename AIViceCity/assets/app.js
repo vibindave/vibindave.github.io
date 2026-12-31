@@ -68,6 +68,13 @@ function matchesArchive(p,q){
   const start=hourly && p.window.match(/(\d{2}:\d{2})\s*[–-]/);
   return Boolean(start && start[1]===q);
  }
+ // A date alone selects coverage, even when the text mentions another day.
+ const date=q.match(/^(0?[1-9]|[12]\d|3[01])\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:\s+(\d{4}))?$/);
+ if(date){
+  const label=hourly?p.window:dateFmt(p.published);
+  const parts=label.toLowerCase().match(/^(\d{1,2})\s+([a-z]+)\s+(\d{4})/);
+  return Boolean(parts && +parts[1]===+date[1] && parts[2].slice(0,3)===date[2].slice(0,3) && (!date[3] || date[3]===parts[3]));
+ }
  const fields=[p.title,p.summary,p.category,hourly?p.window:timestamp(p),
   ...(p.stories||[]).map(storyText)];
  return fields.join(" ").toLowerCase().includes(q);

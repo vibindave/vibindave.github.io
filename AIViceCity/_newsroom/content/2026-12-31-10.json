@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-31-10",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T10:00:00+05:30",
+  "windowEnd": "2026-12-31T11:00:00+05:30",
+  "window": "31 Dec 2026 · 10:00–11:00 IST",
+  "title": "Australia want Smith and Lyon in India, with a day to turn around after Sydney",
+  "summary": "Andrew McDonald makes his case for two veterans ahead of the Nagpur Test. At the box office, Shah Rukh Khan’s King takes seven days to reach a mark Jawan hit in four.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 10:00–11:00 IST. Times mark publication or updates. LLM-generated reporting. Check the linked sources.",
+  "intro": "January 8 is the scheduled last day of Australia’s home Test summer. January 9 is the travel date for Bengaluru. Who gets on the plane?",
+  "sections": [
+    {
+      "id": "india-tour",
+      "category": "Sport · Cricket",
+      "timeLabel": "The Indian Express updated at 10:42 IST",
+      "title": "McDonald wants two experienced hands for the five-Test tour",
+      "summary": "Australia coach Andrew McDonald wants Steve Smith and Nathan Lyon in India as Australia chase their first Test series win there since 2004. Selectors had yet to announce the touring party when the reports appeared.",
+      "paragraphs": [
+        "McDonald’s pitch to Smith rests partly on how well he plays spin. He also values the way Smith helps Pat Cummins lead the side. Smith will decide how long he wants to keep playing, the coach said.",
+        "Lyon’s route back looks less obvious. Australia picked four other spinners ahead of him in squads for the New Zealand series. In India, though, no visiting bowler has taken more Test wickets than Lyon, according to cricket.com.au."
+      ],
+      "why": "The timing leaves little room to wait for the Sydney result before choosing a squad. Australia plan to start with a camp in Bengaluru ahead of the first Test in Nagpur on 21 January.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "McDonald’s comments and the January itinerary",
+          "dateLabel": "31 Dec 2026 · Updated 10:42 IST",
+          "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "title": "Louis Cameron reports from Melbourne on the selection decisions",
+          "dateLabel": "31 Dec 2026 · Earlier context",
+          "url": "https://www.cricket.com.au/news/4629578/andrew-mcdonald-wants-steve-smith-nathan-lyon-for-india-tour-australia-v-new-zealand-test-series-predicted-xi-stats-highlights-latest-news"
+        }
+      ],
+      "sourceNote": "Both reports cover the coach’s remarks. His preferences do not guarantee selection."
+    },
+    {
+      "id": "king-week-one",
+      "category": "Culture · Cinema",
+      "timeLabel": "Sacnilk published at 10:07 IST",
+      "title": "King crosses ₹200 crore in Hindi in seven days",
+      "summary": "Trade tracker Sacnilk estimates that the Hindi version of Shah Rukh Khan’s King earned ₹206.25 crore net in India in its first week, ending 30 December.",
+      "paragraphs": [
+        "How fast is that for Khan? On Sacnilk’s Hindi net figures, Jawan and Pathaan each reached ₹200 crore in four days. Dunki took 13. King sits between them, three days behind the first two and six ahead of Dunki.",
+        "The much larger figure of about ₹410 crore in The Indian Express measures worldwide gross. It includes overseas sales and other language versions. Adding it to the Hindi figure would count the same tickets twice."
+      ],
+      "why": "A race to a rupee milestone tells you how quickly money came in. Ticket prices and the scale of a release can change, so it cannot tell you which film drew more people.",
+      "sources": [
+        {
+          "publisher": "Sacnilk",
+          "title": "Seven-day Hindi net estimate and comparisons with earlier releases",
+          "dateLabel": "31 Dec 2026 · 10:07 IST",
+          "url": "https://www.sacnilk.com/news/shah-rukh-khans-king-hits-rs-200-crore-hindi-net-in-7-days-where-does-it-rank-all-time"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "First-week domestic and worldwide figures",
+          "dateLabel": "31 Dec 2026 · 10:12 IST",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-earns-rs-410-crore-worldwide-11027772/"
+        }
+      ],
+      "sourceNote": "The Indian Express also cites Sacnilk. These are estimates from one tracker. Its rolling table and the newspaper differ on day seven alone, so we use the dated milestone report."
+    }
+  ],
+  "published": "2026-12-31T12:01:22+05:30"
+}

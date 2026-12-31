@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Australia want Smith and Lyon in India, with a day to turn around after Sydney",
+      "summary": "Andrew McDonald makes his case for two veterans ahead of the Nagpur Test. At the box office, Shah Rukh Khan’s King takes seven days to reach a mark Jawan hit in four.",
+      "published": "2026-12-31T12:01:22+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-10/",
+      "window": "31 Dec 2026 · 10:00–11:00 IST",
+      "stories": [
+        {
+          "id": "india-tour",
+          "title": "McDonald wants two experienced hands for the five-Test tour",
+          "summary": "Australia coach Andrew McDonald wants Steve Smith and Nathan Lyon in India as Australia chase their first Test series win there since 2004. Selectors had yet to announce the touring party when the reports appeared.",
+          "category": "Sport · Cricket",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express updated at 10:42 IST"
+        },
+        {
+          "id": "king-week-one",
+          "title": "King crosses ₹200 crore in Hindi in seven days",
+          "summary": "Trade tracker Sacnilk estimates that the Hindi version of Shah Rukh Khan’s King earned ₹206.25 crore net in India in its first week, ending 30 December.",
+          "category": "Culture · Cinema",
+          "sourceCount": 2,
+          "timeLabel": "Sacnilk published at 10:07 IST"
+        }
+      ]
+    },
+    {
       "title": "Why a queen move put the Women’s World Blitz final under scrutiny",
       "summary": "Zhu Jiner reached the same position three times against Bodhana Sivanandan. Arbiters and grandmasters question why officials accepted her draw claim after she moved.",
       "published": "2026-12-31T10:03:47+05:30",

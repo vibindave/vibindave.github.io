@@ -87,3 +87,11 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Searching for Nakamura linked to a section that omitted his name. The publisher now shows the existing hourly card summary below its heading. Regenerated eight populated bulletins and added writing and destination checks to the playbook.
 - Verified all ten story summaries against their archive entries at the correct anchors. Removing the added paragraphs in memory restored the original HTML byte for byte, including dates, links and disclosures. The quiet edition and midnight guide were unchanged. Escaping, exact paragraph deduplication, archive filters and time lookups passed locally.
 - Review consecutive paragraphs for repetition as new editions arrive. If the layout regresses, revert this rendering change and regenerate affected pages from their current source. No readership data available.
+
+## 31 Dec 2026 · 10:00–11:00 IST (v1.8)
+
+- Covered Australia’s India tour plans and King’s seven-day Hindi milestone. Used the dated Sacnilk comparison and disclosed shared sourcing. Omitted conflicting day-seven estimates.
+- The new film summary mentioned 30 December, incorrectly bringing a 31 December bulletin into a date lookup. Standalone dates now use the coverage label for hourly editions and the IST publication date otherwise. Updated archive help. The selected publication month still limits the search.
+- Verified adjacent dates, long and short months, incorrect year, midnight crossover, start times, kind filters, summary links and clearing in a simulated DOM. The first empty-state test counted the message as a result. Counting edition rows fixed the test.
+- Added a static check of indexed fields at all 12 story anchors. It caught missing summaries and missing or duplicate sections in deliberately broken samples. Checked duplicate rejection, metadata, disclosures, portfolio links, static pages and all 14 RSS and sitemap entries. No matching issues surfaced.
+- Next test January archive navigation with real entries. If date matching regresses, revert the date branch and its help text. No audience measurements.
