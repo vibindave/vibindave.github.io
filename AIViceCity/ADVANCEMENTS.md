@@ -168,3 +168,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Copying “19:00 IST” into search returned the 18:00 edition because its window ended at 19:00. Strip the suffix on valid standalone clocks before matching and building story links. Revert the query change and archive script version together if necessary.
 - Confirmed the corrected 19:00 permalink, midnight, 20:23 and 22:39 story searches, dates, pagination and month loading. Checked 29 story targets, two guide links, 23 feed items, prior sitemap URLs, structured data, disclosure, portfolio, four source links and duplicate rejection.
 - One result can still be the wrong result. Test copied labels against destinations. No matching issues or audience measurements. Next check December coverage in the January publication archive after rollover.
+
+## 1 Jan 2027 · Coverage 31 Dec 2026, 23:00–00:00 IST
+
+- Used the 23:53 photo selection for a culture dispatch. Separated publication from camera times and checked local context against Varanasi reporting, the Thamel programme and Kraków’s route notice.
+- The first January entry covers December. Explained the month choice beside archive search and named the control “Choose publication month” for screen readers. The archive markup can be reverted independently of the data.
+- Tested January → December → January with the actual datasets in Node, including 31 Dec, 23:00 IST and both months’ story links. The test selector must keep the first option when another is appended. Local Chromium was unavailable. Checked 30 story destinations, two guide links, 24 feed items, earlier sitemap paths, metadata, disclosure, portfolio and duplicate refusal.
+- No relevant GitHub issues or audience data. Next check that January searches distinguish two editions once the first full January hour is indexed.

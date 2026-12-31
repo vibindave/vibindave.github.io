@@ -1,0 +1,54 @@
+{
+  "slug": "2026-12-31-23",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T23:00:00+05:30",
+  "windowEnd": "2027-01-01T00:00:00+05:30",
+  "window": "31 Dec 2026 · 23:00–00:00 IST",
+  "title": "Before midnight, a riverside prayer in Varanasi and a street show in Kathmandu",
+  "summary": "Three New Year’s Eve photographs take us from the banks of the Ganga to an aerial hoop in Nepal and a Polish race with more than one Marilyn Monroe.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 23:00–00:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "Seven minutes before India entered 2027, The Guardian published a selection of New Year’s Eve photographs. For a tour of the last day of 2026, start with where people were looking.",
+  "sections": [
+    {
+      "id": "new-year-streets",
+      "category": "Culture · New Year’s Eve",
+      "timeLabel": "The Guardian published the photographs at 23:53 IST",
+      "title": "Along the Ganga, above a Kathmandu street and on the run in Kraków",
+      "summary": "In Varanasi, Debajyoti Chakraborty photographed devotees watching a prayer ritual beside the Ganga. The riverfront was a busy destination in the run-up to New Year’s Eve. Police had reviewed crowd arrangements at the ghats the previous weekend.",
+      "paragraphs": [
+        "In Kathmandu’s Thamel district, the action was overhead. Safal Prakash Shrestha caught a dancer performing on an aerial hoop. The local tourism council had planned an afternoon start for a street programme mixing live music with stalls selling food and local goods.",
+        "In Kraków, Klaudia Radecka photographed a group of runners dressed as Marilyn Monroe. The Polish city’s 22nd New Year’s Eve run gave entrants two ways to leave the main square. The five-kilometre race was scheduled for 11:30 in the morning, the ten-kilometre race for noon."
+      ],
+      "why": "The hour on a live report can be misleading. By the time these pictures appeared together, even the later of Kraków’s two scheduled starts was more than seven hours in the past.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "New Year’s Eve live coverage, including the three NurPhoto images",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "dateLabel": "31 Dec 2026 · 13:23 EST / 23:53 IST"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "Varanasi police review the holiday rush",
+          "url": "https://timesofindia.indiatimes.com/city/varanasi/pilgrim-rush-leaves-varanasi-crawling-police-chief-takes-stock/amp_articleshow/137069560.cms",
+          "dateLabel": "27 Dec 2026"
+        },
+        {
+          "publisher": "Business 360° Nepal",
+          "title": "Thamel Tourism Development Council’s programme",
+          "url": "https://www.b360nepal.com/detail/31018/ttdc-to-organise-new-year-2027-celebration-in-thamel-on-december-31",
+          "dateLabel": "29 Dec 2026"
+        },
+        {
+          "publisher": "Kraków Municipal Roads Authority",
+          "title": "Race routes and local start times in Polish",
+          "url": "https://zdmk.krakow.pl/nasze-dzialania/22-krakowski-bieg-sylwestrowy/",
+          "dateLabel": "30 Dec 2026"
+        }
+      ],
+      "sourceNote": "The descriptions follow the photographers’ captions. The live report gives no exact times for the exposures."
+    }
+  ],
+  "published": "2027-01-01T00:59:54+05:30"
+}
