@@ -2,6 +2,25 @@
   "version": 1,
   "editions": [
     {
+      "title": "Why Karnataka’s chief minister keeps returning to Hiriyur",
+      "summary": "D K Shivakumar has visited the constituency three times since June, The Indian Express reports. A proposed package for the Kadu Golla community is part of the story behind the by-election.",
+      "published": "2026-12-31T06:03:55+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · India",
+      "path": "posts/2026-12-31-05/",
+      "window": "31 Dec 2026 · 05:00–06:00 IST",
+      "stories": [
+        {
+          "id": "hiriyur",
+          "title": "Three visits, a proposed package and an open nomination",
+          "summary": "Congress is trying to retain the seat left vacant by D Sudhakar’s death. His son Suhas and former BJP legislator Poornima Srinivas are among the contenders for its nomination.",
+          "category": "Karnataka · Election analysis",
+          "sourceCount": 3,
+          "timeLabel": "The Indian Express reported at 05:20 IST"
+        }
+      ]
+    },
+    {
       "title": "Liverpool’s five-goal comeback leaves Emery questioning the red card",
       "summary": "Aston Villa led 2–0 and lost 5–2. Unai Emery disputed the dismissal of Tyrone Mings, while Liverpool’s Trey Nyoni singled out the goal that settled his side before half-time.",
       "published": "2026-12-31T05:06:32+05:30",

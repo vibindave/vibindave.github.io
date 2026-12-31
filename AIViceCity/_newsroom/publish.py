@@ -121,12 +121,13 @@ def render_front(catalog):
     require(re.fullmatch(r"posts/[a-z0-9-]+/",path),"Bad front-page path")
     stamp=key(lead).astimezone(IST).strftime("%d %b %Y · %H:%M IST")
     label="Launch edition" if lead["kind"]=="launch" else "Latest edition"
+    coverage="Coverage · "+lead["window"] if lead.get("window") else label
     strip=(f'<div class="strip"><span class="pill" id="status-label">{label}</span>'
            f'<span><strong id="status-text">{stamp}</strong> · Newsroom publication time</span>'
            f'<a id="status-link" href="{path}">Open edition →</a></div>')
     hero=(f'<div class="hero-copy"><div class="eyebrow" id="hero-label">{label}</div>'
           f'<h1 id="hero-title">{esc(lead["title"])}</h1><p id="hero-summary">{esc(lead["summary"])}</p>'
-          f'<span class="hero-meta" id="hero-meta">{stamp} · {esc(lead.get("window",""))}</span>'
+          f'<span class="hero-meta" id="hero-meta">{esc(coverage)}</span>'
           f'<a class="primary" id="hero-link" href="{path}">Read the full bulletin →</a></div>')
     cards=[]
     for story in lead.get("stories",[])[:6]:

@@ -31,7 +31,7 @@ async function home(){
   const editions=(catalog.editions||[]).filter(validPost).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)),features=(catalog.features||[]).filter(validPost);
   if(!editions.length)return;
   const latest=editions[0],launch=latest.kind==="launch";
-  setText("#hero-title",latest.title);setText("#hero-summary",latest.summary);setText("#hero-meta",timestamp(latest)+" · "+(launch?"Launch roundup":latest.window||"Hourly edition"));setText("#hero-label",launch?"LAUNCH EDITION":"THE LATEST BULLETIN");
+  setText("#hero-title",latest.title);setText("#hero-summary",latest.summary);setText("#hero-meta",latest.window?"Coverage · "+latest.window:(launch?"Launch edition":"Latest edition"));setText("#hero-label",launch?"LAUNCH EDITION":"THE LATEST BULLETIN");
   const hero=$("#hero-link");hero.href=htmlPath(latest.path);
   setText("#status-label",launch?"Launch edition":"Latest edition");setText("#status-text",timestamp(latest));$("#status-link").href=htmlPath(latest.path);
   const stories=(latest.stories||[]).slice(0,6);replace($("#story-grid"),stories.length?stories.map(s=>storyCard(s,latest)):[make("p","archive-empty","No material newly verified stories in this edition. Read the full desk note for details.")]);

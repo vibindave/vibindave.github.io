@@ -48,3 +48,9 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The static homepage still advertised launch stories as current until JavaScript fetched the catalog. The publisher now writes the newest lead, timestamp, links and story cards into index.html. Updated the catalog error messages in assets/app.js. PLAYBOOK adds a static homepage check.
 - Generated each existing bulletin as a test lead, including multi-story editions. Verified the current output is repeatable, a synthetic quiet edition links to its note, special characters are escaped and the rest of the page from features onward stays intact. Duplicate rejection, sharing simulation, JS syntax, story links, article metadata, disclosure, portfolio, RSS and sitemap passed.
 - GitHub reported success for Pages run 52853262598 following earlier queues. No matching reader issues surfaced. Live rendering and readership effects remain unmeasured. Next check the live article and archive. Revert render_front and its calls with the homepage changes if template changes break generation.
+
+## 2026-12-31 — Separate coverage and publication times
+
+- The previous live homepage displayed the publication timestamp twice, with two dates side by side beneath the headline. Keep publication time in the top strip and label the reporting window under the headline in both _newsroom/publish.py and assets/app.js.
+- Verified the prior deployment and live archive search for 04:00. For this change all seven editions passed static and simulated homepage checks, including the cross-midnight example. Quiet-hour rendering, duplicate rejection, sharing simulation, source links, structured headline, disclosure, portfolio and all nine entries in RSS and sitemap passed.
+- No matching issues surfaced. Check mobile wrapping and screen reader order next. If either timestamp disappears, revert both rendering changes together and regenerate index.html.
