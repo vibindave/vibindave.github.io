@@ -140,3 +140,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 
 ### Deployment follow-up
 The live archive showed the new instructions and 17:00 edition but returned zero for 17:06 after a reload. The same data and script passed locally. Added a version to the archive script URL to request a fresh copy. Recheck both queries on the public page after deployment. For future archive script changes, update the version with the code.
+
+## 31 Dec 2026 · 18:00–19:00 IST (v1.12)
+
+- Verified Sydney’s midnight display at 18:30 IST using the Guardian’s 08:00 EST entry. Distinguished the 18:02 Secretariat release on the Eklavya network from the earlier sports opening. Kept planned attendance out of the reported headcount.
+- Readers following Sydney can now jump to the earlier midnight call planner. The publisher resolves an optional explainer section from local source and HTML, uses its own title and keeps it separate from evidence. The hypothesis is easier discovery of relevant guides. No usage measurements or matching GitHub issues.
+- Verified the resolved fragment, rejection of six invalid references, identical rendering of the previous bulletin, all six source URLs after HTML decoding, disclosures, 24 story targets, 20 RSS entries, prior sitemap links, 12 archive rows, duplicate protection, both reporting times, pagination and month switching. The previous deployment’s versioned script passed live searches for 15:36, 17:00 and 17:06.
+- Check the guide jump on the deployed bulletin. Omit the optional field if no current guide fits. Next consider checking historical guide links in the archive validation script.

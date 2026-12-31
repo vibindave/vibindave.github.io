@@ -86,6 +86,19 @@ def render_schedule(rows,caption):
         parts.append(f'<tr><th scope="row">{esc(row["place"])}</th><td><time datetime="{instant.isoformat()}">{instant.strftime("%d %b · %H:%M")}</time></td></tr>')
     return "".join(parts)+'</tbody></table>'
 
+def related_guide(value):
+    # Resolve a local explainer section. Never accept a URL or a custom title.
+    require(isinstance(value,str) and value.count("#")==1,"Expected guide slug#section")
+    slug,anchor=value.split("#")
+    require(SLUG.fullmatch(slug) and SLUG.fullmatch(anchor),"Invalid guide reference")
+    guide=read(ROOT/"_newsroom/content"/(slug+".json"))
+    require(guide and guide.get("kind")=="explainer" and guide.get("slug")==slug,"Expected existing explainer")
+    title=next((s["title"] for s in guide["sections"] if s["id"]==anchor),None)
+    page=ROOT/"posts"/slug/"index.html"
+    require(title and page.is_file() and f'<section id="{anchor}">' in page.read_text(encoding="utf-8"),
+            "Missing guide destination")
+    return f'<p><strong>Related explainer</strong> · <a href="../{slug}/#{anchor}">{esc(title)}</a></p>'
+
 def render(post, path):
     body=[]
     contents=[]
@@ -101,6 +114,7 @@ def render(post, path):
         body.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
         if "schedule" in section:body.append(render_schedule(section["schedule"],section.get("scheduleCaption")))
         if section.get("why"): body.append(f'<div class="why"><strong>Why it matters / what to watch</strong>{esc(section["why"])}</div>')
+        if "relatedGuide" in section:body.append(related_guide(section["relatedGuide"]))
         if section.get("sources"):
             body.append('<div class="sources"><strong>Sources to check</strong><ul>')
             for s in section["sources"]:

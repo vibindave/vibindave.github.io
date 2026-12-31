@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-31-18",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T18:00:00+05:30",
+  "windowEnd": "2026-12-31T19:00:00+05:30",
+  "window": "31 Dec 2026 · 18:00–19:00 IST",
+  "title": "Sydney rings in 2027 with a 12-minute show over the harbour",
+  "summary": "At 6:30 pm in India, fireworks lit up Sydney Harbour. In Odisha, a national meet for young tribal athletes puts a village sports programme in the spotlight.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 18:00–19:00 IST. Times refer to reports and releases. LLM-generated coverage. Check the linked sources.",
+  "intro": "Two clocks, one moment. As Sydney crossed into January, India still had five and a half hours of December left.",
+  "sections": [
+    {
+      "id": "sydney-midnight",
+      "category": "World · Australia",
+      "timeLabel": "The Guardian reported at 18:30 IST",
+      "title": "The music behind Sydney’s midnight fireworks",
+      "summary": "Fireworks rose over Sydney Harbour at midnight on 1 January, The Guardian reported. The city had already put on a separate show at 9 pm for families.",
+      "paragraphs": [
+        "For the midnight display, the city chose a soundtrack by composer Jessica Wells, performed by the Sydney Symphony Orchestra and Lana Kains. The organisers planned to match the fireworks to the music.",
+        "Planning the celebrations took more than 15 months, according to the City of Sydney. Crews installed over 30 kilometres of wiring on the Harbour Bridge alone."
+      ],
+      "why": "Calling friends in Tokyo or Seoul at midnight? Both cities reach 2027 at 8:30 pm IST on 31 December, two hours after Sydney.",
+      "relatedGuide": "2026-12-31-new-year-midnights#midnights",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Midnight report from Sydney and the earlier family show",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates?page=with:block-6b364a098f080826ee1d7d2e#block-6b364a098f080826ee1d7d2e",
+          "dateLabel": "31 Dec 2026 · 08:00 EST / 18:30 IST"
+        },
+        {
+          "publisher": "City of Sydney via VRITIMES",
+          "title": "Preparation, artists and the bridge installation",
+          "url": "https://www.vritimes.com/au/articles/b71298cf-21f6-40d3-b662-637113c40cef/85a042c2-3e6b-42f9-9ff4-bdde651d42a3",
+          "dateLabel": "31 Dec 2026 · Before the show"
+        },
+        {
+          "publisher": "timeanddate.com",
+          "title": "Local midnights on a New Delhi clock",
+          "url": "https://www.timeanddate.com/counters/firstnewyear.html?p0=176",
+          "dateLabel": "31 Dec 2026–1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "id": "eklavya-sport",
+      "category": "Sport · Odisha",
+      "timeLabel": "President’s Secretariat release at 18:02 IST",
+      "title": "From village training grounds to Bhubaneswar’s Kalinga Stadium",
+      "summary": "The Eklavya Sports Project reaches more than 2,200 tribal villages, President Droupadi Murmu said in remarks published on Thursday evening. Vanvasi Kalyan Ashram runs the programme.",
+      "paragraphs": [
+        "Murmu spoke earlier in the day at the opening of the 25th Janjati National Sports Competition in Bhubaneswar. Akashvani reported that more than 1,000 tribal athletes had gathered for the four-day meet.",
+        "The programme for junior and sub-junior competitors includes archery and athletics, with the closing ceremony scheduled for 3 January. In her address, Murmu asked competitors to carry the habits they learn from teammates into whatever work they choose."
+      ],
+      "why": "The two figures measure different things. One counts villages served by the programme across India. The other counts athletes at this particular meet.",
+      "sources": [
+        {
+          "publisher": "President’s Secretariat via PIB",
+          "title": "Fuller account of the address and the Eklavya village network",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357799&lang=1&reg=3",
+          "dateLabel": "31 Dec 2026 · 18:02 IST"
+        },
+        {
+          "publisher": "Akashvani",
+          "title": "Earlier report from the opening at Kalinga Stadium",
+          "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/",
+          "dateLabel": "31 Dec 2026 · 13:57 IST"
+        },
+        {
+          "publisher": "Vishwa Samvad Kendra Odisha",
+          "title": "Advance programme and age groups",
+          "url": "https://news.vskodisha.com/25th-national-tribal-sports-competition-2026-to-be-held-in-bhubaneswar-from-december-31/",
+          "dateLabel": "13 Dec 2026 · Advance schedule"
+        }
+      ],
+      "sourceNote": "The village count comes from the President’s address. The desk could not independently verify the project’s reach."
+    }
+  ],
+  "published": "2026-12-31T19:03:37+05:30"
+}

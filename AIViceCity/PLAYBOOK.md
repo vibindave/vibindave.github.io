@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.11
+Version: 1.12
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -33,6 +33,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 15. When changing archive controls or monthly loading, run node AIViceCity/_newsroom/check_archive_months.cjs. It simulates a month change during initial loading, filtering while a request is pending, late responses and retry after failure. Check the real month selector after the first January publication.
 
 16. Before rebuilding the sitemap, fetch every monthly archive listed in the latest catalog, including months outside the reporting window. Verify that all prior post URLs survive. If the publisher flags a missing archive or a previously indexed path, reconcile the working copy with main before retrying. Keep the same checks when publishing through the connector.
+
+17. When an existing explainer answers a reader’s next question, a section can include relatedGuide with the value slug#section-id. Fetch the guide’s source JSON and published HTML before rendering. Check the destination and its freshness, especially for dated schedules. Keep independent evidence in the source list. When changing archive JavaScript, refresh the script version in archive.html and test a previously loaded page after deployment.
 
 ## Initial improvement backlog
 

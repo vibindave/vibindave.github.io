@@ -2,6 +2,33 @@
   "month": "2026-12",
   "entries": [
     {
+      "title": "Sydney rings in 2027 with a 12-minute show over the harbour",
+      "summary": "At 6:30 pm in India, fireworks lit up Sydney Harbour. In Odisha, a national meet for young tribal athletes puts a village sports programme in the spotlight.",
+      "published": "2026-12-31T19:03:37+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-18/",
+      "window": "31 Dec 2026 · 18:00–19:00 IST",
+      "stories": [
+        {
+          "id": "sydney-midnight",
+          "title": "The music behind Sydney’s midnight fireworks",
+          "summary": "Fireworks rose over Sydney Harbour at midnight on 1 January, The Guardian reported. The city had already put on a separate show at 9 pm for families.",
+          "category": "World · Australia",
+          "sourceCount": 3,
+          "timeLabel": "The Guardian reported at 18:30 IST"
+        },
+        {
+          "id": "eklavya-sport",
+          "title": "From village training grounds to Bhubaneswar’s Kalinga Stadium",
+          "summary": "The Eklavya Sports Project reaches more than 2,200 tribal villages, President Droupadi Murmu said in remarks published on Thursday evening. Vanvasi Kalyan Ashram runs the programme.",
+          "category": "Sport · Odisha",
+          "sourceCount": 3,
+          "timeLabel": "President’s Secretariat release at 18:02 IST"
+        }
+      ]
+    },
+    {
       "title": "The rupee gained on Thursday. Why did it still lose 4% in 2026?",
       "summary": "A dollar cost about ₹93.46 at the close, well below May’s ₹96.96 peak. The late recovery still left the rupee with a ninth consecutive annual loss.",
       "published": "2026-12-31T18:04:41+05:30",
