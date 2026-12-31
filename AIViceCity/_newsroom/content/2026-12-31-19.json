@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-31-19",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T19:00:00+05:30",
+  "windowEnd": "2026-12-31T20:00:00+05:30",
+  "window": "31 Dec 2026 · 19:00–20:00 IST",
+  "title": "Ladakh briefs Modi on getting medical help and supplies through the snow",
+  "summary": "After avalanches cut off communities, Ladakh’s lieutenant governor outlined the relief effort. In Kolkata, Jamaica’s team arrived for the first World Girmitiya Games.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 19:00–20:00 IST. Times mark reports, not necessarily when events happened. LLM-generated coverage. Check the linked sources.",
+  "intro": "A helicopter can deliver food to a snowbound village while the people sheltering there still need a way out. That distinction matters when reading the latest account of relief work in Ladakh.",
+  "sections": [
+    {
+      "id": "ladakh-relief",
+      "category": "India · Ladakh",
+      "timeLabel": "Hindustan Times at 19:24 IST and Akashvani at 19:48 IST",
+      "title": "What the evening briefing tells us about relief in Ladakh",
+      "summary": "Ladakh Lieutenant Governor Vinai Kumar Saxena said he briefed Prime Minister Narendra Modi by phone on efforts to get medical care and essential supplies to people affected by heavy snow and avalanches.",
+      "paragraphs": [
+        "Saxena said the administration was working with the Army, Air Force and Border Roads Organisation. Hindustan Times reported that Modi also spoke with Jammu and Kashmir Chief Minister Omar Abdullah and Lieutenant Governor Manoj Sinha.",
+        "Earlier reporting from Matayan, near the Srinagar–Leh highway, shows what a supply flight can do. Villagers had opened their homes and a community hall to stranded travellers. The Times of India reported that crews dropped food and medicines there on Wednesday while people waited to leave."
+      ],
+      "why": "Neither evening account gave a village-by-village evacuation tally. The briefing leaves open how many people in Matayan still needed transport on Thursday evening.",
+      "sources": [
+        {
+          "publisher": "Akashvani",
+          "title": "Saxena’s account of the call and the agencies coordinating relief",
+          "url": "https://newsonair.gov.in/prime-minister-speaks-with-ladakh-lg-to-enquire-about-prevailing-situation-in-ut/",
+          "dateLabel": "31 Dec 2026 · 19:48 IST"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "title": "Live entry on the Prime Minister’s calls to Ladakh and Jammu and Kashmir",
+          "url": "https://www.hindustantimes.com/india-news/jammu-kashmir-gurez-avalanche-live-rescue-operations-bandipora-omar-abdullah-101798703904337.html",
+          "dateLabel": "31 Dec 2026 · 19:24 IST"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "Earlier reporting from Matayan on shelter and the supply drop",
+          "url": "https://timesofindia.indiatimes.com/india/7ft-snow-failing-health-ladakh-village-pleads-for-evacuation/articleshow/137180876.cms",
+          "dateLabel": "31 Dec 2026 · 00:19 IST"
+        }
+      ]
+    },
+    {
+      "id": "girmitiya-games",
+      "category": "Sport · Kolkata",
+      "timeLabel": "Akashvani reported at 19:26 IST",
+      "title": "Jamaica arrives in Kolkata for a competition named after a contract",
+      "summary": "Jamaica’s athletes reached Kolkata on Thursday for the inaugural World Girmitiya Games, Akashvani reported. The delegation from Trinidad and Tobago was the first international team to arrive.",
+      "paragraphs": [
+        "The name comes from “girmit”, a rendering of the English word “agreement”. It referred to the indenture contracts under which Indian workers travelled overseas in the 19th and early 20th centuries, many to work on plantations. The Games bring together their descendants.",
+        "From 3 to 5 January, athletes will compete in track and field, swimming and football. The programme includes mixed relays on the track and in the pool, alongside five-a-side football."
+      ],
+      "why": "The programme draws a line between competitions and demonstrations. Spectators can also see yogasana and mallakhamb, both listed as exhibitions.",
+      "sources": [
+        {
+          "publisher": "Akashvani",
+          "title": "Team arrivals at Kolkata airport",
+          "url": "https://newsonair.gov.in/international-contigents-start-to-arrive-for-world-girmitiya-games-to-be-held-in-kolkata-from-january-3/",
+          "dateLabel": "31 Dec 2026 · 19:26 IST"
+        },
+        {
+          "publisher": "World Girmitiya Games",
+          "title": "Official information booklet with participating teams and events (PDF)",
+          "url": "https://girmitiyagamesindia.yas.gov.in/public/assets/information_booklet/world-girmitiya-games-2027-information-booklet.pdf?v=1798272704",
+          "dateLabel": "Revised 25 Dec 2026"
+        },
+        {
+          "publisher": "Jagran",
+          "title": "The history of the term Girmitiya and the competition schedule",
+          "url": "https://www.thedailyjagran.com/sports/news/world-girmitiya-games-2027-who-are-girmitiyas-know-its-history-sports-and-participation-criteria-10341995",
+          "dateLabel": "31 Dec 2026 · 13:16 IST"
+        }
+      ],
+      "sourceNote": "The arrival order comes from Akashvani. The organisers’ booklet lists both teams and the programme, without confirming individual arrival times."
+    }
+  ],
+  "published": "2026-12-31T20:07:28+05:30"
+}
