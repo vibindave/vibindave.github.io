@@ -137,3 +137,6 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Archive search advertised reporting times but returned no result for 15:36 despite the Gurez label. Whole hours still select bulletin starts. Other minutes now select indexed reporting times and display the matching label beside the story link. Updated search help and the playbook.
 - Node checks passed for 15:36 and 17:06 story links, whole hours, dates, filters, pagination and month changes. Verified 22 story targets, 19 feed items, preservation of prior sitemap URLs, 12 static rows, metadata, both sources, credits and duplicate rejection. No relevant issues surfaced. No readership data.
 - Local Chromium executable missing. Check the deployed search and narrow-screen wrapping when available. If search regresses, restore the previous matcher and help together. Next consider an explicit option for reporting times exactly on the hour.
+
+### Deployment follow-up
+The live archive showed the new instructions and 17:00 edition but returned zero for 17:06 after a reload. The same data and script passed locally. Added a version to the archive script URL to request a fresh copy. Recheck both queries on the public page after deployment. For future archive script changes, update the version with the code.
