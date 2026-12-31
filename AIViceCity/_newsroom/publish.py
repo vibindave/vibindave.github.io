@@ -53,7 +53,9 @@ def validate(post):
         require(end<=parsed,"Hourly window must end by publication")
         require(start.minute==start.second==start.microsecond==0,"Use whole-hour boundaries in IST")
         require(post["slug"]==start.astimezone(IST).strftime("%Y-%m-%d-%H"),"Hourly slug is start of IST window")
-        require(nonempty(post.get("window")),"Human-readable hourly window required")
+        # The archive searches this label. Keep the start date even at midnight.
+        label=start.strftime("%d %b %Y · %H:%M–")+end.strftime("%H:%M IST")
+        require(post.get("window")==label,f"Expected coverage label {label}")
     if post["kind"]=="satire": require("fiction" in (post["category"]+" "+post["notice"]).lower(),"Satire must say fiction")
     seen=set()
     for section in sections:

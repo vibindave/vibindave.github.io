@@ -154,3 +154,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The previous archive check passed four damaged test copies. It now checks reporting labels and follows published related explainer links against the monthly archive and target HTML. In temporary copies it rejected a renamed destination, a missing fragment, an invalid path in a fragment and a mismatched time. Updated partial checkout guidance.
 - Verified 26 story targets and the existing guide link, three reporting-time searches, monthly loading, pagination, six source URLs, duplicate rejection, disclosure, portfolio, structured data, 12 static archive rows, 21 feed items and all prior sitemap URLs. No matching GitHub issues or audience measurements.
 - The check depends on the publisher’s current related-link markup. Exercise legacy and new formats together if that markup changes. Next test the archive selector with real January entries.
+
+## 31 Dec 2026 · 20:00–21:00 IST (v1.14)
+
+- Explained four regional cricket berths plus the US host place using the ICC release. Used the RBI’s operational details for the forex desks and distinguished its earlier policy announcement. Excluded a later recap of the afternoon Aadhaar release.
+- The archive searches the displayed window. Validation accepted a wrong start hour and a wrong date even when the underlying timestamps were correct. Now it checks that label against both IST boundaries before writing. Existing local posts still passed.
+- A temporary year-end test rejected a wrong date without changing outputs. The valid December 23:00 bulletin kept its December path and appeared in January’s publication archive, even with UTC input. Checked 28 story destinations, one guide link, both searches, pagination, month switching, 22 feed items, prior sitemap URLs, metadata, disclosure, portfolio links and duplicate refusal.
+- No matching issues or readership data. Check the real January selector after rollover. If the label format evolves, update the archive matcher and validation together.

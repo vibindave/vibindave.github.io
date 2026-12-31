@@ -1,0 +1,68 @@
+{
+  "slug": "2026-12-31-20",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T20:00:00+05:30",
+  "windowEnd": "2026-12-31T21:00:00+05:30",
+  "window": "31 Dec 2026 · 20:00–21:00 IST",
+  "title": "India’s men qualify for Olympic cricket. One place remains for Los Angeles.",
+  "summary": "Four teams qualified through regional rankings and the US secured the host spot. Also in this edition, where to take a foreign exchange question when the RBI opens its new help desks in January.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 20:00–21:00 IST. Times mark published reports. LLM-generated coverage. Check the linked sources.",
+  "intro": "India will have two cricket teams at the 2028 Olympics. The women booked their place through the T20 World Cup. For the men, the decisive moment came when the rankings closed on 31 December.",
+  "sections": [
+    {
+      "id": "olympic-cricket",
+      "category": "Sport · Cricket",
+      "timeLabel": "The Times of India reported at 20:23 IST",
+      "title": "Why four regional winners add up to five Olympic places",
+      "summary": "India secured Asia’s place as the highest-ranked eligible side in the region. Australia, South Africa and Great Britain, through England, qualified the same way in Oceania, Africa and Europe.",
+      "paragraphs": [
+        "The United States took a different route. The hosts needed to reach the top 15 in the men’s T20 international rankings during the qualifying period. They did, giving them the fifth berth in a field of six.",
+        "Bangladesh will host an eight-team tournament from 5 to 13 February 2028 for the last spot. New Zealand, Pakistan, Bangladesh, Sri Lanka, Afghanistan, Ireland and Zimbabwe will face competition from the winner of a Caribbean qualifier."
+      ],
+      "why": "Each team plays twice within its group and twice against the other group. The top two then play for gold. Third and fourth meet for bronze.",
+      "sources": [
+        {
+          "publisher": "International Cricket Council",
+          "title": "Five confirmed teams, the last qualifying tournament and the medal format",
+          "url": "https://www.icc-cricket.com/media-releases/five-men-s-teams-confirm-qualification-to-la28-team-usa-secures-spot",
+          "dateLabel": "31 Dec 2026"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "India’s qualification and the ranking requirement for the hosts",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/la28-olympics-india-qualify-for-mens-and-womens-cricket-events-as-icc-confirms-qualification-pathway/articleshow/137203803.cms",
+          "dateLabel": "31 Dec 2026 · 20:23 IST"
+        }
+      ]
+    },
+    {
+      "id": "forex-help",
+      "category": "India · Banking",
+      "timeLabel": "Akashvani reported at 20:04 IST",
+      "title": "An hour each working day for foreign exchange questions",
+      "summary": "Starting 1 January 2027, customers and their authorised representatives can visit an RBI Foreign Exchange Department office between 3:30 and 4:30 pm on working days for guidance on cross-border transactions.",
+      "paragraphs": [
+        "For anyone who cannot get to an office during that hour, the Reserve Bank has listed a dedicated email address for each office in the annex to its announcement. The department’s central office also plans a one-hour online meeting on the last working day of each month.",
+        "The bank will publish meeting schedules on its website and social channels. Its existing Complaint Management System remains available."
+      ],
+      "why": "The help desks can clarify a process. They will exclude complaints covered by the RBI’s ombudsman scheme, cases before courts and matters under investigation by law enforcement.",
+      "sources": [
+        {
+          "publisher": "Reserve Bank of India",
+          "title": "Service hours, exclusions and the annex with office contacts",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+          "dateLabel": "31 Dec 2026 · Release 2026-2027/1816"
+        },
+        {
+          "publisher": "Akashvani",
+          "title": "How the new channels will work from January",
+          "url": "https://newsonair.gov.in/rbi-to-introduce-forex-help-desks-online-access-to-old-fdi-records-from-jan-1/",
+          "dateLabel": "31 Dec 2026 · 20:04 IST"
+        }
+      ],
+      "sourceNote": "The RBI outlined the plan on 4 December. Its 31 December release sets out the hours and contact arrangements."
+    }
+  ],
+  "published": "2026-12-31T21:05:18+05:30"
+}

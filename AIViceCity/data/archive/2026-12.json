@@ -2,6 +2,33 @@
   "month": "2026-12",
   "entries": [
     {
+      "title": "India’s men qualify for Olympic cricket. One place remains for Los Angeles.",
+      "summary": "Four teams qualified through regional rankings and the US secured the host spot. Also in this edition, where to take a foreign exchange question when the RBI opens its new help desks in January.",
+      "published": "2026-12-31T21:05:18+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-20/",
+      "window": "31 Dec 2026 · 20:00–21:00 IST",
+      "stories": [
+        {
+          "id": "olympic-cricket",
+          "title": "Why four regional winners add up to five Olympic places",
+          "summary": "India secured Asia’s place as the highest-ranked eligible side in the region. Australia, South Africa and Great Britain, through England, qualified the same way in Oceania, Africa and Europe.",
+          "category": "Sport · Cricket",
+          "sourceCount": 2,
+          "timeLabel": "The Times of India reported at 20:23 IST"
+        },
+        {
+          "id": "forex-help",
+          "title": "An hour each working day for foreign exchange questions",
+          "summary": "Starting 1 January 2027, customers and their authorised representatives can visit an RBI Foreign Exchange Department office between 3:30 and 4:30 pm on working days for guidance on cross-border transactions.",
+          "category": "India · Banking",
+          "sourceCount": 2,
+          "timeLabel": "Akashvani reported at 20:04 IST"
+        }
+      ]
+    },
+    {
       "title": "Ladakh briefs Modi on getting medical help and supplies through the snow",
       "summary": "After avalanches cut off communities, Ladakh’s lieutenant governor outlined the relief effort. In Kolkata, Jamaica’s team arrived for the first World Girmitiya Games.",
       "published": "2026-12-31T20:07:28+05:30",
