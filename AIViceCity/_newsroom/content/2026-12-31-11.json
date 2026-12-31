@@ -1,0 +1,69 @@
+{
+  "slug": "2026-12-31-11",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T11:00:00+05:30",
+  "windowEnd": "2026-12-31T12:00:00+05:30",
+  "window": "31 Dec 2026 · 11:00–12:00 IST",
+  "title": "Srinagar airport plans to bring back night flights on New Year’s Eve",
+  "summary": "Runway lights are back after Christmas Eve snow disrupted flights. In Malaysia, a broker turned to phone orders and the national payments network put a temporary ceiling on individual transfers.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 11:00–12:00 IST. Times mark reporting on developments that began earlier. LLM-generated reporting. Check the linked sources.",
+  "intro": "Flights had already returned to Srinagar by day. After dark, snow along the edges of the runway still made a difference.",
+  "sections": [
+    {
+      "id": "srinagar-flights",
+      "category": "India · Travel",
+      "timeLabel": "Business Standard updated at 11:37 IST",
+      "title": "What changed on the runway in Srinagar?",
+      "summary": "Srinagar airport said its runway lights, approach lights and instrument landing system were available from 08:00 IST on Thursday. It planned to resume late-evening and night operations on 31 December.",
+      "paragraphs": [
+        "Heavy snow on Christmas Eve disrupted flights. Even after daytime services resumed, snow still covered some lights marking the edges of the runway, Press Trust of India reported.",
+        "Kashmir Life reported the Airports Authority of India’s announcement at 09:11 IST. The 08:00 time in the notice referred to equipment availability. The first night service was still ahead when PTI reported the update."
+      ],
+      "why": "The announcement gives airlines the option to fly later. It does not confirm that any particular evening flight has departed.",
+      "sources": [
+        {
+          "publisher": "PTI via Business Standard",
+          "title": "Runway repairs and the planned return of night services",
+          "url": "https://www.business-standard.com/india-news/srinagar-airport-to-resume-night-flight-ops-from-today-as-lights-repaired-126123100224_1.html",
+          "dateLabel": "31 Dec 2026 · Updated 11:37 IST"
+        },
+        {
+          "publisher": "Kashmir Life",
+          "title": "Airports Authority of India statement on extended hours",
+          "url": "https://kashmirlife.net/srinagar-airport-to-resume-night-flight-operations-from-today-468043/",
+          "dateLabel": "31 Dec 2026 · 09:11 IST"
+        }
+      ],
+      "sourceNote": "Both reports draw on the same airport announcement. The earlier local report establishes when the equipment became available."
+    },
+    {
+      "id": "malaysia-payments",
+      "category": "Business · Technology",
+      "timeLabel": "Reuters reported at 11:42 IST",
+      "title": "When the trading app went offline, the phone became the trading desk",
+      "summary": "Malaysia’s Berjaya Securities took orders by phone during a precautionary holiday shutdown of its online platforms, executive director Lee Teng Teng told Reuters.",
+      "paragraphs": [
+        "Over the 25–27 December holiday period, clients could call a dealer. Staff checked names and client codes before passing orders to Bursa Malaysia. Lee said the brokerage acted to reduce risk and had experienced no incident that prompted the move.",
+        "A separate precaution affects everyday payments. Malaysia’s PayNet announced a temporary RM10,000 cap on individual transactions through services including DuitNow Transfer and DuitNow QR. Banks’ existing daily limits still apply."
+      ],
+      "why": "The two limits answer different questions. A customer making a single RM12,000 DuitNow payment would exceed PayNet’s cap even if the bank allowed that amount over a day.",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "How Asian financial firms handled holiday cyber risks",
+          "url": "https://www.reuters.com/legal/litigation/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · 06:12 UTC (11:42 IST)"
+        },
+        {
+          "publisher": "PayNet",
+          "title": "Which payments the temporary limit covers",
+          "url": "https://paynet.my/about-us/media-centre/press-release/faq-temporary-precautionary-measures-safeguarding-digital-payments.html",
+          "dateLabel": "21 Dec 2026 · Earlier guidance"
+        }
+      ],
+      "sourceNote": "Reuters reported the brokerage’s account this hour. PayNet’s guidance predates that report. The RM12,000 example illustrates the rule."
+    }
+  ],
+  "published": "2026-12-31T13:01:42+05:30"
+}

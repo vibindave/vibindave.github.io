@@ -16,7 +16,9 @@ function storyCard(s,edition){
  meta.append(make("span","label",s.category),make("span","muted",s.timeLabel||"Reported today"));
  const h=make("h3"); h.append(link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),s.title));
  article.append(meta,h,make("p","",s.summary));
- const foot=make("div","story-foot"); foot.append(make("span","",s.sourceCount+" source"+(s.sourceCount===1?"":"s")),link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),"Read & verify →"));article.append(foot);return article;
+ const foot=make("div","story-foot"); const verify=link(htmlPath(edition.path)+"#"+encodeURIComponent(s.id),"Read & verify →");
+ verify.setAttribute("aria-label","Read & verify → "+s.title);
+ foot.append(make("span","",s.sourceCount+" source"+(s.sourceCount===1?"":"s")),verify);article.append(foot);return article;
 }
 function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
 function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}

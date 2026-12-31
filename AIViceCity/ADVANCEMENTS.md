@@ -95,3 +95,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - Verified adjacent dates, long and short months, incorrect year, midnight crossover, start times, kind filters, summary links and clearing in a simulated DOM. The first empty-state test counted the message as a result. Counting edition rows fixed the test.
 - Added a static check of indexed fields at all 12 story anchors. It caught missing summaries and missing or duplicate sections in deliberately broken samples. Checked duplicate rejection, metadata, disclosures, portfolio links, static pages and all 14 RSS and sitemap entries. No matching issues surfaced.
 - Next test January archive navigation with real entries. If date matching regresses, revert the date branch and its help text. No audience measurements.
+
+## 31 Dec 2026 · 11:00–12:00 IST
+
+- Reported the planned return of Srinagar night flights and Reuters’ account of Malaysian financial services during the holidays. Identified the earlier airport announcement and PayNet guidance. No confirmed night departure claimed.
+- Front-page links all said “Read & verify” in a list of links. Added the corresponding headline to each accessible name in the static and JavaScript renderers. Visible text and URLs are unchanged.
+- Used the connector workflow because the Python environment was unavailable. Reproduced the prior bulletin byte for byte, checked the new source links, disclosure, portfolio, structured data, 12 recent archive rows, 15 feed and sitemap entries and all 14 hourly story destinations. Compared both static labels against simulated DOM output. No relevant issues found.
+- Next run the Python publisher and check the links with a screen reader when available. Revert the label additions in both renderers if announcements become confusing. No audience measurements.

@@ -161,7 +161,7 @@ def render_front(catalog):
         cards.append(f'<article class="story"><div class="meta"><span class="label">{esc(story["category"])}</span>'
                      f'<span class="muted">{esc(when)}</span></div>'
                      f'<h3><a href="{url}">{esc(story["title"])}</a></h3><p>{esc(story["summary"])}</p>'
-                     f'<div class="story-foot"><span>{count} {sources}</span><a href="{url}">Read &amp; verify →</a></div></article>')
+                     f'<div class="story-foot"><span>{count} {sources}</span><a href="{url}" aria-label="Read &amp; verify → {esc(story["title"])}">Read &amp; verify →</a></div></article>')
     grid='<div class="story-grid" id="story-grid">'+("\n".join(cards) or
           f'<p class="archive-empty"><a href="{path}">Read the quiet-hour desk note</a></p>')+'</div>'
     features='<div id="feature-list" class="feature-list">'

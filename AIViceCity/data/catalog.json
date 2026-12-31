@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Srinagar airport plans to bring back night flights on New Year’s Eve",
+      "summary": "Runway lights are back after Christmas Eve snow disrupted flights. In Malaysia, a broker turned to phone orders and the national payments network put a temporary ceiling on individual transfers.",
+      "published": "2026-12-31T13:01:42+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-11/",
+      "window": "31 Dec 2026 · 11:00–12:00 IST",
+      "stories": [
+        {
+          "id": "srinagar-flights",
+          "title": "What changed on the runway in Srinagar?",
+          "summary": "Srinagar airport said its runway lights, approach lights and instrument landing system were available from 08:00 IST on Thursday. It planned to resume late-evening and night operations on 31 December.",
+          "category": "India · Travel",
+          "sourceCount": 2,
+          "timeLabel": "Business Standard updated at 11:37 IST"
+        },
+        {
+          "id": "malaysia-payments",
+          "title": "When the trading app went offline, the phone became the trading desk",
+          "summary": "Malaysia’s Berjaya Securities took orders by phone during a precautionary holiday shutdown of its online platforms, executive director Lee Teng Teng told Reuters.",
+          "category": "Business · Technology",
+          "sourceCount": 2,
+          "timeLabel": "Reuters reported at 11:42 IST"
+        }
+      ]
+    },
+    {
       "title": "Australia want Smith and Lyon in India, with a day to turn around after Sydney",
       "summary": "Andrew McDonald makes his case for two veterans ahead of the Nagpur Test. At the box office, Shah Rukh Khan’s King takes seven days to reach a mark Jawan hit in four.",
       "published": "2026-12-31T12:01:22+05:30",
