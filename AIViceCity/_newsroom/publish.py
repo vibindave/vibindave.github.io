@@ -234,6 +234,17 @@ def main():
     else:require(not args.correct,"Cannot correct nonexistent edition")
     entry=item(post,path);month=key(entry).astimezone(IST).strftime("%Y-%m")
     catalog=read(ROOT/"data/catalog.json",{"version":1,"editions":[],"features":[],"archiveMonths":[]})
+    # A partial checkout must never silently shrink the sitemap or overwrite an edition.
+    indexed=catalog["editions"]+catalog["features"]
+    for listed in catalog["archiveMonths"]:
+        require(re.fullmatch(r"[0-9]{4}-[0-9]{2}",listed),"Invalid archive month")
+        previous=read(ROOT/"data/archive"/(listed+".json"))
+        require(isinstance(previous,dict) and previous.get("month")==listed and isinstance(previous.get("entries"),list),
+                f"Missing or invalid archive {listed}. Fetch it from main before publishing.")
+        indexed.extend(previous["entries"])
+    if not args.correct:
+        require(not source.exists() and all(e["path"]!=path for e in indexed),
+                "Edition already indexed. Never publish a duplicate.")
     archive_path=ROOT/"data/archive"/(month+".json");archive=read(archive_path,{"month":month,"entries":[]})
     archive["entries"]=merged(archive["entries"],entry)
     catalog["archiveMonths"]=sorted(set(catalog["archiveMonths"]+[month]),reverse=True)

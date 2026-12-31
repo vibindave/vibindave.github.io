@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.9
+Version: 1.10
 Last updated: 2026-12-31
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -31,6 +31,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 14. Run python3 AIViceCity/_newsroom/check_story_links.py after generating the edition. For archive changes, test a story mentioning a different date from its coverage. A standalone day and month select hourly coverage or the publication date of other posts within the chosen publication month. Count edition rows only, excluding the empty state.
 
 15. When changing archive controls or monthly loading, run node AIViceCity/_newsroom/check_archive_months.cjs. It simulates a month change during initial loading, filtering while a request is pending, late responses and retry after failure. Check the real month selector after the first January publication.
+
+16. Before rebuilding the sitemap, fetch every monthly archive listed in the latest catalog, including months outside the reporting window. Verify that all prior post URLs survive. If the publisher flags a missing archive or a previously indexed path, reconcile the working copy with main before retrying. Keep the same checks when publishing through the connector.
 
 ## Initial improvement backlog
 

@@ -123,3 +123,10 @@ A versioned record of the newsroom's own development, UX and editorial improveme
 - The bottom edition copy button sent its confirmation and manual fallback to the top of the article. Added a nearby status message for the lower controls, with long URLs allowed to wrap. Existing story and edition URLs stay unchanged.
 - Simulated clipboard success, blocked access, manual copy, legacy fallback, focus restoration and single-story pages passed. Checked 18 story destinations, all 17 RSS and sitemap entries, 12 static archive rows, month changes, pagination, search, disclosure, source links, metadata and duplicate protection. No relevant GitHub issues found.
 - Check feedback on a deployed article and a narrow screen. Revert the edition status change if it interferes with story controls. No readership measurements.
+
+## 31 Dec 2026 · 15:00–16:00 IST (v1.10)
+
+- Published the Gurez evacuation plan without claiming the airlift had happened. Used the 15:40 settled market figures rather than the earlier auction snapshot. Labelled Kolkata’s January opening as an expectation pending approval.
+- In a temporary copy, publication succeeded even though an older month listed in the catalog was absent. That would leave its URLs out of a rebuilt sitemap. The publisher now checks all listed months and refuses an indexed duplicate even if its local article and source are missing. Updated the playbook for partial checkouts.
+- Verified no writes on missing-month and indexed-duplicate failures. Restoring the test month retained its older URL. Checked 18 RSS and sitemap entries, 21 story anchors, 12 static archive rows, pagination, month switching, search links, metadata, disclosures and portfolio credit. No matching issues surfaced or readership metrics collected.
+- During January rollover check the real two-month sitemap and archive selector. If a legacy month fails validation, inspect its schema and adapt the check before publishing. Test fixtures stayed outside the published site.

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-31-15",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2026-12-31T15:00:00+05:30",
+  "windowEnd": "2026-12-31T16:00:00+05:30",
+  "window": "31 Dec 2026 · 15:00–16:00 IST",
+  "title": "Snow blocks helicopter landings as Gurez rescuers try to reach the injured",
+  "summary": "Police described the route to medical care after the avalanche. Elsewhere, Indian shares rallied on the last trading day of a losing year, and Kolkata’s Orange Line extension underwent safety checks.",
+  "notice": "Hourly bulletin for 31 Dec 2026 · 15:00–16:00 IST. Times mark reporting or market updates. LLM-generated reporting. Check the linked sources.",
+  "intro": "In Gurez, rescuers faced two separate challenges. They had to get injured villagers to a helipad, then wait for weather that would let a helicopter land.",
+  "sections": [
+    {
+      "id": "gurez-evacuation",
+      "category": "India · Jammu and Kashmir",
+      "timeLabel": "Rediff reported at 15:36 IST",
+      "title": "A police team tries to reach the village on foot",
+      "summary": "Heavy snow prevented helicopters from landing in the avalanche-hit area of Gurez, police said. A team based in the valley was trying to reach the village on foot.",
+      "paragraphs": [
+        "Residents, police, district officials and the Border Roads Organisation were working to move injured people to the Usangam helipad. From there, the plan was to fly them to Bandipora for medical care.",
+        "The weather also held up help travelling in the other direction. A police spokesperson said a National Disaster Response Force team would fly to Usangam with medicines and relief supplies once conditions improved."
+      ],
+      "why": "The 15:36 update described an evacuation in progress. It did not confirm that patients had reached Bandipora by air.",
+      "sources": [
+        {
+          "publisher": "Rediff",
+          "title": "Police outline the route for injured villagers and incoming relief teams",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/31/gurez-avalanche-injured-evacuated-to-helipad-35-people-trapped/e0dcdb0ae9716e1d7c3f76d91005e94f",
+          "dateLabel": "31 Dec 2026 · 15:36 IST"
+        },
+        {
+          "publisher": "Kashmir Dot Com",
+          "title": "Local reporting on the weather and efforts to reach the village",
+          "url": "https://kashmirdotcom.in/2026/12/31/gurez-avalanche-bad-weather-prevents-helicopter-landing-police-attempt-to-reach-affected-village-on-foot/",
+          "dateLabel": "31 Dec 2026"
+        }
+      ],
+      "sourceNote": "Both accounts draw on official rescue information. This follows our earlier report on the avalanche and focuses on access to medical care."
+    },
+    {
+      "id": "market-close",
+      "category": "Business · Markets",
+      "timeLabel": "Business Standard closing entries at 15:40 IST",
+      "title": "Sensex gains 703 points on the last day, ends 2026 down 3.5%",
+      "summary": "The Sensex closed at 82,249.19, up 702.77 points or 0.86%. The Nifty 50 rose 231.25 points or 0.92% to 25,309.90.",
+      "paragraphs": [
+        "The rally left both benchmarks below where they ended 2025. Reuters put the annual declines at about 3.1% for the Nifty and 3.5% for the Sensex, their first yearly losses since 2015.",
+        "Reuters identified two pressures on Indian shares over the year. Foreign investors pulled money out earlier in 2026, and the market offered relatively little exposure to companies benefiting from the global rush into artificial intelligence."
+      ],
+      "why": "Thursday’s gains compare the close with Wednesday’s prices. The annual figures compare the last trading days of two years. That longer comparison ended a decade of gains.",
+      "sources": [
+        {
+          "publisher": "Business Standard",
+          "title": "Separate closing entries for the Nifty and Sensex",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html",
+          "dateLabel": "31 Dec 2026 · 15:40 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Final prices and annual performance of Indian benchmarks",
+          "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · Closing report"
+        }
+      ],
+      "sourceNote": "The figures use the settled values reported after the closing auction."
+    },
+    {
+      "id": "kolkata-orange-line",
+      "category": "India · Kolkata transport",
+      "timeLabel": "The Indian Express reported at 15:51 IST",
+      "title": "Kolkata’s Orange Line gets a safety check on the way to Sector V",
+      "summary": "Railway safety officials continued their inspection of the 4.46 km stretch from Beleghata to IT Centre on Thursday. Kolkata Metro still needs formal clearance before it can open the extension.",
+      "paragraphs": [
+        "The extension would add three stations along the route to Salt Lake’s office district. They are Gour Kishore Ghosh, Nalban and IT Centre. Commuters from New Garia could stay on the Orange Line all the way to Sector V.",
+        "Metro Railway suspended existing Orange Line services from 29 to 31 December for trials and the inspection. The Indian Express reported that its sources expected passenger services on the extension in the first half of January."
+      ],
+      "why": "For someone planning a January commute, the date to watch is the start of passenger service. A safety inspection alone gives no firm opening date.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Inspection progress and the three new stations",
+          "url": "https://indianexpress.com/article/cities/kolkata/kolkata-metro-orange-line-salt-lakes-sector-v-january-opening-11028313/",
+          "dateLabel": "31 Dec 2026 · 15:51 IST"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "Metro Railway’s arrangements for the inspection",
+          "url": "https://timesofindia.indiatimes.com/city/kolkata/no-orange-line-services-from-dec-29-to-31-2026/articleshow/137090100.cms",
+          "dateLabel": "28 Dec 2026 · Earlier reporting"
+        }
+      ],
+      "sourceNote": "The January timing is an expectation reported by the newspaper. Metro officials said formal sanction was still required."
+    }
+  ],
+  "published": "2026-12-31T17:01:07+05:30"
+}

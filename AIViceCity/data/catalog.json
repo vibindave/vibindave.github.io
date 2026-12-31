@@ -2,6 +2,41 @@
   "version": 1,
   "editions": [
     {
+      "title": "Snow blocks helicopter landings as Gurez rescuers try to reach the injured",
+      "summary": "Police described the route to medical care after the avalanche. Elsewhere, Indian shares rallied on the last trading day of a losing year, and Kolkata’s Orange Line extension underwent safety checks.",
+      "published": "2026-12-31T17:01:07+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2026-12-31-15/",
+      "window": "31 Dec 2026 · 15:00–16:00 IST",
+      "stories": [
+        {
+          "id": "gurez-evacuation",
+          "title": "A police team tries to reach the village on foot",
+          "summary": "Heavy snow prevented helicopters from landing in the avalanche-hit area of Gurez, police said. A team based in the valley was trying to reach the village on foot.",
+          "category": "India · Jammu and Kashmir",
+          "sourceCount": 2,
+          "timeLabel": "Rediff reported at 15:36 IST"
+        },
+        {
+          "id": "market-close",
+          "title": "Sensex gains 703 points on the last day, ends 2026 down 3.5%",
+          "summary": "The Sensex closed at 82,249.19, up 702.77 points or 0.86%. The Nifty 50 rose 231.25 points or 0.92% to 25,309.90.",
+          "category": "Business · Markets",
+          "sourceCount": 2,
+          "timeLabel": "Business Standard closing entries at 15:40 IST"
+        },
+        {
+          "id": "kolkata-orange-line",
+          "title": "Kolkata’s Orange Line gets a safety check on the way to Sector V",
+          "summary": "Railway safety officials continued their inspection of the 4.46 km stretch from Beleghata to IT Centre on Thursday. Kolkata Metro still needs formal clearance before it can open the extension.",
+          "category": "India · Kolkata transport",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express reported at 15:51 IST"
+        }
+      ]
+    },
+    {
       "title": "At least 28 dead as avalanche buries homes in Kashmir’s Gurez Valley",
       "summary": "Heavy snow hampered efforts to reach a village in Bandipora district. The final death toll remained uncertain. In Delhi, Chief Minister Rekha Gupta announced plans for a Uniform Civil Code in 2027.",
       "published": "2026-12-31T16:00:54+05:30",
