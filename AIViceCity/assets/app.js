@@ -63,7 +63,7 @@ async function home(){
   const earlier=source!==latest;
   setText("#headlines",earlier?"Earlier headlines":quiet?"From the desk":"The headlines");
   const cards=(source.stories||[]).slice(0,6).map(s=>storyCard(
-   earlier?{...s,timeLabel:source.window||timestamp(source)}:s,source));
+   earlier?{...s,timeLabel:[source.window?"Coverage · "+source.window:"Published "+timestamp(source),s.timeLabel].filter(Boolean).join(" · ")}:s,source));
   replace($("#story-grid"),cards.length?cards:[link(htmlPath(latest.path),"Read the quiet-hour desk note","archive-empty")]);
   replace($("#feature-list"),features.length?features.slice(0,4).map(featureCard):[make("p","archive-empty","Features will appear here.")]);
   $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");

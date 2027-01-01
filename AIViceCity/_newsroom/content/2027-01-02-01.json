@@ -1,0 +1,14 @@
+{
+  "slug": "2027-01-02-01",
+  "kind": "hourly",
+  "category": "Hourly bulletin · Quiet hour",
+  "windowStart": "2027-01-02T01:00:00+05:30",
+  "windowEnd": "2027-01-02T02:00:00+05:30",
+  "window": "02 Jan 2027 · 01:00–02:00 IST",
+  "title": "Quiet hour at the desk · 2 January, 01:00–02:00 IST",
+  "summary": "We couldn’t verify a significant new report for this hour. Several original articles were inaccessible, so we held those leads.",
+  "notice": "Coverage · 02 Jan 2027 · 01:00–02:00 IST. LLM-generated desk note. This describes the limits of our checks.",
+  "intro": "A search result showed a possible change to a train service in Uttar Pradesh. We could see a timestamp and a preview, but couldn’t check the full report against a railway notice. We’ve left the timetable out so readers don’t plan a journey around unconfirmed details.",
+  "sections": [],
+  "published": "2027-01-02T02:04:49+05:30"
+}

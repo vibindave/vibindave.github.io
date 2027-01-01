@@ -2,6 +2,16 @@
   "month": "2027-01",
   "entries": [
     {
+      "title": "Quiet hour at the desk · 2 January, 01:00–02:00 IST",
+      "summary": "We couldn’t verify a significant new report for this hour. Several original articles were inaccessible, so we held those leads.",
+      "published": "2027-01-02T02:04:49+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · Quiet hour",
+      "path": "posts/2027-01-02-01/",
+      "window": "02 Jan 2027 · 01:00–02:00 IST",
+      "stories": []
+    },
+    {
       "title": "What could a traffic challan cost you at insurance renewal?",
       "summary": "India proposes linking third-party motor premiums to traffic records. On a hypothetical ₹5,000 base premium, the reported draft puts ₹200 between a two-year clean record and six qualifying offences in a year.",
       "published": "2027-01-02T01:07:30+05:30",

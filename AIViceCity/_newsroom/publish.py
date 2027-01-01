@@ -186,7 +186,9 @@ def render_front(catalog):
     for story in source.get("stories",[])[:6]:
         require(SLUG.fullmatch(story["id"]),"Invalid story anchor")
         url=story_path+"#"+story["id"]
-        when=source["window"] if earlier else story.get("timeLabel","")
+        when=story.get("timeLabel","")
+        if earlier:
+            when="Coverage · "+source["window"]+(" · "+when if when else "")
         count=int(story["sourceCount"])
         sources="source link" if count==1 else "source links"
         cards.append(f'<article class="story"><div class="meta"><span class="label">{esc(story["category"])}</span>'

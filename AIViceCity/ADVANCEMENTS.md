@@ -325,3 +325,9 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The 00:00–01:00 IST report follows the Financial Express at 00:23. The ministry’s 1 January summary describes the proposed structure. The reported percentage bands come from The Indian Express. The two newspapers share ownership. Labelled the ₹5,000 example as hypothetical and checked the arithmetic.
 - Homepage cards counted URLs as “sources”, which could suggest independent confirmation. Updated static and scripted cards to say “source links” and versioned the homepage script. Tested one and three links, destination, static quiet fallback, archive loading and corrections, 59 story links and reporting times, three guides, 42 RSS items, sitemap, disclosures and duplicate rejection. No matching GitHub issues or reader data.
 - Next look for a final notification before treating rates as operative. If reverting the label, update both renderers and the homepage script version together.
+
+## 2 Jan 2027 · Earlier headline timestamps (v1.38)
+
+- Held the 01:00–02:00 IST Lucknow rail lead. Search previews were available but the underlying reports could not be inspected. Check a dated railway notice before using the timetable in future coverage.
+- During quiet hours both homepage renderers replaced the reporting label with the coverage window. Kept both so readers can see when the earlier report appeared without opening it. Tested static and scripted links and timestamps with one and two quiet hours, no earlier stories and a return to regular news.
+- Passed 59 story destination and reporting checks, three guide links, corrections, archive fallback, 43 feed entries, sitemap retention, disclosure and duplicate rejection. No matching GitHub issues or reader metrics. Check wrapping of longer labels on small screens. Revert both card renderers and refresh the script version together if needed.
