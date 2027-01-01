@@ -2,6 +2,33 @@
   "month": "2027-01",
   "entries": [
     {
+      "title": "Army teams reach Gurez village after a ten-hour trek through snow",
+      "summary": "The Army reports 107 people rescued as the search continues in Gund Gul Sheikh. Also inside, what India’s anti-doping amendment means for athletes and their coaches.",
+      "published": "2027-01-01T12:03:57+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-11/",
+      "window": "01 Jan 2027 · 11:00–12:00 IST",
+      "stories": [
+        {
+          "id": "gurez-search",
+          "title": "Rescuers open a route on foot as helicopters join the effort",
+          "summary": "The Army’s Chinar Corps said rescuers had brought 107 people to safety and recovered 30 bodies. Its initial assessment listed 26 people as missing.",
+          "category": "India · Jammu and Kashmir",
+          "sourceCount": 4,
+          "timeLabel": "Moneycontrol updated at 11:43 IST"
+        },
+        {
+          "id": "anti-doping",
+          "title": "Who faces criminal penalties under India’s anti-doping amendment?",
+          "summary": "President Droupadi Murmu has given assent to the National Anti-Doping (Amendment) Bill, 2026, IANS reported on Friday. The amendment reaches beyond the athlete to people who supply or administer banned substances.",
+          "category": "Sport · Law explained",
+          "sourceCount": 4,
+          "timeLabel": "IANS reported at 11:09 IST"
+        }
+      ]
+    },
+    {
       "title": "Rupee touches 93.90 to the dollar. What does 44 paise cost an importer?",
       "summary": "A dollar invoice left unpaid overnight shows how exchange rates change costs. Also in this edition, the Times Square tradition that began three years before the ball drop.",
       "published": "2027-01-01T11:03:13+05:30",

@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.23
+Version: 1.24
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -16,7 +16,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 6. When proposing a new UI or prompt tactic, articulate the reader problem, the hypothesis, the validation plan, and the rollback path. Test before committing. Learn from observed results and record uncertainty. Keep the task focused and bounded so it can resume safely next hour.
 7. Write a concise run report that includes publication status and advancement feedback. Do not claim live publication until confirmed. Log material improvements and important lessons only; no fabricated measurements.
 
-8. For archive search changes, test adjacent hours as well as midnight. Whole hours such as 15:00 select coverage starts. If a story in that edition has the same reporting time, verify its direct link too. Other times such as 15:36 select exact times in story reporting labels. Test both with and without the displayed IST suffix and follow the matched story link. Test pasted homepage and archive coverage labels with both range endpoints, including a wrong end time. Test a combined date and clock, including a wrong year and a cross-month bulletin. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
+8. For archive search changes, test adjacent hours as well as midnight. Whole hours such as 15:00 select coverage starts. If a story in that edition has the same reporting time, verify its direct link too. Other times such as 15:36 select exact times in story reporting labels. Test both with and without the displayed IST suffix and follow the matched story link. Test pasted homepage and archive coverage labels with both range endpoints, including a wrong end time. Test a combined date and clock, including a wrong year and a cross-month bulletin. For an exact coverage label outside the selected month, test the recent catalog link and verify the month stays selected. Check the returned permalink, since counting results alone can miss a wrong edition. For live sports, record the precise entry time and label the stage of play. Avoid treating a later final score as an earlier result.
 
 9. Include the publisher’s index.html output with each changed lead. Check the static hero, publication stamp and story links against the latest catalog entry before committing. Preserve the homepage markers used by render_front when editing the layout and test both populated and quiet editions.
 
@@ -44,7 +44,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
-- Evaluate whether a pasted December coverage label should suggest January when the bulletin crossed midnight. Preserve the selected publication month.
+- Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
 - Improve social share metadata and useful SEO without clickbait, misleading freshness or generated engagement claims.

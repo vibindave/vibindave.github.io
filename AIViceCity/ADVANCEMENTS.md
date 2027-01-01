@@ -232,3 +232,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Existing noscript styles already hide inactive archive controls and the loading message. Instead, fixed a reproduced zero-result search when pasting the coverage label from the homepage. Accept both displayed prefixes and either dash while retaining the end time. The script and archive version can revert together.
 - Added regression checks for the two labels and a wrong end time. Tested the year boundary, both story anchors, month changes, static corrections, 40 story links, three guides, 31 feed entries, sitemap, metadata, portfolio, disclosure and duplicate refusal.
 - No matching issues or audience measurements. Consider a month hint for readers looking up an overnight edition in the wrong publication month.
+
+## 1 Jan 2027 · 11:00–12:00 IST (v1.24)
+
+- Updated Gurez coverage after the Army teams reached the village. Separated the Chinar Corps initial figures from the conflicting Rediff headline. Distinguished the anti-doping assent report from the separate commencement requirement in the parliamentary text.
+- December search missed the last hour of 31 December because the bulletin was published in January. For a full coverage label with no local match, offer the exact recent catalog link and publication month. Preserve selection and content filters without extra requests. Revert the archive script and version together if needed.
+- Reproduced the missing link and verified the fix, satire exclusion, both new story anchors, month loading, corrections, 42 story destinations, three guides, 32 RSS items, sitemap, metadata, duplicate refusal, disclosure and portfolio.
+- No matching issues or audience data. The hint only covers recent catalog entries. Consider older month boundaries if readers need them.

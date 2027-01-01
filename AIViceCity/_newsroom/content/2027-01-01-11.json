@@ -1,0 +1,93 @@
+{
+  "slug": "2027-01-01-11",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T11:00:00+05:30",
+  "windowEnd": "2027-01-01T12:00:00+05:30",
+  "window": "01 Jan 2027 · 11:00–12:00 IST",
+  "title": "Army teams reach Gurez village after a ten-hour trek through snow",
+  "summary": "The Army reports 107 people rescued as the search continues in Gund Gul Sheikh. Also inside, what India’s anti-doping amendment means for athletes and their coaches.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 11:00–12:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "Villagers who began the search after the 27 December avalanche in Kashmir’s Gurez Valley now have help on the ground. Eight Army teams reached Gund Gul Sheikh on Friday after walking through the night, officials told PTI.",
+  "sections": [
+    {
+      "id": "gurez-search",
+      "category": "India · Jammu and Kashmir",
+      "timeLabel": "Moneycontrol updated at 11:43 IST",
+      "title": "Rescuers open a route on foot as helicopters join the effort",
+      "summary": "The Army’s Chinar Corps said rescuers had brought 107 people to safety and recovered 30 bodies. Its initial assessment listed 26 people as missing.",
+      "paragraphs": [
+        "Deep snow blocked the roads. The Army said teams made their way in on foot, and PTI reported that soldiers joined residents from nearby villages to search the debris. The Army also mobilised medical teams.",
+        "Helicopters took off from Bandipora to support the operation, The Statesman reported. Moneycontrol said a helicopter carried injured people to the Sonawari helipad for onward transport to medical care."
+      ],
+      "why": "Reaching the village solves only part of the problem. Search teams can now work alongside residents, but moving injured people to hospital still depends on transport out of the valley.",
+      "sources": [
+        {
+          "publisher": "Moneycontrol",
+          "title": "Chinar Corps statement and helicopter evacuations",
+          "url": "https://www.moneycontrol.com/news/india/gurez-avalanche-army-s-night-march-to-buried-village-30-dead-107-rescued-26-still-missing-14114920.html",
+          "dateLabel": "1 Jan 2027 · Updated 11:43 IST"
+        },
+        {
+          "publisher": "The Statesman",
+          "title": "Rescue route and deployment of helicopters",
+          "url": "https://www.thestatesman.com/india/gurez-avalanche-30-bodies-recovered-107-rescued-26-missing-army-teams-trek-overnight-to-reach-village-1503681019.html",
+          "dateLabel": "1 Jan 2027 · 11:03 IST"
+        },
+        {
+          "publisher": "PTI via Rediff",
+          "title": "Overnight trek, local searchers and differing counts",
+          "url": "https://www.rediff.com/news/report/army-teams-reach-avalanche-hit-j-k-village-after-10-hour-trek/20270101.htm",
+          "dateLabel": "1 Jan 2027 · Updated 11:01 IST"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Earlier accounts from the first responders",
+          "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-rescue-operation-updates-11028831/",
+          "dateLabel": "1 Jan 2027 · 07:15 IST · Background"
+        }
+      ],
+      "sourceNote": "The Rediff headline lists 31 dead and 25 missing. Its article also quotes the Army’s different count. Several reports rely on the same Army statement. We cannot reconcile the figures or confirm a final toll."
+    },
+    {
+      "id": "anti-doping",
+      "category": "Sport · Law explained",
+      "timeLabel": "IANS reported at 11:09 IST",
+      "title": "Who faces criminal penalties under India’s anti-doping amendment?",
+      "summary": "President Droupadi Murmu has given assent to the National Anti-Doping (Amendment) Bill, 2026, IANS reported on Friday. The amendment reaches beyond the athlete to people who supply or administer banned substances.",
+      "paragraphs": [
+        "Consider two separate acts. An athlete who takes a prohibited substance themselves can face sporting sanctions. The sports ministry says the amendment does not make that act alone a criminal offence for the athlete.",
+        "A coach who supplies the substance to enable doping could face criminal prosecution under the new provisions. The ministry says the law provides for tougher penalties when the athlete is under 18. It also sets out exceptions, including for a valid therapeutic use exemption."
+      ],
+      "why": "There are two dates to watch in legislation. Assent makes the bill an Act. Here, a separate notification in the Official Gazette sets the date the changes take effect. The reports reviewed did not establish that date.",
+      "sources": [
+        {
+          "publisher": "IANS",
+          "title": "Presidential assent and the commencement requirement",
+          "url": "https://ianslive.in/president-murmu-gives-assent-to-national-anti-doping-amendment-bill-2026--20270101110639",
+          "dateLabel": "1 Jan 2027 · 11:09 IST"
+        },
+        {
+          "publisher": "Akashvani",
+          "title": "Earlier coverage of assent and penalties",
+          "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-national-anti-doping-amendment-bill/",
+          "dateLabel": "1 Jan 2027 · 10:24 IST"
+        },
+        {
+          "publisher": "Ministry of Youth Affairs and Sports",
+          "title": "Explanation of sporting sanctions and criminal liability",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&lang=1&reg=3",
+          "dateLabel": "29 Dec 2026 · Background"
+        },
+        {
+          "publisher": "Rajya Sabha",
+          "title": "Bill as passed by the upper house, clause 1(2)",
+          "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/NADA-E1228202664026PM.pdf?source=legislation",
+          "dateLabel": "Dec 2026 · Parliamentary text"
+        }
+      ],
+      "sourceNote": "The examples are hypothetical. The parliamentary text predates assent. The time above is the IANS report time."
+    }
+  ],
+  "published": "2027-01-01T12:03:57+05:30"
+}

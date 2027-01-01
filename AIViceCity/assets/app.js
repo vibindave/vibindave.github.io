@@ -92,7 +92,7 @@ function matchesArchive(p,q){
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
- let posts=null,page=1,loadSequence=0;const pageSize=15;
+ let recent=[],posts=null,page=1,loadSequence=0;const pageSize=15;
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
@@ -105,7 +105,27 @@ async function archive(){
   const day=clock?.[1],q=clock?clock[2]:input;
   const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&
    (!day||matchesArchive(p,day))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published));
-  const pages=Math.max(1,Math.ceil(matching.length/pageSize));page=Math.min(page,pages);replace(results,matching.length?matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q)):[make("p","archive-empty","No posts match. Try changing your filters.")]);setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
+  const pages=Math.max(1,Math.ceil(matching.length/pageSize));
+  page=Math.min(page,pages);
+  const rows=matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q));
+  if(!rows.length){
+   const empty=make("p","archive-empty","No posts match. Try changing your filters.");
+   // Offer only a confirmed full-window match. Leave the selected month alone.
+   if(label?.[3] && (kind==="all" || kind==="news")){
+    const other=recent.find(p=>p.kind==="hourly" && p.window?.toLowerCase()===q+" ist");
+    if(other){
+     const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
+     const published=monthName(other.published);
+     if(published!==monthName(monthEl.value+"-15T12:00:00Z")){
+      empty.textContent="This bulletin was published in "+published+". ";
+      empty.append(link(htmlPath(other.path),"Read "+other.title+" →"));
+     }
+    }
+   }
+   rows.push(empty);
+  }
+  replace(results,rows);
+  setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
  async function load(retrying=false){
   const seq=++loadSequence;
   posts=null;
@@ -149,7 +169,9 @@ async function archive(){
  }
  prev.addEventListener("click",()=>{if(!prev.disabled)changePage(-1)});
  next.addEventListener("click",()=>{if(!next.disabled)changePage(1)});
- try{const catalog=await json("data/catalog.json");for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the latest bulletin.")]);}
+ try{const catalog=await json("data/catalog.json");
+  if(Array.isArray(catalog.editions))recent=catalog.editions.filter(validPost);
+  for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the latest bulletin.")]);}
 }
 function sharing(){
  const canonical=$('link[rel="canonical"]')?.href||location.href;
