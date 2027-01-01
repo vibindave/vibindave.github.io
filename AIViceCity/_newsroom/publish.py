@@ -36,6 +36,10 @@ def nonempty(v):
     return isinstance(v,str) and bool(v.strip())
 def esc(v): return escape(str(v),quote=True)
 def key(entry): return parse(entry["published"])
+def has_reporting_time(label, hour):
+    # Allow context times alongside the qualifying IST report.
+    return nonempty(label) and bool(re.search(rf"\b{hour:02d}:[0-5][0-9]\s+IST\b", label))
+
 def validate(post):
     for field in ("slug","title","summary","published","kind","category","notice"):
         require(nonempty(post.get(field)),f"Missing {field}")
@@ -62,7 +66,8 @@ def validate(post):
     seen=set()
     for section in sections:
         if post["kind"]=="hourly":
-            require(nonempty(section.get("timeLabel")),"Hourly stories require a reporting timeLabel")
+            require(has_reporting_time(section.get("timeLabel"), start.hour),
+                    "Hourly timeLabel must include an HH:MM IST report within the coverage hour")
         for f in ("id","title","category","summary"):
             require(nonempty(section.get(f)),f"Missing section {f}")
         require(SLUG.fullmatch(section["id"]) and section["id"] not in seen,"Invalid or repeated section ID")

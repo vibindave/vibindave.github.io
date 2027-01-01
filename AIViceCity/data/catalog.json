@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "A Jamdani kurta from Dhaka and a New Year invitation to reset India ties",
+      "summary": "Bangladesh’s Tarique Rahman asked Narendra Modi for a fresh start. What did India say back? Also in this edition, a Karnataka court acquitted Telugu poet Varavara Rao and five others in a case dating to 2005.",
+      "published": "2027-01-01T22:06:48+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-21/",
+      "window": "01 Jan 2027 · 21:00–22:00 IST",
+      "stories": [
+        {
+          "id": "dhaka-delhi",
+          "title": "Rahman asks for a reset. Modi replies with a wish for peace and prosperity",
+          "summary": "Bangladesh Prime Minister Tarique Rahman called for closer cooperation between the two countries in 2027. Narendra Modi thanked him and extended New Year wishes to the people of Bangladesh.",
+          "category": "South Asia · Diplomacy",
+          "sourceCount": 3,
+          "timeLabel": "The Indian Express updated at 21:04 IST"
+        },
+        {
+          "id": "pavagada-verdict",
+          "title": "Varavara Rao and five others acquitted in Pavagada police outpost case",
+          "summary": "A court in Karnataka’s Tumakuru district acquitted the Telugu poet and five other defendants on 30 December, The Indian Express reported on Friday. The case concerned a February 2005 attack on a police outpost in Pavagada taluk.",
+          "category": "Karnataka · Courts",
+          "sourceCount": 3,
+          "timeLabel": "The Indian Express updated at 21:06 IST"
+        }
+      ]
+    },
+    {
       "title": "Gurez avalanche inquiry to examine what happened to a village’s request for protection",
       "summary": "Jammu and Kashmir’s chief minister says district officials sought urgent work before the avalanche. Also, why two official figures give different answers to how much faster India’s rail booking system could get.",
       "published": "2027-01-01T21:00:32+05:30",

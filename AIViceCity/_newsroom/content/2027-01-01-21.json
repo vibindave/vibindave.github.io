@@ -1,0 +1,81 @@
+{
+  "slug": "2027-01-01-21",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T21:00:00+05:30",
+  "windowEnd": "2027-01-01T22:00:00+05:30",
+  "window": "01 Jan 2027 · 21:00–22:00 IST",
+  "title": "A Jamdani kurta from Dhaka and a New Year invitation to reset India ties",
+  "summary": "Bangladesh’s Tarique Rahman asked Narendra Modi for a fresh start. What did India say back? Also in this edition, a Karnataka court acquitted Telugu poet Varavara Rao and five others in a case dating to 2005.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 21:00–22:00 IST. LLM-generated coverage. Times mark reporting or updates. Check the linked sources.",
+  "intro": "The gift arrived before the greeting. A kurta made of Dhakai Jamdani reached India’s foreign ministry on 31 December, officials told The Indian Express. On New Year’s Day, Bangladesh’s prime minister made his appeal to India in public.",
+  "sections": [
+    {
+      "id": "dhaka-delhi",
+      "category": "South Asia · Diplomacy",
+      "timeLabel": "The Indian Express updated at 21:04 IST",
+      "title": "Rahman asks for a reset. Modi replies with a wish for peace and prosperity",
+      "summary": "Bangladesh Prime Minister Tarique Rahman called for closer cooperation between the two countries in 2027. Narendra Modi thanked him and extended New Year wishes to the people of Bangladesh.",
+      "paragraphs": [
+        "The gift to Modi was part of a wider gesture. Bangladesh’s High Commission said Rahman sent gifts and greetings to six South Asian heads of government, including the leaders of Bhutan, Maldives, Nepal, Pakistan and Sri Lanka.",
+        "What makes Jamdani distinctive? The weaver builds the pattern into the cloth as it takes shape on the loom. In a 2017 photo essay, Saifur Rashid traces the craft to communities along the Shitalakhya River near Dhaka."
+      ],
+      "why": "One test of the exchange will be what happens on the Ganga. The Indian Express reported that the water-sharing treaty lapsed in December. Neither leader announced a new agreement in these greetings.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "The gift, the two messages and the unresolved water issue",
+          "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-new-year-greetings-narendra-modi-2027-india-ties-reset-sheikh-hasina-11029608/",
+          "dateLabel": "1 Jan 2027 · Updated 21:04 IST"
+        },
+        {
+          "publisher": "Prime Minister’s Office, India",
+          "title": "Modi’s reply to Rahman",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-thanks-bangladesh-pm-tarique-rahman-for-new-year-greetings-reiterates-commitment-to-strengthening-bilateral-ties/?comment=disable",
+          "dateLabel": "1 Jan 2027"
+        },
+        {
+          "publisher": "ICHCAP via Google Arts & Culture",
+          "title": "Photographs of Jamdani weavers and their looms",
+          "url": "https://artsandculture.google.com/story/jamdani-the-art-of-weaving-ichcap/MAUhKvXXi00LLg?hl=en",
+          "dateLabel": "2017 · Cultural background"
+        }
+      ],
+      "sourceNote": "The Indian statement confirms Modi’s response. The delivery date and details of the garment come from The Indian Express. The photographs illustrate the craft. We could not identify who wove this kurta."
+    },
+    {
+      "id": "pavagada-verdict",
+      "category": "Karnataka · Courts",
+      "timeLabel": "The Indian Express updated at 21:06 IST",
+      "title": "Varavara Rao and five others acquitted in Pavagada police outpost case",
+      "summary": "A court in Karnataka’s Tumakuru district acquitted the Telugu poet and five other defendants on 30 December, The Indian Express reported on Friday. The case concerned a February 2005 attack on a police outpost in Pavagada taluk.",
+      "paragraphs": [
+        "Prosecutors had accused Rao of encouraging the attack through public statements. His lawyer, Balan, argued that investigators had failed to show that Rao was there or had made arrangements for the attack, according to an account published by South First citing The Hindu.",
+        "The case had already gone through an earlier trial. Nineteen people were acquitted in 2011. Rao faced a later proceeding in Madhugiri, where The Bengaluru Live traced his acquittal to the court’s daily case record."
+      ],
+      "why": "The ruling concerns the Pavagada prosecution alone. The separate Elgar Parishad case in Maharashtra was outside the scope of this verdict.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "The six acquittals and the allegations heard in court",
+          "url": "https://indianexpress.com/article/cities/bangalore/varavara-rao-five-others-acquitted-2005-pavagada-naxal-attack-case-11029890/",
+          "dateLabel": "1 Jan 2027 · Updated 21:06 IST"
+        },
+        {
+          "publisher": "The Bengaluru Live",
+          "title": "Madhugiri court record for case SC 5019/2019",
+          "url": "https://thebengalurulive.com/varavara-rao-acquitted-2005-pavagada-naxal-attack-case-madhugiri-court/",
+          "dateLabel": "31 Dec 2026 · Background"
+        },
+        {
+          "publisher": "South First",
+          "title": "Earlier trial and the defence lawyer’s account",
+          "url": "https://thesouthfirst.com/karnataka/poet-varavara-rao-acquitted-in-pavagada-maoist-attack-case/",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "Earlier reporting confirmed Rao’s acquittal. The six-person count comes from Friday’s Indian Express report. We could not inspect the full signed judgment, so the defence argument should not be read as the court’s reasoning."
+    }
+  ],
+  "published": "2027-01-01T22:06:48+05:30"
+}
