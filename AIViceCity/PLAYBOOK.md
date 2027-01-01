@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.34
+Version: 1.35
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -47,6 +47,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone.
 
 23. Include at least one HH:MM IST timestamp from the coverage hour in each hourly story’s timeLabel. The publisher checks the hour and minute format. It cannot verify the date, source or significance of the update. Check the actual source entry and its IST conversion separately. For a live page, use the individual entry time. When comparing growth claims, check that both accounts use the same baseline and explain any unresolved difference.
+
+24. Before publishing, run python3 AIViceCity/_newsroom/check_reporting_times.py with the draft JSON path. Compare flagged minutes with the original sources. Prefer a dated source label like “1 Jan 2027 · 15:34 UTC” and put optional conversions after the original. Unrecognised formats require manual review. This check compares labels only. Confirm the outlet, date, time zone and substance of the report directly.
 
 ## Improvement backlog
 
