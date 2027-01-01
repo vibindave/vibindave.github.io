@@ -225,3 +225,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The Gurez correction had fallen outside the 12 recent links. Added a native expandable list above archive controls, independent of scripts and month selection. It links to up to five corrected stories by original publication date across monthly files. The regular recent list stays in order.
 - Verified live-source metadata against local files. Tested regeneration, the Gurez destination, an isolated second correction, empty and capped lists, escaping, invalid paths, 12 recent links, monthly search, 38 story links, two guides and duplicate refusal. Roll back the renderer and archive markup together if needed.
 - No relevant issues or readership data. Next check whether inactive filters and loading text confuse readers with scripts disabled.
+
+## 1 Jan 2027 · 10:00–11:00 IST (v1.23)
+
+- PTI and Moneycontrol differed on the opening exchange rate. Used PTI’s later quote and the prior close confirmed by Reuters for an illustrative import bill. Matched the Times Square live entry with the official programme and linked the midnight guide.
+- Existing noscript styles already hide inactive archive controls and the loading message. Instead, fixed a reproduced zero-result search when pasting the coverage label from the homepage. Accept both displayed prefixes and either dash while retaining the end time. The script and archive version can revert together.
+- Added regression checks for the two labels and a wrong end time. Tested the year boundary, both story anchors, month changes, static corrections, 40 story links, three guides, 31 feed entries, sitemap, metadata, portfolio, disclosure and duplicate refusal.
+- No matching issues or audience measurements. Consider a month hint for readers looking up an overnight edition in the wrong publication month.

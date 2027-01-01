@@ -1,0 +1,76 @@
+{
+  "slug": "2027-01-01-10",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T10:00:00+05:30",
+  "windowEnd": "2027-01-01T11:00:00+05:30",
+  "window": "01 Jan 2027 · 10:00–11:00 IST",
+  "title": "Rupee touches 93.90 to the dollar. What does 44 paise cost an importer?",
+  "summary": "A dollar invoice left unpaid overnight shows how exchange rates change costs. Also in this edition, the Times Square tradition that began three years before the ball drop.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 10:00–11:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "For an Indian business with a US$10,000 invoice, the first morning of 2027 brought a ₹4,400 swing in the cost of settling up. The supplier could have kept the price exactly the same.",
+  "sections": [
+    {
+      "id": "rupee-invoice",
+      "category": "India · Currency markets",
+      "timeLabel": "PTI updated at 10:10 IST",
+      "title": "A dearer dollar adds to the cost of oil",
+      "summary": "The rupee touched ₹93.90 per US dollar in early trading on Friday, PTI reported. On Thursday it closed at ₹93.46. Each dollar now cost 44 paise more at that morning quote.",
+      "paragraphs": [
+        "Take a hypothetical importer paying US$10,000. At Thursday’s close the bill would have come to ₹9,34,600. At the rate PTI reported on Friday, the same dollars would cost ₹9,39,000. That assumes the importer had no exchange rate locked in and excludes bank charges.",
+        "Oil buyers face another variable. Reuters reported that crude prices jumped 7% on Thursday. When a barrel costs more dollars, importers need more of them for the same shipment. Buying those dollars can put further pressure on the rupee, currency analyst Amit Pabari told PTI."
+      ],
+      "why": "To separate the two effects, check the dollar price on the invoice first. Then check the rate at which the buyer actually obtained dollars. The ₹4,400 example changes only the exchange rate.",
+      "sources": [
+        {
+          "publisher": "PTI via The Economic Times",
+          "title": "Early trading quote and currency market commentary",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
+          "dateLabel": "1 Jan 2027 · Updated 10:10 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Thursday’s closing rate and the oil price move",
+          "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+          "dateLabel": "1 Jan 2027 · Before trading"
+        },
+        {
+          "publisher": "Moneycontrol",
+          "title": "Earlier account of the market opening",
+          "url": "https://www.moneycontrol.com/news/business/banks/rupee-opens-weaker-at-93-50-as-dollar-strength-crude-oil-rally-keep-pressure-on-currency-14114845.html",
+          "dateLabel": "1 Jan 2027 · 09:17 IST"
+        }
+      ],
+      "sourceNote": "PTI and Moneycontrol give different opening rates. The calculation uses PTI’s subsequent intraday quote. Friday’s closing rate was still unknown."
+    },
+    {
+      "id": "times-square",
+      "category": "Culture · History",
+      "timeLabel": "The Guardian reported at 10:30 IST",
+      "title": "Times Square had a New Year’s party before it had a ball",
+      "summary": "New York Mayor Zohran Mamdani pressed the button to start the illuminated ball’s descent, The Guardian reported in its midnight update. In India it was already 10:30 on Friday morning.",
+      "paragraphs": [
+        "The first crowds to celebrate New Year’s Eve at One Times Square had no ball to watch. The Times Square Alliance dates the rooftop festivities to 1904. The first ball came down on New Year’s Eve in 1907.",
+        "For the countdown to 2027, the organisers specified a 90-foot descent in 60 seconds. That works out to an average of a foot and a half for each second the crowd counts down."
+      ],
+      "why": "The city turns a minute into a distance. Even someone too far away to read a clock can see how much of the year is left.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live entry as the descent began",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "dateLabel": "1 Jan 2027 · 00:00 EST / 10:30 IST"
+        },
+        {
+          "publisher": "Times Square Alliance",
+          "title": "Event history and specifications for the 2027 countdown",
+          "url": "https://timessquarenyc.org/nye/nye-live",
+          "dateLabel": "31 Dec 2026 · Event programme"
+        }
+      ],
+      "sourceNote": "The programme gives the planned distance and duration. The live report confirms the start of the descent.",
+      "relatedGuide": "2026-12-31-new-year-midnights#midnights"
+    }
+  ],
+  "published": "2027-01-01T11:03:13+05:30"
+}

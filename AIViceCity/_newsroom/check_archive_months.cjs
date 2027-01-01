@@ -50,8 +50,21 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   queue.shift()(response({entries:entries("2027-01",16)}));
   await loading;
   assert.equal(results.children[0].className,"skeleton");
-  queue.shift()(response({entries:entries("2026-12",16)}));
+  const december = entries("2026-12",16);
+  december[0].window = "01 Dec 2026 · 10:00–11:00 IST";
+  queue.shift()(response({entries:december}));
   await firstChange;
+  for(const label of ["Coverage · 01 Dec 2026 · 10:00–11:00 IST","Coverage 01 Dec 2026 · 10:00-11:00 IST"]){
+    search.value = label;
+    search.input();
+    assert.equal(results.children.length,1);
+    assert.equal(results.children[0].children.at(-1).href,december[0].path);
+  }
+  search.value = "Coverage 01 Dec 2026 · 10:00–12:00 IST";
+  search.input();
+  assert.equal(results.children[0].className,"archive-empty");
+  search.value = "";
+  search.input();
   assert.equal(results.children.length,15);
   next.click();
   assert.equal(results.children.length,1);

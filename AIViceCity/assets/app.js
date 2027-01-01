@@ -96,7 +96,10 @@ async function archive(){
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
-  const input=searchEl.value.trim().toLowerCase(),kind=kindEl.value;
+  const raw=searchEl.value.trim().toLowerCase(),kind=kindEl.value;
+  // Accept copied homepage and archive labels. Keep both ends of a range.
+  const label=raw.match(/^(?:coverage\s*(?:·\s*)?)?(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s*·\s*(\d{2}:\d{2})(?:\s*[–-]\s*(\d{2}:\d{2}))?(?:\s+ist)?$/);
+  const input=!label?raw:label[3]?label[1]+" · "+label[2]+"–"+label[3]:label[1]+" "+label[2];
   // Keep coverage dates independent of the selected publication month.
   const clock=input.match(/^(?:(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s+)?((?:[01]\d|2[0-3]):[0-5]\d)(?:\s+ist)?$/);
   const day=clock?.[1],q=clock?clock[2]:input;
