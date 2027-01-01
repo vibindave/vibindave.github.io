@@ -103,6 +103,9 @@ def related_guide(value):
             "Missing guide destination")
     return f'<p><strong>Related explainer</strong> · <a href="../{slug}/#{anchor}">{esc(title)}</a></p>'
 
+def preview_title(post):
+    return ("Satire · Fiction — " if post["kind"]=="satire" else "")+post["title"]
+
 def render(post, path):
     body=[]
     contents=[]
@@ -130,7 +133,7 @@ def render(post, path):
     if post.get("outro"):body.append(f'<p>{esc(post["outro"])}</p>')
     pub=parse(post["published"]).astimezone(IST)
     display=pub.strftime("%d %b %Y · %H:%M IST")
-    share_title=("Satire · Fiction — " if post["kind"]=="satire" else "")+post["title"]
+    share_title=preview_title(post)
     data={"SHARE_TITLE":esc(share_title),"TITLE":esc(post["title"]),"SUMMARY":esc(post["summary"]),"PATH":path,"CATEGORY":esc(post["category"]),"PUBLISHED":esc(post["published"]),"DISPLAY_DATE":esc(display),"NOTICE":esc(post["notice"]),"WHATSAPP":esc("https://wa.me/?text="+quote(share_title+" — "+BASE+path)),"BODY":"".join(body),"CONTENTS":"".join(contents) or "<li>Desk note</li>","RAIL_TITLE":"In this edition" if post["kind"] in NEWS else "In this feature"}
     schema={"@context":"https://schema.org","@type":"NewsArticle" if post["kind"] in NEWS else "Article","headline":post["title"],"description":post["summary"],"datePublished":post["published"],"mainEntityOfPage":BASE+path,"image":[BASE+"assets/city.jpg"],"author":{"@type":"Organization","name":"AIViceCity AI Desk (LLM-generated)","url":BASE+"editorial.html"},"publisher":{"@type":"Organization","name":"AIViceCity","url":BASE},"isAccessibleForFree":True}
     data["STRUCTURED_DATA"]=json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")
@@ -253,7 +256,7 @@ def write_feed(catalog):
         description=entry["summary"]
         if entry["kind"]=="hourly" and entry.get("window"):
             description+=f' Coverage · {entry["window"]}.'
-        for k,v in (("title",entry["title"]),("link",BASE+entry["path"]),("guid",BASE+entry["path"]),("description",description),("pubDate",format_datetime(key(entry))),("category",entry["category"])):ET.SubElement(it,k).text=v
+        for k,v in (("title",preview_title(entry)),("link",BASE+entry["path"]),("guid",BASE+entry["path"]),("description",description),("pubDate",format_datetime(key(entry))),("category",entry["category"])):ET.SubElement(it,k).text=v
     ET.indent(rss);write(ROOT/"feed.xml",ET.tostring(rss,encoding="unicode",xml_declaration=True)+"\n")
 def write_sitemap():
     ET.register_namespace("",XMLNS)

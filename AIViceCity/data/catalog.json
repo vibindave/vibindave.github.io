@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "India’s December GST collections rose 24%. What was left after refunds?",
+      "summary": "Net GST revenue grew by ₹28,998 crore in a year. Also inside, how a steel mill could cut emissions per tonne while releasing more greenhouse gases overall.",
+      "published": "2027-01-01T14:00:59+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-12/",
+      "window": "01 Jan 2027 · 12:00–13:00 IST",
+      "stories": [
+        {
+          "id": "gst-refunds",
+          "title": "Refunds grew almost twice as fast as gross GST collections",
+          "summary": "Provisional government figures put gross collections at ₹2,16,363 crore. Subtract ₹41,795 crore in refunds and the government retained ₹1,74,568 crore, up 19.9%.",
+          "category": "India · Economy",
+          "sourceCount": 2,
+          "timeLabel": "NDTV Profit updated at 12:32 IST"
+        },
+        {
+          "id": "steel-intensity",
+          "title": "What India’s new carbon targets measure at a steel mill",
+          "summary": "India has set greenhouse gas intensity targets for 255 iron and steel entities. The environment ministry issued the notification on 29 December and announced it on Friday.",
+          "category": "Climate · Explainer",
+          "sourceCount": 2,
+          "timeLabel": "IANS reported at 12:29 IST"
+        }
+      ]
+    },
+    {
       "title": "Army teams reach Gurez village after a ten-hour trek through snow",
       "summary": "The Army reports 107 people rescued as the search continues in Gund Gul Sheikh. Also inside, what India’s anti-doping amendment means for athletes and their coaches.",
       "published": "2027-01-01T12:03:57+05:30",

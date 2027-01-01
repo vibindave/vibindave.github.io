@@ -246,3 +246,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The publisher accepted a fiction label in only one of two required fields, and a shared title could lose the label entirely. Require both fields. Prefix satire in browser and Open Graph titles and WhatsApp text. Applied the same metadata to the earlier inbox satire without changing its story or publication date.
 - Checked both negative validation cases, both satire previews, an unchanged news render, static and scripted feature lists, archive filtering, duplicate protection, 33 RSS items, sitemap, 42 story links, three guide destinations, corrections, portfolio and LLM disclosure. Template and publisher changes should revert together.
 - No matching issues or readership measurements. RSS categories remain explicit. Check clients that hide categories before changing syndicated titles.
+
+## 1 Jan 2027 · 12:00–13:00 IST (v1.26)
+
+- Published the December GST breakdown and a worked example of steel emissions intensity. Checked the refund arithmetic and distinguished the IANS report time from the earlier ministry statement. Both stories disclose shared sourcing.
+- Reading only RSS titles hid the fiction label on both satire items. Reused the sharing title in RSS so the label travels with the headline. No new reader feedback or usage data. This was an XML test, with individual feed apps still to check.
+- Compared 34 items against the catalog and the previous feed. Only the two retained satire titles changed. Retained links, identifiers, dates and categories matched. Checked descriptions, sitemap, structured headline, disclosure, portfolio, archive search and months, corrections, duplicate rejection, 44 story links and three guide links.
+- Next check narrow feed previews for truncation. To roll back the RSS change, restore catalog titles in write_feed and regenerate the current feed without removing the bulletin.

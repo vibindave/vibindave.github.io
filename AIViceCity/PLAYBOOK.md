@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.25
+Version: 1.26
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -36,7 +36,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 17. When an existing explainer answers a reader’s next question, a section can include relatedGuide with the value slug#section-id. Fetch the guide’s source JSON and published HTML before rendering. Check the destination and its freshness, especially for dated schedules. Keep independent evidence in the source list. When changing archive JavaScript, refresh the script version in archive.html and test a previously loaded page after deployment.
 
-18. When changing the feed, verify the coverage window in each hourly description, including cross-midnight editions. Preserve publication times, item identifiers and links for retained entries. Compare feature and launch descriptions with their original summaries.
+18. When changing the feed, verify the coverage window in each hourly description, including cross-midnight editions. Preserve publication times, item identifiers and links for retained entries. Compare feature and launch descriptions with their original summaries. Read the RSS titles alone. Require the “Satire · Fiction — ” prefix exactly once for satire and keep other titles identical to the catalog.
 
 19. Keep the masthead useful without JavaScript. Use a stable timezone label as the fallback for the current date. Test the header before and after scripts run and keep dated article metadata separate.
 
@@ -47,7 +47,7 @@ These are hypotheses and directions, **not** measured problems or completed feat
 - Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
-- Check how syndicated previews display genre labels when a reader hides the RSS category.
+- Check whether narrow feed previews still show enough of the headline after the fiction label.
 - Consider original, clearly separated recurring editorial formats (e.g. a weekly science explainer, history rewind, fact-versus-rumor analysis, or labeled satire) when supported by reader value and trustworthy sources.
 - Monitor duplicate-window protection, source link integrity, archive growth, and publishing resiliency; prioritize regressions over features.
 

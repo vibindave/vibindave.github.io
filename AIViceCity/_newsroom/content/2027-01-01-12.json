@@ -1,0 +1,69 @@
+{
+  "slug": "2027-01-01-12",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T12:00:00+05:30",
+  "windowEnd": "2027-01-01T13:00:00+05:30",
+  "window": "01 Jan 2027 · 12:00–13:00 IST",
+  "title": "India’s December GST collections rose 24%. What was left after refunds?",
+  "summary": "Net GST revenue grew by ₹28,998 crore in a year. Also inside, how a steel mill could cut emissions per tonne while releasing more greenhouse gases overall.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 12:00–13:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "India collected ₹41,813 crore more in goods and services tax in December 2026 than a year earlier. Refunds took a bigger bite too. They rose by ₹12,815 crore, leaving a net gain of ₹28,998 crore.",
+  "sections": [
+    {
+      "id": "gst-refunds",
+      "category": "India · Economy",
+      "timeLabel": "NDTV Profit updated at 12:32 IST",
+      "title": "Refunds grew almost twice as fast as gross GST collections",
+      "summary": "Provisional government figures put gross collections at ₹2,16,363 crore. Subtract ₹41,795 crore in refunds and the government retained ₹1,74,568 crore, up 19.9%.",
+      "paragraphs": [
+        "Imports accounted for ₹71,887 crore of the gross total, up 38.3% year on year. Domestic collections grew more slowly at 17.9%, but contributed the larger sum of ₹1,44,476 crore.",
+        "In December 2025, refunds came to ₹28,980 crore on collections of ₹1,74,550 crore. A year later, refunds had grown 44.2%. For every ₹100 collected, roughly ₹19 went back as refunds, up from about ₹17."
+      ],
+      "why": "The gross figure tells you how much came in. To compare what remained across the two Decembers, start with the earlier net figure of ₹1,45,570 crore. That is the base for the 19.9% gain.",
+      "sources": [
+        {
+          "publisher": "NDTV Profit",
+          "title": "December GST and refund figures",
+          "url": "https://www.ndtvprofit.com/economy/gst-collection-jumps-24-to-rs-2-16-lakh-crore-in-december-net-revenue-rises-20-12537595",
+          "dateLabel": "1 Jan 2027 · Updated 12:32 IST"
+        },
+        {
+          "publisher": "The Economic Times",
+          "title": "Domestic collections, imports and net revenue",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-gross-gst-collections-up-24-in-december-to-rs-2-16-lakh-crore/articleshow/137218073.cms",
+          "dateLabel": "1 Jan 2027 · Updated 12:59 IST"
+        }
+      ],
+      "sourceNote": "Both reports draw on the same provisional government figures. AIViceCity calculated the rupee changes and rounded the refund shares."
+    },
+    {
+      "id": "steel-intensity",
+      "category": "Climate · Explainer",
+      "timeLabel": "IANS reported at 12:29 IST",
+      "title": "What India’s new carbon targets measure at a steel mill",
+      "summary": "India has set greenhouse gas intensity targets for 255 iron and steel entities. The environment ministry issued the notification on 29 December and announced it on Friday.",
+      "paragraphs": [
+        "Under India’s Carbon Credit Trading Scheme, the test is how much a producer emits per unit of output. Producers that beat their targets can earn carbon credit certificates. Those that fall short must surrender certificates to cover the gap.",
+        "Imagine a mill producing 100 tonnes of steel and emitting two tonnes of carbon dioxide equivalent per tonne of steel. That adds up to 200 tonnes of emissions. Now let the mill produce 120 tonnes at a lower rate of 1.8 tonnes per tonne. Its emissions reach 216 tonnes."
+      ],
+      "why": "In this example, emissions intensity falls 10% while total emissions rise 8%. To see what happened to a mill’s overall footprint, ask how much steel it made alongside the emissions rate.",
+      "sources": [
+        {
+          "publisher": "IANS",
+          "title": "Iron and steel coverage under the carbon market",
+          "url": "https://ianslive.in/govt-brings-255-entities-under-carbon-market-emission-targets--20270101122433",
+          "dateLabel": "1 Jan 2027 · 12:29 IST"
+        },
+        {
+          "publisher": "Ministry of Environment, Forest and Climate Change",
+          "title": "Notification date and scope of the targets",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1&reg=48",
+          "dateLabel": "1 Jan 2027 · 11:04 IST · Earlier statement"
+        }
+      ],
+      "sourceNote": "The IANS business index gives the report time. IANS cites the ministry statement. The mill and its figures are hypothetical. They illustrate the calculation and do not represent any producer’s target."
+    }
+  ],
+  "published": "2027-01-01T14:00:59+05:30"
+}
