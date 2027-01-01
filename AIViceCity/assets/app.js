@@ -23,11 +23,16 @@ function storyCard(s,edition){
 function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
 function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}
 function storyText(s){return [s.title,s.category,s.summary,s.timeLabel].join(" ")}
+// Match scores such as 5-3 and 5–3 without changing displayed punctuation.
+function archiveTextIncludes(value,q){
+ const normalize=text=>text.toLowerCase().replace(/(\d)\s*[-–−]\s*(?=\d)/g,"$1-");
+ return normalize(value).includes(normalize(q));
+}
 function storyMatches(story,q){
  if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
   return ((story.timeLabel||"").match(/\b\d{2}:\d{2}\b/g)||[]).includes(q);
  }
- return storyText(story).toLowerCase().includes(q);
+ return archiveTextIncludes(storyText(story),q);
 }
 function editionRow(p,query=""){const row=make("article","edition-row");const meta=make("div","edition-date");
  if(p.kind==="hourly" && p.window)meta.append(make("div","","Coverage "+p.window));
@@ -88,7 +93,7 @@ function matchesArchive(p,q){
  }
  const fields=[p.title,p.summary,p.category,p.corrected?"correction · "+p.corrected:"",hourly?p.window:timestamp(p),
   ...(p.stories||[]).map(storyText)];
- return fields.join(" ").toLowerCase().includes(q);
+ return archiveTextIncludes(fields.join(" "),q);
 }
 // Suggest only two confirmed neighbours on the requested coverage date.
 function adjacentEditions(posts,day,time){

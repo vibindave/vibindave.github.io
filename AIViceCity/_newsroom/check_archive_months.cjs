@@ -72,9 +72,20 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   const december = entries("2026-12",16);
   december[0].window = "01 Dec 2026 · 10:00–11:00 IST";
   december[1].window = "01 Dec 2026 · 12:00–13:00 IST";
+  december[0].stories=[{id:"score",title:"A 5–3 win",summary:"A close match"}];
+  december[1].title="Another 34-21 result";
   queue.shift()(response({entries:december}));
   await firstChange;
   assert(recent.hidden,"Recent links duplicated the loaded month");
+  for(const query of ["5-3","5–3","5 - 3","5−3"]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children.length,1);
+    assert.equal(results.children[0].children[1].children.at(-1).children[0].href,december[0].path+"#score");
+  }
+  search.value="34–21";
+  search.input();
+  assert.equal(results.children[0].children.at(-1).href,december[1].path);
   search.value = "Coverage · 31 Dec 2026 · 23:00–00:00 IST";
   search.input();
   assert.equal(month.value,"2026-12");

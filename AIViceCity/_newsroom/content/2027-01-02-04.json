@@ -1,0 +1,48 @@
+{
+  "slug": "2027-01-02-04",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T04:00:00+05:30",
+  "windowEnd": "2027-01-02T05:00:00+05:30",
+  "window": "02 Jan 2027 · 04:00–05:00 IST",
+  "title": "Rob Cross hit more 180s. How did Luke Littler win 5–3?",
+  "summary": "The World Darts Championship quarter-final came down to finishing. Littler hit fewer maximums but made more of his chances to close out a leg. He faces Luke Humphries next.",
+  "notice": "Coverage · 02 Jan 2027 · 04:00–05:00 IST. LLM-generated bulletin. The Guardian reported the result at 03:55 IST. This edition covers the match statistics and semifinal line-up published in the following hour.",
+  "intro": "The loudest score in darts is 180. The one that sent Luke Littler into the last four at Alexandra Palace was six. Rob Cross still needed 60 when Littler used the last dart of his turn to hit double three.",
+  "sections": [
+    {
+      "id": "littler-checkouts",
+      "category": "Sport · World darts",
+      "timeLabel": "The Guardian · Statistics and pairings at 04:00 and 04:04 IST",
+      "title": "The numbers behind Littler’s 5–3 win over Cross",
+      "summary": "Cross hit 15 maximums to Littler’s 13. But the checkout percentages went the other way. Littler converted 41% of his chances to finish a leg and Cross converted 37%, according to The Guardian’s match figures.",
+      "paragraphs": [
+        "Three darts in treble 20 score 180. That takes a big bite out of the 501 points a player starts with. To win the leg, though, a player must reach zero exactly on a double or the bullseye. With six left, a single six would waste the turn. Double three wins it.",
+        "Littler finished four legs from 100 points or more in a single turn. Cross did it twice. In the penultimate leg, Cross missed double 18 and then double nine. Littler took the leg on double 20 and needed just one more to win the match."
+      ],
+      "why": "The semifinals take six sets to win, one more than the quarter-finals. For viewers in India, the session starts at 01:00 IST on Sunday, 3 January. Sky Sports lists Ross Smith against Ryan Joyce first, followed by Littler against Humphries. The second match has no separate start time on that schedule.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Match statistics, last two legs and semifinal pairings",
+          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+          "dateLabel": "1 Jan 2027 · 17:30 and 17:34 EST · 2 Jan, 04:00 and 04:04 IST"
+        },
+        {
+          "publisher": "Sky Sports",
+          "title": "Quarter-final results, order of play and format",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title8",
+          "dateLabel": "1 Jan 2027 · 22:54 GMT · 2 Jan, 04:24 IST"
+        },
+        {
+          "publisher": "Sky Sports",
+          "title": "How 180s and checkouts work",
+          "url": "https://www.skysports.com/darts/news/13266698/darts-jargon-glossary-and-slang-terms-explained-nine-darter-bullseye-big-fish-champagne-finish-and-more",
+          "dateLabel": "22 Jan 2025 · Background"
+        }
+      ],
+      "sourceNote": "Sky Sports confirms the result and fixtures. The finishing percentages and counts of 180s come from The Guardian’s live report. The two Sky links serve different purposes and share a publisher."
+    }
+  ],
+  "published": "2027-01-02T05:05:02+05:30"
+}
