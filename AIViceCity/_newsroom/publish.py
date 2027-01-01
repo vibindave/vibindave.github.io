@@ -56,7 +56,9 @@ def validate(post):
         # The archive searches this label. Keep the start date even at midnight.
         label=start.strftime("%d %b %Y · %H:%M–")+end.strftime("%H:%M IST")
         require(post.get("window")==label,f"Expected coverage label {label}")
-    if post["kind"]=="satire": require("fiction" in (post["category"]+" "+post["notice"]).lower(),"Satire must say fiction")
+    if post["kind"]=="satire":
+        for field in ("category","notice"):
+            require(re.search(r"\bfiction\b",post[field],re.I),f"Satire must say fiction in {field}")
     seen=set()
     for section in sections:
         for f in ("id","title","category","summary"):
@@ -128,7 +130,8 @@ def render(post, path):
     if post.get("outro"):body.append(f'<p>{esc(post["outro"])}</p>')
     pub=parse(post["published"]).astimezone(IST)
     display=pub.strftime("%d %b %Y · %H:%M IST")
-    data={"TITLE":esc(post["title"]),"SUMMARY":esc(post["summary"]),"PATH":path,"CATEGORY":esc(post["category"]),"PUBLISHED":esc(post["published"]),"DISPLAY_DATE":esc(display),"NOTICE":esc(post["notice"]),"WHATSAPP":esc("https://wa.me/?text="+quote(post["title"]+" — "+BASE+path)),"BODY":"".join(body),"CONTENTS":"".join(contents) or "<li>Desk note</li>","RAIL_TITLE":"In this edition" if post["kind"] in NEWS else "In this feature"}
+    share_title=("Satire · Fiction — " if post["kind"]=="satire" else "")+post["title"]
+    data={"SHARE_TITLE":esc(share_title),"TITLE":esc(post["title"]),"SUMMARY":esc(post["summary"]),"PATH":path,"CATEGORY":esc(post["category"]),"PUBLISHED":esc(post["published"]),"DISPLAY_DATE":esc(display),"NOTICE":esc(post["notice"]),"WHATSAPP":esc("https://wa.me/?text="+quote(share_title+" — "+BASE+path)),"BODY":"".join(body),"CONTENTS":"".join(contents) or "<li>Desk note</li>","RAIL_TITLE":"In this edition" if post["kind"] in NEWS else "In this feature"}
     schema={"@context":"https://schema.org","@type":"NewsArticle" if post["kind"] in NEWS else "Article","headline":post["title"],"description":post["summary"],"datePublished":post["published"],"mainEntityOfPage":BASE+path,"image":[BASE+"assets/city.jpg"],"author":{"@type":"Organization","name":"AIViceCity AI Desk (LLM-generated)","url":BASE+"editorial.html"},"publisher":{"@type":"Organization","name":"AIViceCity","url":BASE},"isAccessibleForFree":True}
     data["STRUCTURED_DATA"]=json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")
     template=(ROOT/"_newsroom/post-template.html").read_text()

@@ -683,6 +683,14 @@
   ],
   "features": [
     {
+      "title": "My father took a walk without me. I’m his fitness watch.",
+      "summary": "A fictional complaint from a watch that spent New Year’s morning on the charger while its owner went out and had a lovely time.",
+      "published": "2027-01-01T13:00:14+05:30",
+      "kind": "satire",
+      "category": "Satire · Fiction",
+      "path": "posts/2027-01-01-the-unrecorded-walk/"
+    },
+    {
       "title": "When 2027 starts, it’ll be 3:30 pm in India",
       "summary": "From Kiritimati to New York, find the right moment to call someone at midnight. The full trip around the world takes 26 hours.",
       "published": "2026-12-31T06:59:17+05:30",

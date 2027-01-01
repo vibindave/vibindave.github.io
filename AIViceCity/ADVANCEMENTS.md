@@ -239,3 +239,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - December search missed the last hour of 31 December because the bulletin was published in January. For a full coverage label with no local match, offer the exact recent catalog link and publication month. Preserve selection and content filters without extra requests. Revert the archive script and version together if needed.
 - Reproduced the missing link and verified the fix, satire exclusion, both new story anchors, month loading, corrections, 42 story destinations, three guides, 32 RSS items, sitemap, metadata, duplicate refusal, disclosure and portfolio.
 - No matching issues or audience data. The hint only covers recent catalog entries. Consider older month boundaries if readers need them.
+
+## 1 Jan 2027 · New Year feature (v1.25)
+
+- The 11:00–12:00 IST bulletin already existed at the start of this review. Preserved it as the lead. Published a separate fictional account of a family walk from a fitness watch’s point of view.
+- The publisher accepted a fiction label in only one of two required fields, and a shared title could lose the label entirely. Require both fields. Prefix satire in browser and Open Graph titles and WhatsApp text. Applied the same metadata to the earlier inbox satire without changing its story or publication date.
+- Checked both negative validation cases, both satire previews, an unchanged news render, static and scripted feature lists, archive filtering, duplicate protection, 33 RSS items, sitemap, 42 story links, three guide destinations, corrections, portfolio and LLM disclosure. Template and publisher changes should revert together.
+- No matching issues or readership measurements. RSS categories remain explicit. Check clients that hide categories before changing syndicated titles.
