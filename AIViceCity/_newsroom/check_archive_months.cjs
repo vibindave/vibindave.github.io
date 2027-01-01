@@ -43,9 +43,23 @@ function fetch(url){
 const app = fs.readFileSync(path.join(__dirname,"../assets/app.js"),"utf8");
 const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {document,fetch});
 (async()=>{
+  const html=fs.readFileSync(path.join(__dirname,"../archive.html"),"utf8");
+  for(const name of ["help","filters","pages"]){
+    assert(html.includes('id="archive-'+name+'" hidden'));
+    field("#archive-"+name).hidden=true;
+  }
+  const recent=field("#archive-recent");
+  assert(html.includes('<div id="archive-recent">'));
+  assert(!html.includes("<noscript>"));
+  recent.hidden=false;
+  const offline=vm.runInNewContext(app.split("const today=")[0]+"\narchive", {document,fetch:async()=>({ok:false})});
+  await offline();
+  assert.match(count.textContent,/Monthly search is unavailable/);
+  assert(!recent.hidden && field("#archive-filters").hidden && field("#archive-pages").hidden);
   const loading = archive();
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(month.value,"2027-01");
+  assert(!field("#archive-filters").hidden && !field("#archive-help").hidden);
   month.value = "2026-12";
   const firstChange = month.change();
   queue.shift()(response({entries:entries("2027-01",16)}));
@@ -100,6 +114,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.value = "2027-01";
   search.input();
   assert.match(results.children[0].textContent,/Unable to load/);
+  assert(!recent.hidden && field("#archive-pages").hidden);
   count.focused=false;
   const retry = results.children[0].children[0].click();
   queue.shift()(response({entries:entries("2027-01",2)}));
@@ -107,5 +122,6 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert.equal(results.children.length,2);
   assert.equal(count.focused,true);
   assert(next.disabled && prev.disabled);
-  console.log("Archive month tests passed");
+  assert(recent.hidden && !field("#archive-pages").hidden);
+  console.log("Archive month and fallback tests passed");
 })().catch(error=>{console.error(error);process.exitCode=1;});

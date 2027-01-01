@@ -92,6 +92,10 @@ function matchesArchive(p,q){
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
+ function hidePanel(id,hidden){
+  const panel=$("#archive-"+id);
+  if(panel)panel.hidden=hidden;
+ }
  let recent=[],posts=null,page=1,loadSequence=0;const pageSize=15;
  function draw(){
   // A pending or failed request has no searchable dataset.
@@ -131,6 +135,8 @@ async function archive(){
   posts=null;
   prev.disabled=next.disabled=true;
   setText("#archive-count","");
+  hidePanel("recent",true);
+  hidePanel("pages",true);
   replace(results,[make("p","skeleton","Loading archive…")]);
   try{
    const m=monthEl.value;
@@ -141,6 +147,7 @@ async function archive(){
    posts=data.entries;
    page=1;
    draw();
+   hidePanel("pages",false);
    if(retrying && document.activeElement===document.body)focusResults();
   }catch(e){
    if(seq!==loadSequence)return;
@@ -151,6 +158,7 @@ async function archive(){
    retry.addEventListener("click",()=>load(true));
    error.append(retry);
    replace(results,[error]);
+   hidePanel("recent",false);
    if(retrying && document.activeElement===document.body)retry.focus();
   }
  }
@@ -169,9 +177,22 @@ async function archive(){
  }
  prev.addEventListener("click",()=>{if(!prev.disabled)changePage(-1)});
  next.addEventListener("click",()=>{if(!next.disabled)changePage(1)});
- try{const catalog=await json("data/catalog.json");
+ try{
+  const catalog=await json("data/catalog.json");
   if(Array.isArray(catalog.editions))recent=catalog.editions.filter(validPost);
-  for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));option.value=m;monthEl.append(option)}if(!monthEl.options.length)throw Error("No archives");await load();}catch(e){replace(results,[make("p","archive-empty","Archive could not be loaded. Return to the homepage for the latest bulletin.")]);}
+  for(const m of (catalog.archiveMonths||[]).filter(x=>/^\d{4}-\d{2}$/.test(x)).sort().reverse()){
+   const option=make("option","",dateFmt(m+"-15T12:00:00Z",{day:undefined,month:"long",year:"numeric"}));
+   option.value=m;
+   monthEl.append(option);
+  }
+  if(!monthEl.options.length)throw Error("No archives");
+ }catch(e){
+  setText("#archive-count","Monthly search is unavailable. Browse recent posts below or reload to try again.");
+  return;
+ }
+ hidePanel("help",false);
+ hidePanel("filters",false);
+ await load();
 }
 function sharing(){
  const canonical=$('link[rel="canonical"]')?.href||location.href;

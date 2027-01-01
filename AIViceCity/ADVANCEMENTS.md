@@ -260,3 +260,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Three article buttons appeared before any code could handle them. New pages now hide those controls until listeners attach and check native share support. Kept WhatsApp and archive links available without scripts. Versioned the template’s script URL. Existing pages retain their HTML. Revert the template and script together and rerender the affected page if necessary.
 - Verified static markup and simulated copy, manual fallback, story links and native share availability in Node. Checked 35 feed items, structured data, sitemap, portfolio, disclosure, archive search and months, corrections, duplicate protection, 46 story links and three guide links. No matching GitHub issues or audience measurements. Native device share sheets remain untested.
 - Next inspect whether the archive offers inactive filters without scripts. This run covers 14:00–15:00 only. There was no 13:00 edition in the catalog at review time.
+
+## 1 Jan 2027 · Archive fallback (v1.28)
+
+- The 14:00–15:00 IST bulletin was already present in both indexes at review time. Kept its original publication time and skipped a duplicate.
+- The prior noscript block handled disabled JavaScript but disappeared when JavaScript was enabled and the script or catalog failed. Made the existing 12 recent links available in ordinary HTML. Reveal search after the month list loads and bring back unfiltered links on month failure alongside Retry.
+- Checked initial markup, publication order, corrected links, 46 story destinations, three guides, December and January searches, delayed responses, catalog failure, monthly failure and recovery. Failure tests used simulated responses. No matching GitHub issues or readership data.
+- Check slow first loads next. Revert archive markup, script and fixture changes together while preserving newer generated links.
