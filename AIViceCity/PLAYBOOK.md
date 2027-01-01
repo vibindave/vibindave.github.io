@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.21
+Version: 1.22
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -22,7 +22,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 10. For new features, include the regenerated index.html and verify the feature list with and without JavaScript. Keep the latest bulletin in the lead. For time guides, sections can include a scheduleCaption and a schedule array of place and timezone-aware instant pairs. Check every conversion against published sources, preserve the IST fallback, and test midnight rollover.
 
-11. Include the generated archive.html with changes to recent posts. Preserve the recent-posts comment pair. Check that the script-free list matches the latest 12 combined catalog entries (or all if fewer), in publication order, with coverage labels for hourly posts and explicit fiction labels for satire.
+11. Include the generated archive.html with changes to recent posts. Preserve both the recent-posts and corrections marker pairs. Run python3 AIViceCity/_newsroom/check_corrections.py after generation with the corrected posts present. The cross-month list shows up to five corrected stories by original publication time. Check that the script-free list matches the latest 12 combined catalog entries (or all if fewer), in publication order, with coverage labels for hourly posts and explicit fiction labels for satire.
 
 12. For quiet hours, keep the note as the lead with an empty stories array. Check that Earlier headlines links to the most recent populated bulletin and shows its original coverage date. Exercise consecutive quiet hours, an empty history and the return to regular coverage when changing the homepage.
 
@@ -44,7 +44,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
-- Test whether readers can find corrections from the script-free recent list as well as the searchable monthly archive. Keep original publication order.
+- Check archive controls with scripts disabled. Avoid suggesting that inactive filters can search the full archive.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
 - Improve social share metadata and useful SEO without clickbait, misleading freshness or generated engagement claims.

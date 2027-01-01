@@ -218,3 +218,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The corrected Gurez bulletin was invisible to a December search for “correction”. The publisher now carries the latest correction date into edition metadata. Added that field to the existing Gurez entry and displayed it alongside the publication date. The story and publication order are unchanged.
 - Reproduced zero results before the change and verified the dated result and original permalink afterwards. Checked archive month loading, coverage and reporting times, 38 story links, two guides, 30 RSS entries, sitemap, metadata, disclosure, portfolio and duplicate protection.
 - No matching issues or audience data. Test script-free correction visibility next. The UI change can be reverted independently while preserving correction metadata and article notes.
+
+## 1 Jan 2027 · 09:58 IST · Archive maintenance (v1.22)
+
+- The completed 08:00–09:00 window already had one published edition. Skipped duplicate publication and preserved the feed and original story.
+- The Gurez correction had fallen outside the 12 recent links. Added a native expandable list above archive controls, independent of scripts and month selection. It links to up to five corrected stories by original publication date across monthly files. The regular recent list stays in order.
+- Verified live-source metadata against local files. Tested regeneration, the Gurez destination, an isolated second correction, empty and capped lists, escaping, invalid paths, 12 recent links, monthly search, 38 story links, two guides and duplicate refusal. Roll back the renderer and archive markup together if needed.
+- No relevant issues or readership data. Next check whether inactive filters and loading text confuse readers with scripts disabled.

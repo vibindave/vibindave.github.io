@@ -203,9 +203,28 @@ def render_front(catalog):
         front=front[:i]+block+"\n"+front[j:]
     return re.sub(r'(<h2 id="headlines">)[^<]*(</h2>)',lambda m:m[1]+heading+m[2],front,count=1)
 
-def render_archive(catalog):
+def render_corrections(entries):
+    """Keep a bounded, cross-month list ordered by original publication."""
+    posts=sorted((p for p in entries if p.get("corrected")),key=key,reverse=True)[:5]
+    if not posts:return ""
+    rows=[]
+    for post in posts:
+        url=post["path"]
+        require(re.fullmatch(r"posts/[a-z0-9-]+/",url),"Invalid correction path")
+        rows.append(f'<li><a href="{url}">{esc(post["title"])}</a> · Corrected {esc(post["corrected"])}</li>')
+    return ('<details class="note"><summary>Corrected stories across months</summary>'
+            '<p>Up to five stories, newest publication first. Each links to its dated correction.</p>'
+            '<ul>'+"".join(rows)+'</ul></details>')
+
+def render_archive(catalog,entries=None):
     """Offer direct links without scripts, bounded as the collection grows."""
     page=(ROOT/"archive.html").read_text(encoding="utf-8")
+    if entries is None:
+        entries=[e for m in catalog["archiveMonths"] for e in read(ROOT/"data"/"archive"/(m+".json"))["entries"]]
+    left,right="<!-- corrections -->","<!-- /corrections -->"
+    require(page.count(left)==page.count(right)==1 and page.index(left)<page.index(right),
+            "Check correction markers")
+    page=page.split(left)[0]+left+render_corrections(entries)+right+page.split(right)[1]
     start="<!-- recent-posts -->"
     end="<!-- /recent-posts -->"
     require(page.count(start)==page.count(end)==1,"Check archive markers")
@@ -274,7 +293,10 @@ def main():
     page=render(post,path)
     require("{{" not in page,"Unfilled page template token")
     front=render_front(catalog)
-    archive_page=render_archive(catalog)
+    # The index includes both catalog and monthly copies. Prefer the current edit.
+    by_path={e["path"]:e for e in indexed}
+    by_path[path]=entry
+    archive_page=render_archive(catalog,by_path.values())
     write(target,page);js(source,post);js(archive_path,archive);js(ROOT/"data/catalog.json",catalog);write_feed(catalog);write_sitemap()
     write(ROOT/"index.html",front)
     write(ROOT/"archive.html",archive_page)
