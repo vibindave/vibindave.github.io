@@ -253,3 +253,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Reading only RSS titles hid the fiction label on both satire items. Reused the sharing title in RSS so the label travels with the headline. No new reader feedback or usage data. This was an XML test, with individual feed apps still to check.
 - Compared 34 items against the catalog and the previous feed. Only the two retained satire titles changed. Retained links, identifiers, dates and categories matched. Checked descriptions, sitemap, structured headline, disclosure, portfolio, archive search and months, corrections, duplicate rejection, 44 story links and three guide links.
 - Next check narrow feed previews for truncation. To roll back the RSS change, restore catalog titles in write_feed and regenerate the current feed without removing the bulletin.
+
+## 1 Jan 2027 · 14:00–15:00 IST (v1.27)
+
+- IANS reported the Bihar road loan signing. ADB confirms the earlier approval and goals. Paired it with background on Alang, distinguishing today’s explainer from the Commission’s December decision.
+- Three article buttons appeared before any code could handle them. New pages now hide those controls until listeners attach and check native share support. Kept WhatsApp and archive links available without scripts. Versioned the template’s script URL. Existing pages retain their HTML. Revert the template and script together and rerender the affected page if necessary.
+- Verified static markup and simulated copy, manual fallback, story links and native share availability in Node. Checked 35 feed items, structured data, sitemap, portfolio, disclosure, archive search and months, corrections, duplicate protection, 46 story links and three guide links. No matching GitHub issues or audience measurements. Native device share sheets remain untested.
+- Next inspect whether the archive offers inactive filters without scripts. This run covers 14:00–15:00 only. There was no 13:00 edition in the catalog at review time.

@@ -1,0 +1,69 @@
+{
+  "slug": "2027-01-01-14",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T14:00:00+05:30",
+  "windowEnd": "2027-01-01T15:00:00+05:30",
+  "window": "01 Jan 2027 · 14:00–15:00 IST",
+  "title": "Bihar road project adds 225 km with a $200 million loan",
+  "summary": "India and the Asian Development Bank have signed a financing agreement, IANS reports. Also inside, which ships can now use two newly listed recycling facilities in Gujarat?",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 14:00–15:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "For a passenger on a Bihar district road, a wider highway is only part of the promise. The Asian Development Bank wants trips to take less time and fewer crashes to cause serious injuries or deaths.",
+  "sections": [
+    {
+      "id": "bihar-roads",
+      "category": "India · Infrastructure",
+      "timeLabel": "IANS reported at 14:30 IST",
+      "title": "The test for Bihar’s wider roads is a shorter, safer trip",
+      "summary": "India and the Asian Development Bank signed a loan agreement on Friday to widen another 225 km of major district roads in Bihar, IANS reported. The bank values the additional financing at $200 million.",
+      "paragraphs": [
+        "The plan is to bring these stretches up to state highway standard. Add them to the 265 km already in the project and the combined target reaches 490 km.",
+        "When the bank announced its approval on 7 December, it set a goal of cutting travel time and serious or fatal road accidents by 20%."
+      ],
+      "why": "A road opening gives us a date. To judge the results, look for journey times and crash counts on the same routes before and after construction. The signing report gives no such results.",
+      "sources": [
+        {
+          "publisher": "IANS",
+          "title": "Loan signing and additional district roads",
+          "url": "https://ianslive.in/govt-adb-sign-200-million-loan-to-boost-road-connectivity-in-bihar--20270101142557",
+          "dateLabel": "1 Jan 2027 · 14:30 IST"
+        },
+        {
+          "publisher": "Asian Development Bank",
+          "title": "Bihar financing, road lengths and project goals",
+          "url": "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india",
+          "dateLabel": "7 Dec 2026 · Earlier approval"
+        }
+      ],
+      "sourceNote": "The signing date comes from IANS, which cites the Finance Ministry. The bank’s earlier announcement confirms the scope and targets. Its headline amount covers both Bihar and Sikkim."
+    },
+    {
+      "id": "alang-ships",
+      "category": "Background · Maritime trade",
+      "timeLabel": "The Indian Express published at 14:21 IST",
+      "title": "Which ships can head to Alang for recycling?",
+      "summary": "Two facilities at Alang-Sosiya in Gujarat made the European Commission’s approved list in December. A new Indian Express explainer examines what that means for India’s ship recycling industry.",
+      "paragraphs": [
+        "Start with the flag at the stern. Since the end of 2018, large seagoing ships flying the flag of an EU member country have had to use a facility on the European list for recycling.",
+        "The Commission says the two Indian facilities can take EU-flagged ships that finish their commercial lives outside EU waters. These are the first facilities in a country outside the OECD to make the list."
+      ],
+      "why": "Approval follows the individual facility. Inspectors looked at worker safety, hazardous materials and even where waste goes after it leaves the yard. A shipowner still needs to check the specific yard, even within Alang.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Alang and India’s ship recycling industry",
+          "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/alang-on-eus-approved-list-mean-for-indias-ship-recycling-industry-11029206/",
+          "dateLabel": "1 Jan 2027 · 14:21 IST"
+        },
+        {
+          "publisher": "European Commission",
+          "title": "List adoption, inspections and vessel eligibility",
+          "url": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en?prefLang=mt",
+          "dateLabel": "16 Dec 2026 · Decision"
+        }
+      ],
+      "sourceNote": "The explainer appeared today. The Commission adopted the list on 16 December. We use its count of two facilities. Listing alone tells us nothing about bookings."
+    }
+  ],
+  "published": "2027-01-01T15:05:06+05:30"
+}

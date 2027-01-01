@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.26
+Version: 1.27
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -40,11 +40,14 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 19. Keep the masthead useful without JavaScript. Use a stable timezone label as the fallback for the current date. Test the header before and after scripts run and keep dated article metadata separate.
 
+20. Keep script-dependent article buttons hidden until their handlers are ready. Version the article script URL when changing this contract. Check the static WhatsApp and archive links, both edition copy buttons, story links, manual fallback and native sharing with and without browser support.
+
 ## Improvement backlog
 
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
 - Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
+- Check archive filters with scripts disabled and the usability of the static recent list before expanding the controls.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
 - Check whether narrow feed previews still show enough of the headline after the fiction label.

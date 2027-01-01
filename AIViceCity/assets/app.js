@@ -210,6 +210,7 @@ function sharing(){
   if(status){
    status.style.overflowWrap="anywhere";
    enableCopy(button,canonical,status);
+   button.hidden=false;
   }
  });
  const stories=document.querySelectorAll(".article-body > section[id]");
@@ -225,7 +226,15 @@ function sharing(){
   section.append(controls);
   enableCopy(button,canonical.split("#")[0]+"#"+encodeURIComponent(section.id),status);
  });
- document.querySelectorAll("[data-share]").forEach(b=>{if(!navigator.share){b.hidden=true;return}b.addEventListener("click",async()=>{try{await navigator.share({title:document.title,url:canonical})}catch(e){if(e.name!=="AbortError")setText(".share-status","Sharing unavailable. Use Copy link.")}})});
+ document.querySelectorAll("[data-share]").forEach(button=>{
+  button.hidden=true;
+  if(typeof navigator.share!=="function")return;
+  button.addEventListener("click",async()=>{
+   try{await navigator.share({title:document.title,url:canonical})}
+   catch(e){if(e.name!=="AbortError")setText(".share-status","Sharing unavailable. Use Copy link.")}
+  });
+  button.hidden=false;
+ });
 }
 const today=$("[data-today]");if(today)today.textContent=dateFmt(new Date(),{weekday:"long",month:"long"});
 if(document.body.dataset.page==="home")home();

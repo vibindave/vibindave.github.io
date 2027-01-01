@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Bihar road project adds 225 km with a $200 million loan",
+      "summary": "India and the Asian Development Bank have signed a financing agreement, IANS reports. Also inside, which ships can now use two newly listed recycling facilities in Gujarat?",
+      "published": "2027-01-01T15:05:06+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-14/",
+      "window": "01 Jan 2027 · 14:00–15:00 IST",
+      "stories": [
+        {
+          "id": "bihar-roads",
+          "title": "The test for Bihar’s wider roads is a shorter, safer trip",
+          "summary": "India and the Asian Development Bank signed a loan agreement on Friday to widen another 225 km of major district roads in Bihar, IANS reported. The bank values the additional financing at $200 million.",
+          "category": "India · Infrastructure",
+          "sourceCount": 2,
+          "timeLabel": "IANS reported at 14:30 IST"
+        },
+        {
+          "id": "alang-ships",
+          "title": "Which ships can head to Alang for recycling?",
+          "summary": "Two facilities at Alang-Sosiya in Gujarat made the European Commission’s approved list in December. A new Indian Express explainer examines what that means for India’s ship recycling industry.",
+          "category": "Background · Maritime trade",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express published at 14:21 IST"
+        }
+      ]
+    },
+    {
       "title": "India’s December GST collections rose 24%. What was left after refunds?",
       "summary": "Net GST revenue grew by ₹28,998 crore in a year. Also inside, how a steel mill could cut emissions per tonne while releasing more greenhouse gases overall.",
       "published": "2027-01-01T14:00:59+05:30",
