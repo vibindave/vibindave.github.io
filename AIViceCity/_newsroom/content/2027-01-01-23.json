@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-01-23",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T23:00:00+05:30",
+  "windowEnd": "2027-01-02T00:00:00+05:30",
+  "window": "01 Jan 2027 · 23:00–00:00 IST",
+  "title": "Who gets a say when India redraws its constituencies?",
+  "summary": "India’s Delimitation Commission has asked Speakers to nominate MPs and MLAs. We explain who chooses them and who can vote. In Bangladesh, three arrest counts make sense once you put them on a map.",
+  "notice": "Coverage · 01 Jan 2027 · 23:00–00:00 IST. LLM-generated bulletin. Story times refer to reports. Check the linked sources.",
+  "intro": "Five MPs and five MLAs could sit in on discussions about where a constituency begins and ends. How many votes would those ten legislators have as associate members of the commission? Zero, according to India Today.",
+  "sections": [
+    {
+      "id": "delimitation",
+      "category": "India · Representation",
+      "timeLabel": "India Today reported at 23:06 IST",
+      "title": "Speakers asked to nominate legislators for boundary talks",
+      "summary": "Retired Justice Satish Chandra Sharma, who chairs India’s Delimitation Commission, wrote to the Lok Sabha and Assembly Speakers on 1 January seeking nominations for the work of redrawing parliamentary and Assembly constituencies.",
+      "paragraphs": [
+        "Take Karnataka as an example. Under the arrangement described by the commission, the Lok Sabha Speaker would pick five MPs representing Karnataka. The Assembly Speaker would choose five MLAs from the state. Those ten would join discussions concerning Karnataka.",
+        "India Today reports that these associate members can take part in deliberations but have no vote. The commission separately welcomed state election commissioners as members by virtue of their office."
+      ],
+      "why": "For voters wondering whether their neighbourhood will move to a different constituency, the key document will be a proposed map. Friday’s notice asks for names and contains no new boundaries.",
+      "sources": [
+        {
+          "publisher": "India Today",
+          "title": "Sanjay Sharma on the role and voting rights of associate members",
+          "url": "https://www.indiatoday.in/india/story/delimitation-commission-begins-work-seeks-associate-member-nominations-3073532-2027-01-01",
+          "dateLabel": "1 Jan 2027 · 23:06 IST"
+        },
+        {
+          "publisher": "Delimitation Commission",
+          "title": "First press note on how Speakers nominate MPs and MLAs (PDF)",
+          "url": "https://www.eci.gov.in/eci/public/api/document?id=17590#page=1",
+          "dateLabel": "1 Jan 2027 · Official notice"
+        }
+      ],
+      "sourceNote": "The commission explains the nominations in its notice. The voting detail comes from India Today. Karnataka illustrates the process. We have no confirmed list of nominees."
+    },
+    {
+      "id": "gopalganj",
+      "category": "Bangladesh · Explainer",
+      "timeLabel": "India Today reported at 23:05 IST",
+      "title": "Why reports of arrests in Bangladesh mention 10, 28 and 39 people",
+      "summary": "Gopalganj’s police superintendent said security forces arrested 28 Awami League leaders and activists across five subdistricts, according to India Today’s account of PTI reporting.",
+      "paragraphs": [
+        "Start with Kashiani, one of those subdistricts. Police confirmed the identities of ten people detained there, Akashvani reported. Those ten are already in the Gopalganj count of 28.",
+        "Across the district boundary in Madaripur, police arrested another 11 people in a separate operation. Adding those 11 to the 28 in Gopalganj gives the 39 in Akashvani’s headline."
+      ],
+      "why": "The figures describe two districts in a wider operation. A nationwide total would need comparable counts from elsewhere and a common cutoff time.",
+      "sources": [
+        {
+          "publisher": "India Today",
+          "title": "PTI reporting on the five subdistricts and the police account",
+          "url": "https://www.indiatoday.in/world/story/bangladesh-security-crackdown-sheikh-hasina-uncles-awami-league-activists-detained-ptag-3073261-2027-01-01",
+          "dateLabel": "1 Jan 2027 · 23:05 IST"
+        },
+        {
+          "publisher": "Akashvani",
+          "title": "The Kashiani subset and the separate Madaripur operation",
+          "url": "https://newsonair.gov.in/bangladesh-steps-up-security-operations-in-gopalganj-39-arrested/",
+          "dateLabel": "1 Jan 2027 · 21:46 IST · Background"
+        },
+        {
+          "publisher": "Dhaka Tribune",
+          "title": "Earlier reporting on the wider security operation",
+          "url": "https://www.dhakatribune.com/bangladesh/429218/15-000-suspects-on-arrest-list-as-nationwide",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The reports rely on police accounts. We could not independently check custody records or establish a national total. Arrests alone establish no guilt."
+    }
+  ],
+  "published": "2027-01-02T00:03:20+05:30"
+}
