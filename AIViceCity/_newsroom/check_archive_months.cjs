@@ -58,17 +58,20 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert(!recent.hidden && field("#archive-filters").hidden && field("#archive-pages").hidden);
   const loading = archive();
   await new Promise(resolve=>setImmediate(resolve));
+  assert(!recent.hidden,"Recent links disappeared while the first month was pending");
   assert.equal(month.value,"2027-01");
   assert(!field("#archive-filters").hidden && !field("#archive-help").hidden);
   month.value = "2026-12";
   const firstChange = month.change();
   queue.shift()(response({entries:entries("2027-01",16)}));
   await loading;
+  assert(!recent.hidden,"A stale response hid the recent list");
   assert.equal(results.children[0].className,"skeleton");
   const december = entries("2026-12",16);
   december[0].window = "01 Dec 2026 · 10:00–11:00 IST";
   queue.shift()(response({entries:december}));
   await firstChange;
+  assert(recent.hidden,"Recent links duplicated the loaded month");
   search.value = "Coverage · 31 Dec 2026 · 23:00–00:00 IST";
   search.input();
   assert.equal(month.value,"2026-12");
@@ -117,6 +120,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert(!recent.hidden && field("#archive-pages").hidden);
   count.focused=false;
   const retry = results.children[0].children[0].click();
+  assert(!recent.hidden,"Recent links disappeared during retry");
   queue.shift()(response({entries:entries("2027-01",2)}));
   await retry;
   assert.equal(results.children.length,2);

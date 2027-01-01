@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Teenager rescued five days after Gurez avalanche, villager says",
+      "summary": "The Indian Express reported a second rescue in two days as crews searched the snow in north Kashmir. In Kerala, Reporter TV continued online after its satellite feed stopped.",
+      "published": "2027-01-01T16:57:39+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-15/",
+      "window": "01 Jan 2027 · 15:00–16:00 IST",
+      "stories": [
+        {
+          "id": "gurez-teenager",
+          "title": "Two boys found alive on successive days in Gund Gul Sheikh",
+          "summary": "Abdul Qayoom Lone, who was in the village, told The Indian Express about Friday’s rescue. The newspaper reported that another boy had been rescued on Thursday after the 27 December avalanche.",
+          "category": "India · Jammu and Kashmir",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express updated at 15:43 IST"
+        },
+        {
+          "id": "reporter-tv",
+          "title": "Why Reporter TV was still online after its satellite feed stopped",
+          "summary": "The Indian Express reported on Friday that the Malayalam news channel remained available on YouTube and social media. The order issued on 31 December concerned its permission to operate a satellite channel.",
+          "category": "Kerala · Media explained",
+          "sourceCount": 3,
+          "timeLabel": "The Indian Express published at 15:30 IST"
+        }
+      ]
+    },
+    {
       "title": "Bihar road project adds 225 km with a $200 million loan",
       "summary": "India and the Asian Development Bank have signed a financing agreement, IANS reports. Also inside, which ships can now use two newly listed recycling facilities in Gujarat?",
       "published": "2027-01-01T15:05:06+05:30",

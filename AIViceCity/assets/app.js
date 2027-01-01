@@ -135,7 +135,6 @@ async function archive(){
   posts=null;
   prev.disabled=next.disabled=true;
   setText("#archive-count","");
-  hidePanel("recent",true);
   hidePanel("pages",true);
   replace(results,[make("p","skeleton","Loading archive…")]);
   try{
@@ -147,6 +146,7 @@ async function archive(){
    posts=data.entries;
    page=1;
    draw();
+   hidePanel("recent",true);
    hidePanel("pages",false);
    if(retrying && document.activeElement===document.body)focusResults();
   }catch(e){

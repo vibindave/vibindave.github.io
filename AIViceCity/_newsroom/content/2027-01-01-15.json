@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-01-15",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T15:00:00+05:30",
+  "windowEnd": "2027-01-01T16:00:00+05:30",
+  "window": "01 Jan 2027 · 15:00–16:00 IST",
+  "title": "Teenager rescued five days after Gurez avalanche, villager says",
+  "summary": "The Indian Express reported a second rescue in two days as crews searched the snow in north Kashmir. In Kerala, Reporter TV continued online after its satellite feed stopped.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 15:00–16:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "Five days after an avalanche buried part of Gund Gul Sheikh in the Gurez Valley, villagers and rescue crews were still searching. On Friday, a villager reported that a teenager had survived.",
+  "sections": [
+    {
+      "id": "gurez-teenager",
+      "category": "India · Jammu and Kashmir",
+      "timeLabel": "The Indian Express updated at 15:43 IST",
+      "title": "Two boys found alive on successive days in Gund Gul Sheikh",
+      "summary": "Abdul Qayoom Lone, who was in the village, told The Indian Express about Friday’s rescue. The newspaper reported that another boy had been rescued on Thursday after the 27 December avalanche.",
+      "paragraphs": [
+        "Teams had to cross snow up to 14 feet deep in places, an Army official told Reuters. The agency also reported that rescuers had set up a helipad near the village to bring in more personnel.",
+        "By Friday afternoon, The Indian Express reported 44 bodies recovered and at least 12 people still missing. Reuters quoted a local official who put the number of bodies recovered at 41."
+      ],
+      "why": "A count of bodies recovered answers a different question from an estimate of how many people died. People listed as missing may also be included in estimates. Adding the figures risks counting someone twice.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Village account of Friday’s rescue and the continuing search",
+          "url": "https://indianexpress.com/article/india/gurez-avalanche-17-year-old-boy-umar-rescued-alive-after-five-days-44-bodies-recovered-12-missing-11029501/",
+          "dateLabel": "1 Jan 2027 · Updated 15:43 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Conditions on the access route and the local official’s count",
+          "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/",
+          "dateLabel": "1 Jan 2027 · Context"
+        }
+      ],
+      "sourceNote": "The account of the teenager’s rescue comes from The Indian Express. We could not independently confirm his condition, reconcile the recovery counts or establish a final toll."
+    },
+    {
+      "id": "reporter-tv",
+      "category": "Kerala · Media explained",
+      "timeLabel": "The Indian Express published at 15:30 IST",
+      "title": "Why Reporter TV was still online after its satellite feed stopped",
+      "summary": "The Indian Express reported on Friday that the Malayalam news channel remained available on YouTube and social media. The order issued on 31 December concerned its permission to operate a satellite channel.",
+      "paragraphs": [
+        "The Information and Broadcasting Ministry cancelled the permission held by Indo Asian News Channel Private Limited. Onmanorama reported that the ministry cited alleged unauthorised changes in the channel’s ownership and operations.",
+        "Reporter TV described the action as retaliation and said it would challenge the decision in court, according to The New Indian Express. Channel sources told The Indian Express they planned to approach the Kerala High Court."
+      ],
+      "why": "The order covers sending the signal to a satellite and receiving it for distribution. A video appearing on the channel’s social accounts tells viewers nothing about whether satellite transmission has resumed.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Digital availability and the proposed court challenge",
+          "url": "https://indianexpress.com/article/india/centre-cancels-keralam-reporter-tv-permission-security-clearance-messi-probe-11029482/",
+          "dateLabel": "1 Jan 2027 · 15:30 IST"
+        },
+        {
+          "publisher": "Onmanorama",
+          "title": "Terms of the ministry’s cancellation order",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/31/reporter-tv-license-cancelled-by-ministry.html",
+          "dateLabel": "31 Dec 2026 · 23:09 IST · Background"
+        },
+        {
+          "publisher": "The New Indian Express with PTI",
+          "title": "The broadcaster’s response and plans for digital distribution",
+          "url": "https://www.newindianexpress.com/states/kerala/2027/Jan/01/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-calls-out-centre-for-abuse-of-power-2",
+          "dateLabel": "1 Jan 2027 · Earlier coverage"
+        }
+      ],
+      "sourceNote": "This is background on a December decision. The ministry’s allegations and the broadcaster’s account are disputed. We have not verified a court filing or ruling on the cancellation."
+    }
+  ],
+  "published": "2027-01-01T16:57:39+05:30"
+}

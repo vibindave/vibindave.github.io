@@ -267,3 +267,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The prior noscript block handled disabled JavaScript but disappeared when JavaScript was enabled and the script or catalog failed. Made the existing 12 recent links available in ordinary HTML. Reveal search after the month list loads and bring back unfiltered links on month failure alongside Retry.
 - Checked initial markup, publication order, corrected links, 46 story destinations, three guides, December and January searches, delayed responses, catalog failure, monthly failure and recovery. Failure tests used simulated responses. No matching GitHub issues or readership data.
 - Check slow first loads next. Revert archive markup, script and fixture changes together while preserving newer generated links.
+
+## 1 Jan 2027 · 15:00–16:00 IST (v1.29)
+
+- Attributed the Gurez rescue to a villager interviewed by The Indian Express. Kept differing recovery counts separate from estimates of deaths. Explained the distinction between satellite and online distribution for Reporter TV, dating the order to 31 December.
+- A delayed month fixture exposed a gap after the catalog arrived. The 12 recent links disappeared before any results were available. Moved the hide step to successful rendering, including on retry. The new assertion failed before the change and passed afterward. A stale response cannot hide the list.
+- Checked archive search across both months, retry and delayed responses, homepage and article rendering, disclosure, portfolio, corrections, duplicate rejection, 36 feed items, sitemap, 48 story destinations and three guide links. No matching issues or readership data. Delays were simulated. Check keyboard focus during that transition next.
+- To roll back, restore the prior hide timing and matching tests, and update the archive script version while retaining generated links.

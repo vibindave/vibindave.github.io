@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.28
+Version: 1.29
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -30,7 +30,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 14. Run python3 AIViceCity/_newsroom/check_story_links.py after generating the edition. Include historical hourly pages and their linked explainers in partial checkouts. The check compares visible reporting labels with the archive and follows related explainer links across months. If a target fails, inspect the original published link and preserve existing anchors. For archive changes, test a story mentioning a different date from its coverage. A standalone day and month select hourly coverage or the publication date of other posts within the chosen publication month. Count edition rows only, excluding the empty state.
 
-15. Keep recent links outside the dynamic results so a missing script or failed catalog still leaves a readable archive. Check the initial HTML, a failed catalog, a failed month and a successful retry. When changing archive controls or monthly loading, run node AIViceCity/_newsroom/check_archive_months.cjs. It simulates a month change during initial loading, filtering while a request is pending, late responses and retry after failure. Test the December and January selector with a cross-year coverage date and an outlet appearing only in a reporting label. Check the linked story and the visible label. The archive does not index full source lists.
+15. Keep recent links outside the dynamic results so a missing script or failed catalog still leaves a readable archive. Check the initial HTML, a failed catalog, a failed month and a successful retry. While the first month or retry is pending, keep the unfiltered recent list available until the requested results render. Check that a late response cannot hide it. When changing archive controls or monthly loading, run node AIViceCity/_newsroom/check_archive_months.cjs. It simulates a month change during initial loading, filtering while a request is pending, late responses and retry after failure. Test the December and January selector with a cross-year coverage date and an outlet appearing only in a reporting label. Check the linked story and the visible label. The archive does not index full source lists.
 
 16. Before rebuilding the sitemap, fetch every monthly archive listed in the latest catalog, including months outside the reporting window. Verify that all prior post URLs survive. If the publisher flags a missing archive or a previously indexed path, reconcile the working copy with main before retrying. Keep the same checks when publishing through the connector.
 
@@ -47,7 +47,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
 - Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
-- Check what a reader sees during a slow initial month request before adding any further loading indicators.
+- Test keyboard focus if a reader tabs into recent links before the monthly results arrive.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
 - Check whether narrow feed previews still show enough of the headline after the fiction label.
