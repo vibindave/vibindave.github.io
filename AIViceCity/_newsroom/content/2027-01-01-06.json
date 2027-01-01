@@ -1,0 +1,48 @@
+{
+  "slug": "2027-01-01-06",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T06:00:00+05:30",
+  "windowEnd": "2027-01-01T07:00:00+05:30",
+  "window": "01 Jan 2027 · 06:00–07:00 IST",
+  "title": "Which part of a Canadian car faces the new 35% US tariff?",
+  "summary": "For qualifying vehicles, the US share of the car’s value stays outside the calculation. A worked example shows what that means for a car worth US$30,000.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 06:00–07:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "The Indian Express reported this morning on a US tariff increase announced on 31 December. The White House says the rate on Canadian passenger vehicles will rise from 25% to 35%. Two details matter for importers — how much of the car is taxable and when the higher rate starts.",
+  "sections": [
+    {
+      "id": "canada-auto-tariff",
+      "category": "Trade · Explainer",
+      "timeLabel": "The Indian Express reported at 06:27 IST",
+      "title": "A US$30,000 car and a US$20,000 taxable share",
+      "summary": "For Canadian passenger vehicles and core auto parts that qualify for preferential treatment under the United States–Mexico–Canada Agreement, the White House says the 35% duty applies only to the value of the content sourced outside the United States.",
+      "paragraphs": [
+        "Take a hypothetical qualifying car valued at US$30,000, with US$10,000 in US content. That leaves US$20,000 subject to the tariff. At 35%, the duty would be US$7,000. Applying the rate to the full vehicle would overstate the duty by US$3,500.",
+        "The importer generally pays the duty. How much of that cost reaches a showroom price depends on what the businesses in the supply chain absorb. Canadian Prime Minister Mark Carney disputed the measure under the trade agreement and said Canada was reviewing its response."
+      ],
+      "why": "The date to watch is the publication of a US Commerce Department notice in the Federal Register. The White House says the increase will take effect within a week of that step. The announcement alone gives no exact start date.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "The rate increase, importers and Ottawa’s response",
+          "url": "https://indianexpress.com/article/world/us-canada-trade-war-trump-hit-35-percent-tariff-hike-latest-11028884/",
+          "dateLabel": "1 Jan 2027 · 06:27 IST"
+        },
+        {
+          "publisher": "The White House",
+          "title": "Covered vehicles, core parts, qualifying content and timing",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+          "dateLabel": "31 Dec 2026 · Fact sheet"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Canadian reaction and the earlier tariff announcement",
+          "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The Indian Express cites Reuters. The calculation uses illustrative values and excludes other charges."
+    }
+  ],
+  "published": "2027-01-01T07:02:45+05:30"
+}

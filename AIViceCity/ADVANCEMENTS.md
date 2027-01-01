@@ -196,3 +196,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The static masthead still showed 30 December 2026 before scripts ran. Replaced that fixed date with India Standard Time across the template, site pages and archive of posts. The existing script still supplies the current IST date. The exact header substitution is reversible.
 - Checked that reversing the substitution restores each prior post and the editorial page byte for byte. Tested the date script, both archive queries, 34 story links, two guide links, 27 feed entries, sitemap retention, disclosure, portfolio, metadata and duplicate refusal.
 - No related issues or audience measurements. Check the static header in future templates and watch for other dated fallback text when the calendar changes.
+
+## 1 Jan 2027 · 06:00–07:00 IST (v1.19)
+
+- Used the 06:27 Indian Express report to explain the earlier US announcement. Checked the taxable share and the publication trigger against the White House, identified Reuters overlap and labelled the example as hypothetical.
+- A date plus a reporting time returned no matches even when both worked separately. Apply the date to coverage and pass the clock to the existing story matcher. Script and help text can be reverted together.
+- Checked the exact tariff anchor, a whole hour, long date, December coverage in January, wrong year, wrong day and invalid time. Verified month loading, 35 story destinations, two guide links, 28 feed entries, sitemap, disclosure, portfolio, metadata and duplicate refusal.
+- No matching issues or audience measurements. Monitor for a dated Commerce notice before reporting the increase as effective. Consider testing date searches with the punctuation readers copy from the coverage label.
