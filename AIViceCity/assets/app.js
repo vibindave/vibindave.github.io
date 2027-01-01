@@ -69,6 +69,7 @@ async function home(){
   $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");
  }catch(e){setText("#feed-status","The live catalog could not load. You can still read the edition shown above.");}
 }
+function archiveDate(q){return q.match(/^(0?[1-9]|[12]\d|3[01])\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:\s+(\d{4}))?$/);}
 function matchesArchive(p,q){
  if(!q)return true;
  const hourly=p.kind==="hourly" && p.window;
@@ -79,7 +80,7 @@ function matchesArchive(p,q){
   return Boolean(start && start[1]===q);
  }
  // A date alone selects coverage, even when the text mentions another day.
- const date=q.match(/^(0?[1-9]|[12]\d|3[01])\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:\s+(\d{4}))?$/);
+ const date=archiveDate(q);
  if(date){
   const label=hourly?p.window:dateFmt(p.published);
   const parts=label.toLowerCase().match(/^(\d{1,2})\s+([a-z]+)\s+(\d{4})/);
@@ -88,6 +89,16 @@ function matchesArchive(p,q){
  const fields=[p.title,p.summary,p.category,p.corrected?"correction · "+p.corrected:"",hourly?p.window:timestamp(p),
   ...(p.stories||[]).map(storyText)];
  return fields.join(" ").toLowerCase().includes(q);
+}
+// Suggest only two confirmed neighbours on the requested coverage date.
+function adjacentEditions(posts,day,time){
+ if(!day || !archiveDate(day) || !time.endsWith(":00"))return [];
+ const hour=Number(time.slice(0,2));
+ if(hour<1 || hour>22)return [];
+ const daily=posts.filter(p=>validPost(p) && p.kind==="hourly" && typeof p.window==="string" && matchesArchive(p,day));
+ const pair=[hour-1,hour+1].map(h=>daily.find(p=>matchesArchive(p,String(h).padStart(2,"0")+":00")));
+ if(!pair.every(Boolean) || pair[0].window.split(" · ")[0]!==pair[1].window.split(" · ")[0])return [];
+ return pair;
 }
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
@@ -131,6 +142,14 @@ async function archive(){
       empty.textContent="This bulletin was published in "+published+". ";
       empty.append(link(htmlPath(other.path),"Read "+other.title+" →"));
      }
+    }
+   }
+   if(day && (kind==="all" || kind==="news")){
+    const pair=adjacentEditions(posts,day,q);
+    if(pair.length){
+     status="0 results · Two nearby bulletins available";
+     empty.textContent="No exact match in this month. Browse the hours on either side.";
+     for(const post of pair)empty.append(make("br"),link(htmlPath(post.path),post.window+" — "+post.title+" →"));
     }
    }
    rows.push(empty);

@@ -288,3 +288,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Both the archive count and the entire redrawn list were live regions. The list could trigger long announcements on each keystroke. A single status now covers loading, counts, errors and cross-month hints. Unchanged count text stays in place. Named the results region for navigation.
 - The new markup assertion failed before the change. Passed search, empty results, cross-month, delayed response, focus, retry and correction checks plus 52 story links, three guides, 38 RSS items, sitemap, duplicate protection, structured data, portfolio and disclosure. No relevant GitHub issues or readership data. Speech output still needs a listening test.
 - Roll back markup, status updates and tests together if needed, retaining generated links and refreshing the archive script version.
+
+## 1 Jan 2027 · Finding adjacent editions (v1.32)
+
+- At review time the latest completed window, 18:00–19:00 IST, was already published. Preserved the two-story bulletin. The January index has no bulletin starting at 00:00, 02:00, 05:00, 09:00, 13:00 or 17:00 IST on 1 January. An absent record cannot tell us why coverage is missing.
+- A search for 1 Jan 17:00 returned only generic filter advice. Added separate links to the hours immediately before and after a dated whole-hour gap when both exist on that day in the selected month. Zero exact matches remain zero. No adjacent suggestions for midnight, undated times, reporting minutes, wrong years or feature filters.
+- The new test failed before the change. Verified both destinations for each of five interior gaps against published article HTML, plus no midnight suggestion. Passed cross-month, delayed load, retry, focus, correction, 52 story and three guide checks. No matching GitHub issues or audience data. Check date boundaries separately before extending this logic.
+- To revert, remove the adjacent link branch and corresponding tests, refresh the archive script version and retain all generated links.

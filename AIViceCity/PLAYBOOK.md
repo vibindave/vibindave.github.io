@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.31
+Version: 1.32
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -44,10 +44,13 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 21. Use the archive status for counts, loading, failures and cross-month hints. Keep full results outside live regions. Check empty searches, retry, delayed loads and navigation to the linked story. Distinguish markup checks from listening tests.
 
+22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone.
+
 ## Improvement backlog
 
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
+- Evaluate date-boundary suggestions for missing hours only when adjacent dates and publication months can be verified.
 - Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
 - Listen to archive search with a screen reader when available. Check typing, page changes and error recovery.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.

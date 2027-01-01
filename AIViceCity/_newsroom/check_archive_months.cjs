@@ -71,6 +71,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert.equal(results.children.length,0);
   const december = entries("2026-12",16);
   december[0].window = "01 Dec 2026 · 10:00–11:00 IST";
+  december[1].window = "01 Dec 2026 · 12:00–13:00 IST";
   queue.shift()(response({entries:december}));
   await firstChange;
   assert(recent.hidden,"Recent links duplicated the loaded month");
@@ -94,6 +95,24 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.input();
   assert.equal(results.children[0].className,"archive-empty");
   assert.equal(count.textContent,"0 results");
+  const suggestions=()=>results.children[0].children.filter(node=>node.href).map(node=>node.href);
+  for(const query of ["1 Dec 11:00","01 December 2026 11:00 IST","01 Dec 2026 · 11:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.match(count.textContent,/0 results.*nearby/i);
+    assert.deepEqual(suggestions(),[december[0].path,december[1].path]);
+    assert.equal(month.value,"2026-12");
+  }
+  for(const query of ["1 Dec 11:03","01 Dec 2025 11:00","1 Dec 13:00","1 Dec 24:00","11:00","1 Dec 00:00"]){
+    search.value=query;
+    search.input();
+    assert.equal(suggestions().length,0);
+  }
+  field("#archive-kind").value="satire";
+  search.value="1 Dec 11:00";
+  search.input();
+  assert.equal(suggestions().length,0);
+  field("#archive-kind").value="all";
   search.value = "";
   search.input();
   assert.equal(results.children.length,15);
