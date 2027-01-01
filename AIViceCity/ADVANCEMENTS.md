@@ -203,3 +203,11 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - A date plus a reporting time returned no matches even when both worked separately. Apply the date to coverage and pass the clock to the existing story matcher. Script and help text can be reverted together.
 - Checked the exact tariff anchor, a whole hour, long date, December coverage in January, wrong year, wrong day and invalid time. Verified month loading, 35 story destinations, two guide links, 28 feed entries, sitemap, disclosure, portfolio, metadata and duplicate refusal.
 - No matching issues or audience measurements. Monitor for a dated Commerce notice before reporting the increase as effective. Consider testing date searches with the punctuation readers copy from the coverage label.
+
+## 1 Jan 2027 · 07:00–08:00 IST (v1.20)
+
+- Corrected the 31 December 14:00 bulletin in place. The Tribune and Indian Express place the Gurez avalanche on 27 December. We had used the date authorities learned of it. Preserved publication time, early attributed figures and Delhi coverage. Check earlier introductions as well as story text when new testimony changes a timeline.
+- Published the rescuers’ account and an explainer comparing India’s 2026 temperature departure with the previous record. Both climate reports use IMD data.
+- Reproduced a missing story link for 07:00. Kept whole-hour edition selection and enabled the direct link for an exact reporting time. Revert the story matcher and archive script version together if needed.
+- Tested 07:00 and 07:15 anchors, adjacent coverage, incorrect dates, midnight, month loading, 37 story destinations, two guide links, 29 RSS items, sitemap, metadata, disclosure, portfolio and duplicate protection. Reviewed the corrected HTML diff.
+- No matching issues or audience measurements. Consider surfacing dated corrections beside archive results so readers of older headlines can spot changes.

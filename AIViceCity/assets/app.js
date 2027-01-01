@@ -25,7 +25,7 @@ function featureCard(f){const row=make("article","feature"),div=make("div"),labe
 function storyText(s){return [s.title,s.category,s.summary,s.timeLabel].join(" ")}
 function storyMatches(story,q){
  if(/^([01]\d|2[0-3]):[0-5]\d$/.test(q)){
-  return !q.endsWith(":00") && ((story.timeLabel||"").match(/\b\d{2}:\d{2}\b/g)||[]).includes(q);
+  return ((story.timeLabel||"").match(/\b\d{2}:\d{2}\b/g)||[]).includes(q);
  }
  return storyText(story).toLowerCase().includes(q);
 }
