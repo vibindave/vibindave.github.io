@@ -32,6 +32,7 @@ function storyMatches(story,q){
 function editionRow(p,query=""){const row=make("article","edition-row");const meta=make("div","edition-date");
  if(p.kind==="hourly" && p.window)meta.append(make("div","","Coverage "+p.window));
  meta.append(make("div","","Published "+timestamp(p)));
+ if(p.corrected)meta.append(make("strong","","Correction · "+p.corrected));
  const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));
  if(typeof query==="string" && query){
   for(const story of p.stories||[]){
@@ -84,7 +85,7 @@ function matchesArchive(p,q){
   const parts=label.toLowerCase().match(/^(\d{1,2})\s+([a-z]+)\s+(\d{4})/);
   return Boolean(parts && +parts[1]===+date[1] && parts[2].slice(0,3)===date[2].slice(0,3) && (!date[3] || date[3]===parts[3]));
  }
- const fields=[p.title,p.summary,p.category,hourly?p.window:timestamp(p),
+ const fields=[p.title,p.summary,p.category,p.corrected?"correction · "+p.corrected:"",hourly?p.window:timestamp(p),
   ...(p.stories||[]).map(storyText)];
  return fields.join(" ").toLowerCase().includes(q);
 }

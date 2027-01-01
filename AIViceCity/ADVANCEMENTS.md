@@ -211,3 +211,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Reproduced a missing story link for 07:00. Kept whole-hour edition selection and enabled the direct link for an exact reporting time. Revert the story matcher and archive script version together if needed.
 - Tested 07:00 and 07:15 anchors, adjacent coverage, incorrect dates, midnight, month loading, 37 story destinations, two guide links, 29 RSS items, sitemap, metadata, disclosure, portfolio and duplicate protection. Reviewed the corrected HTML diff.
 - No matching issues or audience measurements. Consider surfacing dated corrections beside archive results so readers of older headlines can spot changes.
+
+## 1 Jan 2027 · 08:00–09:00 IST (v1.21)
+
+- Published an education explainer from the 08:04 Indian Express interview. Checked the curriculum against CBSE’s April circular and terminology against IBM. Separated the original card exercise from the teacher’s account.
+- The corrected Gurez bulletin was invisible to a December search for “correction”. The publisher now carries the latest correction date into edition metadata. Added that field to the existing Gurez entry and displayed it alongside the publication date. The story and publication order are unchanged.
+- Reproduced zero results before the change and verified the dated result and original permalink afterwards. Checked archive month loading, coverage and reporting times, 38 story links, two guides, 30 RSS entries, sitemap, metadata, disclosure, portfolio and duplicate protection.
+- No matching issues or audience data. Test script-free correction visibility next. The UI change can be reverted independently while preserving correction metadata and article notes.

@@ -1,0 +1,49 @@
+{
+  "slug": "2027-01-01-08",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T08:00:00+05:30",
+  "windowEnd": "2027-01-01T09:00:00+05:30",
+  "window": "01 Jan 2027 · 08:00–09:00 IST",
+  "title": "What comes after “ChatGPT”? A Gurugram teacher’s first AI lesson",
+  "summary": "Rohika Singla starts with familiar machines. Try a four-card puzzle that shows how easy it is to learn the wrong rule from the right answers.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 08:00–09:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "When computer science teacher Rohika Singla asked 30 pupils what AI was, almost everyone named ChatGPT. Then she asked what the last three letters meant. Most pupils fell silent, The Indian Express reported this morning. GPT stands for generative pre-trained transformer.",
+  "sections": [
+    {
+      "id": "classroom-ai",
+      "category": "Education · Explainer",
+      "timeLabel": "The Indian Express reported at 08:04 IST",
+      "title": "Can a machine tell a circle from a square?",
+      "summary": "Singla told The Indian Express that a Class III lesson might start with a robot vacuum cleaner. By Classes VI to VIII, pupils can try teaching a computer to recognise pictures.",
+      "paragraphs": [
+        "The Central Board of Secondary Education introduced computational thinking and AI for Classes III to VIII in the 2026–27 school year. Its April circular lists spotting patterns among the skills children should develop.",
+        "Try our four-card experiment. Draw two red circles and two blue squares. Label the circles “yes” and the squares “no”. Ask someone to work out the rule. Now draw a blue circle. Should it get a “yes”?",
+        "If the rule is “pick circles”, yes. If the rule is “pick red”, no. Both rules scored four out of four on the first cards. The fifth card separates those two rules."
+      ],
+      "why": "A picture classifier could make the same mistake. To test whether it learned shape, keep the colour fixed and change the shape. A red square alongside a red circle gives you that test.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Drishti Jain interviews Rohika Singla about teaching AI in Gurugram",
+          "url": "https://indianexpress.com/article/delhi/cbse-ai-curriculum-gurugram-teacher-rohika-singla-chatgpt-classrooms-11029051/",
+          "dateLabel": "1 Jan 2027 · 08:04 IST"
+        },
+        {
+          "publisher": "CBSE",
+          "title": "Circular Acad-15/2026 on computational thinking and AI for Classes III to VIII",
+          "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/15_Circular_2026.pdf",
+          "dateLabel": "1 Apr 2026 · Curriculum background"
+        },
+        {
+          "publisher": "IBM",
+          "title": "What GPT stands for",
+          "url": "https://www.ibm.com/think/topics/gpt",
+          "dateLabel": "Background · Terminology"
+        }
+      ],
+      "sourceNote": "The classroom account comes from one teacher’s interview. The card exercise is an AIViceCity illustration. CBSE’s circular describes the programme."
+    }
+  ],
+  "published": "2027-01-01T09:05:00+05:30"
+}

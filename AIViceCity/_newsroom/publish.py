@@ -139,6 +139,8 @@ def item(post,path):
     if post.get("window"):entry["window"]=post["window"]
     if post["kind"] in NEWS:
         entry["stories"]=[{**{k:s[k] for k in ("id","title","summary","category")},"sourceCount":len(s.get("sources",[])),"timeLabel":s.get("timeLabel","")} for s in post["sections"]]
+    if post.get("corrections"):
+        entry["corrected"]=post["corrections"][-1]["date"]
     return entry
 def merged(items,entry):
     return sorted([x for x in items if x["path"]!=entry["path"]]+[entry],key=key,reverse=True)
