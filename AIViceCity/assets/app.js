@@ -97,6 +97,11 @@ async function archive(){
   if(panel)panel.hidden=hidden;
  }
  let recent=[],posts=null,page=1,loadSequence=0;const pageSize=15;
+ // A reader may already be tabbing through the fallback during a slow load.
+ const fallback=$("#archive-recent");
+ fallback?.addEventListener("focusout",event=>{
+  if(posts!==null && !fallback.contains(event.relatedTarget))fallback.hidden=true;
+ });
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
@@ -146,7 +151,7 @@ async function archive(){
    posts=data.entries;
    page=1;
    draw();
-   hidePanel("recent",true);
+   if(!fallback?.contains?.(document.activeElement))hidePanel("recent",true);
    hidePanel("pages",false);
    if(retrying && document.activeElement===document.body)focusResults();
   }catch(e){

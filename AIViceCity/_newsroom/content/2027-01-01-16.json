@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-01-16",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T16:00:00+05:30",
+  "windowEnd": "2027-01-01T17:00:00+05:30",
+  "window": "01 Jan 2027 · 16:00–17:00 IST",
+  "title": "Railways plans two Amrit Bharat trains a month in 2027",
+  "summary": "A daily Delhi–Howrah service via Gaya has won approval. In Karachi, Saim Ayub made 264 without losing his wicket. We break down where the runs came from.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 16:00–17:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "For travellers between Delhi and Howrah, the new year brings the prospect of another daily train. Railway Minister Ashwini Vaishnaw announced plans for 24 Amrit Bharat trains across India this year, The Indian Express reported on Friday.",
+  "sections": [
+    {
+      "id": "delhi-howrah",
+      "category": "India · Railways",
+      "timeLabel": "The Indian Express updated at 16:48 IST",
+      "title": "A daily overnight route from Anand Vihar to Howrah",
+      "summary": "Vaishnaw approved a daily Amrit Bharat Express linking Delhi’s Anand Vihar Terminal with Howrah. The proposed route covers about 1,436 km, with stops including Kanpur Central, Gaya, Dhanbad and Asansol.",
+      "paragraphs": [
+        "The proposed timetable has passengers leaving Delhi in the afternoon and reaching Howrah the next morning. In the other direction, an evening departure would put passengers in Delhi the following afternoon, according to The Financial Express.",
+        "What kind of train is it? The Railway Ministry says the current Amrit Bharat design is entirely non-air-conditioned, with 11 general coaches and eight sleeper coaches, plus a pantry and two coaches with space for luggage and passengers with disabilities."
+      ],
+      "why": "Approval gives passengers a route to watch. We could not verify a first departure date, a booking window or a fare for the daily service.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Minister’s annual plan and daily service approval",
+          "url": "https://indianexpress.com/article/india/railways-24-amrit-bharat-express-trains-2027-delhi-howrah-11029561/",
+          "dateLabel": "1 Jan 2027 · Updated 16:48 IST"
+        },
+        {
+          "publisher": "The Financial Express",
+          "title": "Proposed journeys in both directions",
+          "url": "https://www.financialexpress.com/business/railways-delhi-howrah-route-to-get-2-new-amrit-bharat-express-trains-check-routes-timings-stops-4423648/",
+          "dateLabel": "1 Jan 2027 · Updated 14:10 IST · Background"
+        },
+        {
+          "publisher": "Ministry of Railways",
+          "title": "Coach layout and amenities on existing trains",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356589&lang=2&reg=48",
+          "dateLabel": "29 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The annual target comes from The Indian Express’s account of the minister’s briefing. The Financial Express draws on earlier reporting by the same outlet. The ministry’s December release describes the existing fleet."
+    },
+    {
+      "id": "ayub-264",
+      "category": "Sport · Cricket",
+      "timeLabel": "IANS reported at 16:56 IST",
+      "title": "Saim Ayub scored 192 runs in boundaries alone",
+      "summary": "Twenty sixes and 18 fours accounted for 192 of Ayub’s unbeaten 264 against Ghani in Karachi. Even after taking out every one of those boundaries, the Kingsmen Academy opener still had 72 runs.",
+      "paragraphs": [
+        "Ayub faced 141 balls in the President’s Cup match. His opening stand with Mohammad Huraira was worth 228 runs. Kingsmen finished their 50 overs on 537 for four.",
+        "The score takes Ayub past Fakhar Zaman’s unbeaten 210 against Zimbabwe in 2018 for the highest List A innings by a Pakistani batter, according to IANS and India Today."
+      ],
+      "why": "The number 264 may sound familiar. Rohit Sharma made that many for India against Sri Lanka in 2014. Both innings count in List A cricket, but Ayub’s came in a domestic competition and Sharma’s in a one-day international.",
+      "sources": [
+        {
+          "publisher": "IANS",
+          "title": "Boundary count and first-innings partnerships",
+          "url": "https://ianslive.in/saim-ayub-breaks-pakistans-list-a-record-matches-rohit-sharmas-iconic-264--20270101165432",
+          "dateLabel": "1 Jan 2027 · 16:56 IST"
+        },
+        {
+          "publisher": "India Today",
+          "title": "Kingsmen’s total and earlier List A scores",
+          "url": "https://www.indiatoday.in/sports/cricket/story/saim-ayub-pakistan-list-a-record-kingsmen-academy-domestic-cricket-3073103-2027-01-01",
+          "dateLabel": "1 Jan 2027 · 15:17 IST · Earlier reporting"
+        }
+      ],
+      "sourceNote": "The time comes from the IANS sports index. This account covers the first innings only. AIViceCity calculated the boundary runs from the IANS breakdown."
+    }
+  ],
+  "published": "2027-01-01T17:58:17+05:30"
+}
