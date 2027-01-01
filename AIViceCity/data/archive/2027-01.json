@@ -2,6 +2,25 @@
   "month": "2027-01",
   "entries": [
     {
+      "title": "Iowa tried the same trick twice. Notre Dame won the Cotton Bowl 34–21",
+      "summary": "Iowa erased a 14-point deficit before a second fake punt gave Notre Dame a short route to the winning touchdown. The Irish will face Utah in the Sugar Bowl for a place in the US college football title game.",
+      "published": "2027-01-02T03:04:51+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-02/",
+      "window": "02 Jan 2027 · 02:00–03:00 IST",
+      "stories": [
+        {
+          "id": "second-fake-punt",
+          "title": "How a kick that never came changed the quarterfinal",
+          "summary": "A punt usually means giving up the ball in exchange for territory. On a fake punt, the kicking team tries to catch defenders dropping back to receive the kick. That can leave a runner room to pick up a first down and keep the ball.",
+          "category": "Sport · American football",
+          "sourceCount": 3,
+          "timeLabel": "One Foot Down published at 02:10 IST"
+        }
+      ]
+    },
+    {
       "title": "Quiet hour at the desk · 2 January, 01:00–02:00 IST",
       "summary": "We couldn’t verify a significant new report for this hour. Several original articles were inaccessible, so we held those leads.",
       "published": "2027-01-02T02:04:49+05:30",

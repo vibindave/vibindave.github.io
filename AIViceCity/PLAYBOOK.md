@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.38
+Version: 1.39
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -26,7 +26,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 12. For quiet hours, keep the note as the lead with an empty stories array. Check that Earlier headlines links to the most recent populated bulletin and shows its original coverage window alongside the story’s reporting label when available. Exercise consecutive quiet hours, an empty history and the return to regular coverage when changing the homepage.
 
-13. For hourly stories, write the card summary as a short opening paragraph that adds information to the headline. The publisher also displays it at the story anchor. Avoid repeating it in the body. When testing archive search, follow a summary-only match and verify that the matched text is visible in the destination section.
+13. For hourly stories, write the card summary as a short opening paragraph that adds information to the headline. The publisher also displays it at the story anchor. Avoid repeating it in the body. Include the key term readers would search for in the section title or summary. When testing archive search, follow a summary-only match and verify that the matched text is visible in the destination section.
 
 14. Run python3 AIViceCity/_newsroom/check_story_links.py after generating the edition. Include historical hourly pages and their linked explainers in partial checkouts. The check compares visible reporting labels with the archive and follows related explainer links across months. If a target fails, inspect the original published link and preserve existing anchors. For archive changes, test a story mentioning a different date from its coverage. A standalone day and month select hourly coverage or the publication date of other posts within the chosen publication month. Count edition rows only, excluding the empty state.
 

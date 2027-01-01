@@ -1,0 +1,49 @@
+{
+  "slug": "2027-01-02-02",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T02:00:00+05:30",
+  "windowEnd": "2027-01-02T03:00:00+05:30",
+  "window": "02 Jan 2027 · 02:00–03:00 IST",
+  "title": "Iowa tried the same trick twice. Notre Dame won the Cotton Bowl 34–21",
+  "summary": "Iowa erased a 14-point deficit before a second fake punt gave Notre Dame a short route to the winning touchdown. The Irish will face Utah in the Sugar Bowl for a place in the US college football title game.",
+  "notice": "Coverage · 02 Jan 2027 · 02:00–03:00 IST. LLM-generated bulletin. The time below marks publication of the match report in India’s time zone. The game took place on 1 January in Texas.",
+  "intro": "Cam Buffington found two ways to surprise Notre Dame. First he ran when the Irish expected a kick. Then he caught a pass meant for one of their receivers and ran it back for a touchdown. By the time Iowa tried the first trick again, the Irish were ready.",
+  "sections": [
+    {
+      "id": "second-fake-punt",
+      "category": "Sport · American football",
+      "timeLabel": "One Foot Down published at 02:10 IST",
+      "title": "How a kick that never came changed the quarterfinal",
+      "summary": "A punt usually means giving up the ball in exchange for territory. On a fake punt, the kicking team tries to catch defenders dropping back to receive the kick. That can leave a runner room to pick up a first down and keep the ball.",
+      "paragraphs": [
+        "Trailing 14–3 in the first half, Iowa lined up to punt on fourth down. Buffington ran deep into Notre Dame territory instead. The drive ended with a field goal worth three points. After half-time, his interception of a CJ Carr pass brought Iowa level at 21–21 with the extra point.",
+        "Then Notre Dame lost a fumble in its own half. Iowa had a chance to take the lead. This time the Irish stopped the fake and took possession on their own 44-yard line. Thirteen plays and 56 yards later, Carr found Elijah Burress for the touchdown that put Notre Dame ahead for good.",
+        "Spencer Porath kicked two more field goals, from 52 and 35 yards. Iowa never scored again."
+      ],
+      "why": "No. 3 Notre Dame now meets No. 2 Utah in the Sugar Bowl semifinal. Utah beat Miami 35–18 in the Fiesta Bowl to get there.",
+      "sources": [
+        {
+          "publisher": "One Foot Down",
+          "title": "Joshua Vowles on the two fake punts and the 13-play drive",
+          "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/88752/notre-dame-earns-a-tough-win-over-iowa-in-the-cotton-bowl-34-21-cfp-recap-nd",
+          "dateLabel": "1 Jan 2027 · 20:40 UTC · 2 Jan, 02:10 IST"
+        },
+        {
+          "publisher": "College Football Playoff",
+          "title": "Official Cotton Bowl final score and playoff results",
+          "url": "https://collegefootballplayoff.com/game-center/57",
+          "dateLabel": "1 Jan 2027 · Game date"
+        },
+        {
+          "publisher": "On3",
+          "title": "Daniel Hager’s play-by-play and semifinal matchup",
+          "url": "https://www.on3.com/news/notre-dame-defeats-iowa-to-win-cotton-bowl-clinch-cfp-semifinal-berth/",
+          "dateLabel": "1 Jan 2027 · Game coverage"
+        }
+      ],
+      "sourceNote": "One Foot Down covers Notre Dame. We checked the score against the playoff organiser and the key plays against On3. The accounts differ on the distance Iowa needed for a first down on the first fake, so we left that figure out. On3’s live entries lack a visible time zone, so we used the UTC timestamp on the recap."
+    }
+  ],
+  "published": "2027-01-02T03:04:51+05:30"
+}
