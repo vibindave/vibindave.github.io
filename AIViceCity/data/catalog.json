@@ -2,6 +2,25 @@
   "version": 1,
   "editions": [
     {
+      "title": "Paris turns the Arc de Triomphe into a screen as the Centre Pompidou turns 50",
+      "summary": "Paris put a tribute to the Centre Pompidou on its New Year programme. The museum has a colour code of its own. Here’s how to read the pipes, lifts and escalators.",
+      "published": "2027-01-01T06:01:17+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-01-04/",
+      "window": "01 Jan 2027 · 04:00–05:00 IST",
+      "stories": [
+        {
+          "id": "pompidou-colours",
+          "title": "Why the Centre Pompidou sends people along the red route",
+          "summary": "Paris scheduled a five-act projection on the Champs-Élysées for the final ten minutes before midnight. One scene was designed to salute the city’s landmarks, including the Centre Pompidou, which opened in 1977.",
+          "category": "Culture · France",
+          "sourceCount": 4,
+          "timeLabel": "The Guardian published the photographs at 04:33 IST"
+        }
+      ]
+    },
+    {
       "title": "S&P 500 ends 2026 up 6.1% despite four straight losing months",
       "summary": "Wall Street fell on the last trading day and finished ahead for the year. Mumbai did the reverse. The gap between the S&P 500 and the Sensex looks very different on those two clocks.",
       "published": "2027-01-01T04:02:31+05:30",

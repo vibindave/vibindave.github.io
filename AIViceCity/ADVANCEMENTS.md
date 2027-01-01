@@ -189,3 +189,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - The year-end bulletin appeared in RSS on 1 January with no explicit coverage window. Appended the IST window to hourly descriptions so readers can distinguish publication from coverage. Reverting the description change and regenerating the feed restores the old format.
 - Parsed all 26 items. Checked 22 hourly labels and unchanged launch and feature summaries. All 25 retained identifiers, publication times, titles, links and categories matched. Verified 33 story anchors, two guide links, monthly switching, AP and 03:36 searches, sitemap retention, metadata, disclosure, portfolio and duplicate rejection.
 - No matching issues or readership data. Feed readers may truncate descriptions or cache existing items. Check the first 50-item rollover for correct retention and ordering. No 02:00 edition was indexed, and the 03:00 bulletin covers only its own hour.
+
+## 1 Jan 2027 · 04:00–05:00 IST (v1.18)
+
+- Reported the Paris projection using the 04:33 photo entry and distinguished the planned tribute from what the captions confirm. Checked the colour code and historic listing with the Centre Pompidou.
+- The static masthead still showed 30 December 2026 before scripts ran. Replaced that fixed date with India Standard Time across the template, site pages and archive of posts. The existing script still supplies the current IST date. The exact header substitution is reversible.
+- Checked that reversing the substitution restores each prior post and the editorial page byte for byte. Tested the date script, both archive queries, 34 story links, two guide links, 27 feed entries, sitemap retention, disclosure, portfolio, metadata and duplicate refusal.
+- No related issues or audience measurements. Check the static header in future templates and watch for other dated fallback text when the calendar changes.

@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.17
+Version: 1.18
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -37,6 +37,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 17. When an existing explainer answers a reader’s next question, a section can include relatedGuide with the value slug#section-id. Fetch the guide’s source JSON and published HTML before rendering. Check the destination and its freshness, especially for dated schedules. Keep independent evidence in the source list. When changing archive JavaScript, refresh the script version in archive.html and test a previously loaded page after deployment.
 
 18. When changing the feed, verify the coverage window in each hourly description, including cross-midnight editions. Preserve publication times, item identifiers and links for retained entries. Compare feature and launch descriptions with their original summaries.
+
+19. Keep the masthead useful without JavaScript. Use a stable timezone label as the fallback for the current date. Test the header before and after scripts run and keep dated article metadata separate.
 
 ## Initial improvement backlog
 

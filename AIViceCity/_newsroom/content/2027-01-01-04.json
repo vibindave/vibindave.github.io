@@ -1,0 +1,54 @@
+{
+  "slug": "2027-01-01-04",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T04:00:00+05:30",
+  "windowEnd": "2027-01-01T05:00:00+05:30",
+  "window": "01 Jan 2027 · 04:00–05:00 IST",
+  "title": "Paris turns the Arc de Triomphe into a screen as the Centre Pompidou turns 50",
+  "summary": "Paris put a tribute to the Centre Pompidou on its New Year programme. The museum has a colour code of its own. Here’s how to read the pipes, lifts and escalators.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 04:00–05:00 IST. LLM-generated coverage. Check the linked sources.",
+  "intro": "Midnight in Paris came at 4:30 am in India. Three minutes later, The Guardian published Reuters photographs by Sarah Meyssonnier showing images projected onto the Arc de Triomphe.",
+  "sections": [
+    {
+      "id": "pompidou-colours",
+      "category": "Culture · France",
+      "timeLabel": "The Guardian published the photographs at 04:33 IST",
+      "title": "Why the Centre Pompidou sends people along the red route",
+      "summary": "Paris scheduled a five-act projection on the Champs-Élysées for the final ten minutes before midnight. One scene was designed to salute the city’s landmarks, including the Centre Pompidou, which opened in 1977.",
+      "paragraphs": [
+        "The Pompidou gives away some of its secrets from the street. Follow a blue line and you’re tracing the air conditioning. Green carries water. Yellow marks electricity. Red follows the people moving between floors on escalators and in lifts.",
+        "The building’s exposed pipes once earned it a mocking nickname, “Notre Dame of the Pipes”, according to the centre. On 23 October 2026, France listed the building and its public square as a historic monument."
+      ],
+      "why": "The listing came as the centre prepared for a major renovation. The engineering that once drew ridicule is now part of the architecture the project aims to preserve.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Sarah Meyssonnier’s Reuters photographs of the Arc de Triomphe",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "dateLabel": "31 Dec 2026 · 23:03 GMT / 04:33 IST on 1 Jan"
+        },
+        {
+          "publisher": "City of Paris",
+          "title": "The five acts and the planned anniversary tribute, in French",
+          "url": "https://www.paris.fr/evenements/le-feu-d-artifice-du-31-sur-les-champs-elysees-129226",
+          "dateLabel": "31 Dec 2026 · Programme"
+        },
+        {
+          "publisher": "Centre Pompidou",
+          "title": "A guide to the colours on the building",
+          "url": "https://www.centrepompidou.fr/en/centre-pompidou-is-transforming-itself/an-iconic-architecture",
+          "dateLabel": "Architecture · Background"
+        },
+        {
+          "publisher": "Centre Pompidou",
+          "title": "The historic listing and renovation project",
+          "url": "https://www.centrepompidou.fr/en/offer-to-professionals/press-area/inscription-du-centre-pompidou-au-titre-des-monuments-historiques",
+          "dateLabel": "23 Oct 2026 · Listing date"
+        }
+      ],
+      "sourceNote": "The photographs confirm the projection. The city’s programme describes the anniversary scene, which the photo captions do not identify separately."
+    }
+  ],
+  "published": "2027-01-01T06:01:17+05:30"
+}
