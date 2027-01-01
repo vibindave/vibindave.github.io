@@ -117,6 +117,7 @@ async function archive(){
   const pages=Math.max(1,Math.ceil(matching.length/pageSize));
   page=Math.min(page,pages);
   const rows=matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q));
+  let status=matching.length ? matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages : "0 results";
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
    // Offer only a confirmed full-window match. Leave the selected month alone.
@@ -126,6 +127,7 @@ async function archive(){
      const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
      const published=monthName(other.published);
      if(published!==monthName(monthEl.value+"-15T12:00:00Z")){
+      status="0 results this month. Link available for "+published+".";
       empty.textContent="This bulletin was published in "+published+". ";
       empty.append(link(htmlPath(other.path),"Read "+other.title+" →"));
      }
@@ -134,14 +136,19 @@ async function archive(){
    rows.push(empty);
   }
   replace(results,rows);
-  setText("#archive-count",matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages);prev.disabled=page===1;next.disabled=page===pages;}
+  // Announce the summary once, leaving the full list for readers to navigate.
+  const counter=$("#archive-count");
+  if(counter.textContent!==status)counter.textContent=status;
+  prev.disabled=page===1;
+  next.disabled=page===pages;
+ }
  async function load(retrying=false){
   const seq=++loadSequence;
   posts=null;
   prev.disabled=next.disabled=true;
-  setText("#archive-count","");
+  setText("#archive-count","Loading archive…");
   hidePanel("pages",true);
-  replace(results,[make("p","skeleton","Loading archive…")]);
+  replace(results,[]);
   try{
    const m=monthEl.value;
    if(!/^\d{4}-\d{2}$/.test(m))throw Error("Invalid month");
@@ -157,7 +164,8 @@ async function archive(){
   }catch(e){
    if(seq!==loadSequence)return;
    posts=null;
-   const error=make("p","archive-empty","Unable to load this month. ");
+   setText("#archive-count","Unable to load this month. Retry below or browse recent posts.");
+   const error=make("p","archive-empty");
    const retry=make("button","","Retry");
    retry.type="button";
    retry.addEventListener("click",()=>load(true));

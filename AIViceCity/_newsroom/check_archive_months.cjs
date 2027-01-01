@@ -48,6 +48,8 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
     assert(html.includes('id="archive-'+name+'" hidden'));
     field("#archive-"+name).hidden=true;
   }
+  assert.match(html,/id="archive-count" role="status"/);
+  assert.doesNotMatch(html,/id="archive-results"[^>]*aria-live/,"Full search results should not be announced on each keystroke");
   const recent=field("#archive-recent");
   assert(html.includes('<div id="archive-recent">'));
   assert(!html.includes("<noscript>"));
@@ -66,7 +68,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   queue.shift()(response({entries:entries("2027-01",16)}));
   await loading;
   assert(!recent.hidden,"A stale response hid the recent list");
-  assert.equal(results.children[0].className,"skeleton");
+  assert.equal(results.children.length,0);
   const december = entries("2026-12",16);
   december[0].window = "01 Dec 2026 · 10:00–11:00 IST";
   queue.shift()(response({entries:december}));
@@ -77,6 +79,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert.equal(month.value,"2026-12");
   assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
   assert.match(results.children[0].textContent,/January 2027/);
+  assert.match(count.textContent,/January 2027/);
   field("#archive-kind").value="satire";
   search.input();
   assert.equal(results.children[0].children.length,0);
@@ -90,6 +93,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.value = "Coverage 01 Dec 2026 · 10:00–12:00 IST";
   search.input();
   assert.equal(results.children[0].className,"archive-empty");
+  assert.equal(count.textContent,"0 results");
   search.value = "";
   search.input();
   assert.equal(results.children.length,15);
@@ -99,8 +103,8 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   const delayed = month.change();
   search.value = "Test";
   search.input();
-  assert.equal(results.children[0].className,"skeleton","A filter exposed stale results during loading");
-  assert.equal(count.textContent,"");
+  assert.equal(results.children.length,0,"A filter exposed stale results during loading");
+  assert.match(count.textContent,/Loading/);
   assert(next.disabled && prev.disabled);
   month.value = "2026-12";
   const latest = month.change();
@@ -116,7 +120,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   await failed;
   search.value = "2027-01";
   search.input();
-  assert.match(results.children[0].textContent,/Unable to load/);
+  assert.match(count.textContent,/Unable to load/);
   assert(!recent.hidden && field("#archive-pages").hidden);
   count.focused=false;
   const retry = results.children[0].children[0].click();
@@ -125,6 +129,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   await retry;
   assert.equal(results.children.length,2);
   assert.equal(count.focused,true);
+  assert.match(count.textContent,/2 results/);
   assert(next.disabled && prev.disabled);
   assert(recent.hidden && !field("#archive-pages").hidden);
   const broken=month.change();

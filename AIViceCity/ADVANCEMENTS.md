@@ -281,3 +281,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - A simulated reader focused a recent link during a retry. Finishing the request hid that link. The new regression test failed before the fix. Keep the list visible during keyboard use, including moves between recent links, until focus leaves after loading.
 - Passed delayed response, retry, focus, month and archive search checks, 50 story links, three guides, corrections, duplicate protection, 37 RSS entries, sitemap, structured data, disclosure and portfolio checks. No matching issues or audience metrics. Keyboard transitions were simulated. Test screen reader announcements next.
 - Rollback can restore the previous hide timing, remove the focus listener and update the matching test and archive script version. Preserve generated links.
+
+## 1 Jan 2027 · 18:00–19:00 IST (v1.31)
+
+- Paired the evening Chinakuri family interviews with earlier pumping reports. Separated the Delhi protest turnout from advance estimates and attributed allegations about recruitment. The 17:00 edition was absent at review. Kept the requested hour fixed.
+- Both the archive count and the entire redrawn list were live regions. The list could trigger long announcements on each keystroke. A single status now covers loading, counts, errors and cross-month hints. Unchanged count text stays in place. Named the results region for navigation.
+- The new markup assertion failed before the change. Passed search, empty results, cross-month, delayed response, focus, retry and correction checks plus 52 story links, three guides, 38 RSS items, sitemap, duplicate protection, structured data, portfolio and disclosure. No relevant GitHub issues or readership data. Speech output still needs a listening test.
+- Roll back markup, status updates and tests together if needed, retaining generated links and refreshing the archive script version.

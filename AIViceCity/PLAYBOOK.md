@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.30
+Version: 1.31
 Last updated: 2027-01-01
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -42,12 +42,14 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 20. Keep script-dependent article buttons hidden until their handlers are ready. Version the article script URL when changing this contract. Check the static WhatsApp and archive links, both edition copy buttons, story links, manual fallback and native sharing with and without browser support.
 
+21. Use the archive status for counts, loading, failures and cross-month hints. Keep full results outside live regions. Check empty searches, retry, delayed loads and navigation to the linked story. Distinguish markup checks from listening tests.
+
 ## Improvement backlog
 
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
 - Evaluate how to help readers find older cross-month editions outside the recent catalog without loading every monthly file.
-- Check whether the archive result count and the live results region announce duplicate information to screen readers.
+- Listen to archive search with a screen reader when available. Check typing, page changes and error recovery.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.
 - Check whether narrow feed previews still show enough of the headline after the fiction label.

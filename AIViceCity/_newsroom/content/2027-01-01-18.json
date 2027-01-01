@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-01-18",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T18:00:00+05:30",
+  "windowEnd": "2027-01-01T19:00:00+05:30",
+  "window": "01 Jan 2027 · 18:00–19:00 IST",
+  "title": "Outside a Bengal coal mine, the wait for missing miners stretches into 2027",
+  "summary": "Pumps restarted at Chinakuri after a methane buildup. Families described what the wait has cost them. In Delhi, relatives of Indians caught in the Russia–Ukraine war gathered to ask for help bringing them home.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 18:00–19:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "Subham has already given a blood sample to help identify his father, who was inside the Chinakuri mine when it exploded. Now he needs more time off work. He told The Indian Express he had gone to Dhanbad to ask his employer to extend his leave.",
+  "sections": [
+    {
+      "id": "chinakuri",
+      "category": "West Bengal · Mine rescue",
+      "timeLabel": "The Indian Express updated at 18:02 IST",
+      "title": "Why crews stopped pumping water out of Chinakuri No. 3",
+      "summary": "A check of the air above the water inside the mine near Asansol detected a pocket of methane. Crews stopped pumping on Thursday night and resumed on Friday after conditions improved, officials told PTI.",
+      "paragraphs": [
+        "The water itself blocks access. But draining it too quickly can spread dangerous gases and put rescue workers at risk of another explosion, Eastern Coalfields officials told The Indian Express.",
+        "The blast happened on 13 December. In interviews published on New Year’s Day, relatives described the strain of living between home and the mine. Balvinder Singh, a miner in Dhanbad, said he had been unable to return to work since his son was trapped."
+      ],
+      "why": "The pumps restarting marks a step towards reaching the missing miners. It gives families no timetable for when crews can reach them or confirm their identities.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Interviews with families and the risks of draining the mine",
+          "url": "https://indianexpress.com/article/cities/kolkata/bengal-asansol-chinakuri-mine-new-year-families-waiting-missing-coal-miners-11029359/",
+          "dateLabel": "1 Jan 2027 · Updated 18:02 IST"
+        },
+        {
+          "publisher": "PTI via India Today",
+          "title": "Air sampling and the restart of pumping",
+          "url": "https://www.indiatoday.in/amp/india/story/chinakuri-coal-mine-rescue-pumping-resumes-after-methane-gas-halt-ptag-3073017-2027-01-01",
+          "dateLabel": "1 Jan 2027 · Updated 14:23 IST · Background"
+        },
+        {
+          "publisher": "The New Indian Express",
+          "title": "Underground conditions and rescue teams",
+          "url": "https://www.newindianexpress.com/states/west-bengal/2027/Jan/01/dewatering-exercise-resumes-after-halt-over-methane-build-up-at-bengals-blast-hit-mine",
+          "dateLabel": "1 Jan 2027 · Earlier coverage"
+        }
+      ],
+      "sourceNote": "The evening update centres on the families. Earlier reports of the pumping operation draw on the same official accounts. We could not establish a final toll."
+    },
+    {
+      "id": "delhi-families",
+      "category": "Delhi · Overseas workers",
+      "timeLabel": "The Indian Express published at 18:27 IST",
+      "title": "Families in Delhi ask India to trace relatives who went to Russia for work",
+      "summary": "Around 40 families gathered at Ramlila Maidan on Friday to seek government help bringing relatives home from the Russia–Ukraine war, The Indian Express reported.",
+      "paragraphs": [
+        "Several families said agents promised civilian work or help with visas before their relatives ended up in military camps. Jitender, from Rajasthan, told the newspaper his brother had worked packing chocolates in Russia before being sent for military training against his will.",
+        "Ahead of the gathering, organiser Sujal Soni told The New Indian Express that families wanted officials to establish where each missing person was and arrange their safe return. Organisers planned the protest for 1–3 January."
+      ],
+      "why": "Tracing someone and securing their return are separate tasks. For families whose calls have gone unanswered, even confirmation of a relative’s location would answer a question they have been asking for weeks.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Friday interviews at Ramlila Maidan",
+          "url": "https://indianexpress.com/article/delhi/families-of-indians-trapped-in-russia-ukraine-war-protest-at-ramlila-maidan-seek-govt-help-11029716/",
+          "dateLabel": "1 Jan 2027 · 18:27 IST"
+        },
+        {
+          "publisher": "The New Indian Express",
+          "title": "Organisers’ requests and protest dates",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/families-of-indians-missing-in-russia-to-stage-three-day-protest-at-delhis-ramlila-maidan-from-january-1",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The attendance estimate comes from Friday’s on-site reporting. The earlier report described expected turnout. We could not independently verify the recruitment allegations or the whereabouts of individual workers."
+    }
+  ],
+  "published": "2027-01-01T19:04:49+05:30"
+}
