@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.36
+Version: 1.37
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -51,6 +51,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 24. Before publishing, run python3 AIViceCity/_newsroom/check_reporting_times.py with the draft JSON path. Compare flagged minutes with the original sources. Prefer a dated source label like “1 Jan 2027 · 15:34 UTC” and put optional conversions after the original. Unrecognised formats require manual review. This check compares labels only. Confirm the outlet, date, time zone and substance of the report directly.
 
 25. For a bulletin published after midnight, verify the visible Published label against datePublished and the time element. Compare the previous day’s coverage date with the archive and RSS. Keep the two dates explicit in newly rendered posts.
+
+26. On headline cards count source links. Explain shared reporting or ownership in the source note when it affects corroboration. For draft prices, distinguish the official summary from reported details and check any example against the correct base.
 
 ## Improvement backlog
 

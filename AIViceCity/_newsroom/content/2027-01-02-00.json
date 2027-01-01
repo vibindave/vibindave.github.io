@@ -1,0 +1,49 @@
+{
+  "slug": "2027-01-02-00",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T00:00:00+05:30",
+  "windowEnd": "2027-01-02T01:00:00+05:30",
+  "window": "02 Jan 2027 · 00:00–01:00 IST",
+  "title": "What could a traffic challan cost you at insurance renewal?",
+  "summary": "India proposes linking third-party motor premiums to traffic records. On a hypothetical ₹5,000 base premium, the reported draft puts ₹200 between a two-year clean record and six qualifying offences in a year.",
+  "notice": "Coverage · 02 Jan 2027 · 00:00–01:00 IST. LLM-generated bulletin. The reporting time refers to the newspaper article. The ministry announced the proposal on 1 January.",
+  "intro": "Imagine two riders renewing at the same ₹5,000 base rate. One pays ₹4,900. The other pays ₹5,100. That is how the proposed discounts and surcharges could work if the draft takes effect. The figures illustrate the arithmetic only.",
+  "sections": [
+    {
+      "id": "challan-premium",
+      "category": "India · Motor insurance explained",
+      "timeLabel": "The Financial Express published at 00:23 IST",
+      "title": "Which traffic records would change the price?",
+      "summary": "India’s road transport ministry wants insurers to check recorded traffic violations when pricing third-party cover. Under the proposal, the number of qualifying offences would determine the surcharge. The ministry will consider feedback before finalising the rules.",
+      "paragraphs": [
+        "The Indian Express reports that one clean year would earn a 1% discount at renewal and two consecutive clean years would earn 2%. One to five specified offences in a year would add 1%. A sixth would take the surcharge to 2%. The reported list includes speeding and riding without a helmet.",
+        "On that ₹5,000 example, a fifth qualifying offence would leave the renewal at ₹5,050. A sixth would add ₹50. The percentage applies to the third-party base premium, so applying it to a bill that also covers damage to your own vehicle would overstate the effect.",
+        "Buying a new vehicle raises a separate question. The ministry proposes extending third-party cover from three years to four for new private cars and from five to six for new two-wheelers. The Indian Express says the renewal adjustments would exclude those long-term rates."
+      ],
+      "why": "The ministry also proposes changing some base rates. Even a driver who qualifies for a discount could pay more than last year if the starting price rises enough.",
+      "sources": [
+        {
+          "publisher": "The Financial Express",
+          "title": "How the proposed renewal mechanism would work",
+          "url": "https://www.financialexpress.com/business/infrastructure/govt-proposes-challan-linked-motor-insurance-premiums/4424050/",
+          "dateLabel": "2 Jan 2027 · 00:23 IST"
+        },
+        {
+          "publisher": "Ministry of Road Transport and Highways via PIB",
+          "title": "Official proposal, longer policy terms and next steps",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358288&lang=2&reg=48",
+          "dateLabel": "1 Jan 2027 · 18:15 IST · Background"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Reported draft percentages and qualifying offences",
+          "url": "https://indianexpress.com/article/business/frequent-traffic-offenders-higher-insurance-premiums-11029945/",
+          "dateLabel": "1 Jan 2027 · 22:36 IST · Background"
+        }
+      ],
+      "sourceNote": "The ministry’s summary confirms the proposal but gives no percentage table. The two newspapers belong to the same group. We used The Indian Express’s account of the draft for the calculations and could not verify a final tariff or effective date."
+    }
+  ],
+  "published": "2027-01-02T01:07:30+05:30"
+}

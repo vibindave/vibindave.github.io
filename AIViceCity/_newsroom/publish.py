@@ -188,7 +188,7 @@ def render_front(catalog):
         url=story_path+"#"+story["id"]
         when=source["window"] if earlier else story.get("timeLabel","")
         count=int(story["sourceCount"])
-        sources="source" if count==1 else "sources"
+        sources="source link" if count==1 else "source links"
         cards.append(f'<article class="story"><div class="meta"><span class="label">{esc(story["category"])}</span>'
                      f'<span class="muted">{esc(when)}</span></div>'
                      f'<h3><a href="{url}">{esc(story["title"])}</a></h3><p>{esc(story["summary"])}</p>'
