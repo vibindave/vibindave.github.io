@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-01-19",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-01T19:00:00+05:30",
+  "windowEnd": "2027-01-01T20:00:00+05:30",
+  "window": "01 Jan 2027 · 19:00–20:00 IST",
+  "title": "Gurez avalanche inquiry to examine what happened to a village’s request for protection",
+  "summary": "Jammu and Kashmir’s chief minister says district officials sought urgent work before the avalanche. Also, why two official figures give different answers to how much faster India’s rail booking system could get.",
+  "notice": "Hourly bulletin for 01 Jan 2027 · 19:00–20:00 IST. LLM-generated coverage. Times refer to reporting. Check the linked sources.",
+  "intro": "On 26 November, residents raised concerns about avalanche protection in Gurez, Kashmir Life reports. Now investigators have a paper trail to follow. What did the district ask for, and what answer came back?",
+  "sections": [
+    {
+      "id": "gurez-inquiry",
+      "category": "Jammu and Kashmir · Accountability",
+      "timeLabel": "The Indian Express live update at 19:09 IST",
+      "title": "Forest department to examine handling of G.G. Sheikh proposal",
+      "summary": "Jammu and Kashmir Chief Minister Omar Abdullah said on Friday that the forest department had ordered an inquiry into an alleged refusal to clear avalanche protection work in G.G. Sheikh village in Gurez.",
+      "paragraphs": [
+        "Abdullah said Bandipora’s deputy commissioner had recommended urgent work and funding was being arranged. According to his account, the divisional forest officer turned down the proposal and suggested bringing it back the following year.",
+        "A separate problem emerged after the avalanche. Abdullah said a mobile outage delayed word reaching officials. He called for satellite phones to be made available closer to residents, at village level."
+      ],
+      "why": "The file could show who made each decision and when. Establishing whether the proposed work could have been finished in time or prevented harm would also require evidence about the site and the design.",
+      "sources": [
+        {
+          "publisher": "PTI via The Indian Express",
+          "title": "Inquiry announcement in the 19:09 live entry",
+          "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-live-updates-deaths-omar-abdullah-mehbooba-mufti-11028170/",
+          "dateLabel": "1 Jan 2027 · 19:09 IST"
+        },
+        {
+          "publisher": "Kashmir Life",
+          "title": "The district request and the communications outage",
+          "url": "https://kashmirlife.net/gurez-avalanche-dfo-to-be-attached-for-rejecting-urgent-mitigation-proposal-says-omar-abdullah-468286/",
+          "dateLabel": "1 Jan 2027 · 18:29 IST · Background"
+        }
+      ],
+      "sourceNote": "Both reports draw on Abdullah’s remarks. We could not verify the original file or obtain the officer’s account from these reports. The inquiry has yet to establish responsibility."
+    },
+    {
+      "id": "rail-bookings",
+      "category": "Railways · Numbers explained",
+      "timeLabel": "The Indian Express updated at 19:44 IST",
+      "title": "Can Indian Railways really process six times as many bookings?",
+      "summary": "Railway Minister Ashwini Vaishnaw expects the new reservation system to handle 1.5 lakh ticket bookings a minute by June, The Indian Express reported. The sixfold increase depends on where you start.",
+      "paragraphs": [
+        "Friday’s report puts current capacity at 25,000 tickets a minute. Divide the target of 150,000 by 25,000 and you get six. An August government briefing put the old system at 32,000. Use that figure and the same target works out to about 4.7 times as many bookings.",
+        "The reservation system also manages waiting lists and allocates seats. The ministry began moving trains to the upgraded system in August 2026. Friday’s figures describe a target for the rollout."
+      ],
+      "why": "Imagine 500 people trying to book the last 50 berths. A faster system could tell them the outcome sooner. It still has only 50 berths to assign.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "The minister’s booking target and rollout timeline",
+          "url": "https://indianexpress.com/article/business/railways-2027-plans-24-amrit-bharat-trains-overhaul-of-passenger-reservation-system-11029782/",
+          "dateLabel": "1 Jan 2027 · Updated 19:44 IST"
+        },
+        {
+          "publisher": "Press Information Bureau",
+          "title": "Earlier capacity estimate and phased transition",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295409&lang=11&reg=6",
+          "dateLabel": "6 Aug 2026 · Background"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "How the system assigns seats and handles waitlists",
+          "url": "https://indianexpress.com/article/india/railways-new-passenger-reservation-system-may-15-11029497/",
+          "dateLabel": "1 Jan 2027 · Updated 16:13 IST · Background"
+        }
+      ],
+      "sourceNote": "The two newspaper reports cover the same briefing. We calculated both ratios using Friday’s target. The sources do not explain the different starting figures or provide an independent speed test."
+    }
+  ],
+  "published": "2027-01-01T21:00:32+05:30"
+}

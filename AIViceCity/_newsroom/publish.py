@@ -61,6 +61,8 @@ def validate(post):
             require(re.search(r"\bfiction\b",post[field],re.I),f"Satire must say fiction in {field}")
     seen=set()
     for section in sections:
+        if post["kind"]=="hourly":
+            require(nonempty(section.get("timeLabel")),"Hourly stories require a reporting timeLabel")
         for f in ("id","title","category","summary"):
             require(nonempty(section.get(f)),f"Missing section {f}")
         require(SLUG.fullmatch(section["id"]) and section["id"] not in seen,"Invalid or repeated section ID")
