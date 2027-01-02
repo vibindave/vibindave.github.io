@@ -161,6 +161,25 @@ async function archive(){
      for(const post of pair)empty.append(make("br"),link(htmlPath(post.path),post.window+" — "+post.title+" →"));
     }
    }
+   // A date can outlive the recent catalog. Only fetch on an explicit choice.
+   const date=archiveDate(day || q);
+   if(!empty.children?.length && date?.[3]){
+    const month="jan feb mar apr may jun jul aug sep oct nov dec".split(" ").indexOf(date[2].slice(0,3));
+    const target=date[3]+"-"+String(month+1).padStart(2,"0");
+    const option=Array.from(monthEl.options).find(o=>o.value===target);
+    const lastDay=new Date(Date.UTC(Number(date[3]),month+1,0)).getUTCDate();
+    if(option && target!==monthEl.value && Number(date[1])<=lastDay){
+     status="0 results this month. You can search "+option.textContent+".";
+     empty.textContent="Keep your search and change the publication month. ";
+     const change=make("button","","Search "+option.textContent);
+     change.type="button";
+     change.addEventListener("click",()=>{
+      monthEl.value=target;
+      return load(true);
+     });
+     empty.append(change);
+    }
+   }
    rows.push(empty);
   }
   replace(results,rows);

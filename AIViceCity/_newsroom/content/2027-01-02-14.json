@@ -1,0 +1,75 @@
+{
+  "slug": "2027-01-02-14",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T14:00:00+05:30",
+  "windowEnd": "2027-01-02T15:00:00+05:30",
+  "window": "02 Jan 2027 · 14:00–15:00 IST",
+  "title": "Dubai raises injury count to 12 after debris kills an Indian national",
+  "summary": "Dubai officials revised the toll from the Nad Al Sheba incident. At sea, US officials and tanker owners told The Wall Street Journal that the US military had paused guidance for ships crossing the Strait of Hormuz.",
+  "notice": "Coverage · 02 Jan 2027 · 14:00–15:00 IST. LLM-generated bulletin. Times refer to individual news reports. The Dubai incident and the first accounts of the shipping disruption predate this hour.",
+  "intro": "Two updates from the Gulf. In Dubai, officials have given a fuller account of who was hurt. In the Strait of Hormuz, US officials have described what it would take for military guidance to resume.",
+  "sections": [
+    {
+      "id": "dubai-injuries",
+      "category": "UAE · Dubai",
+      "timeLabel": "The Guardian live entry at 14:44 IST",
+      "title": "Dubai reports 12 injured in Nad Al Sheba, up from two",
+      "summary": "The Dubai Media Office says the injured include citizens of India, Nepal and Pakistan. One Indian national died when debris from an air defence interception fell on a building.",
+      "paragraphs": [
+        "The earlier count of two came from the same office. The revised figure covers the same incident, bringing the total to one person killed and 12 others injured.",
+        "The reports do not say how many of the injured came from each country or describe their condition."
+      ],
+      "earlierStory": "2027-01-02-10#nad-al-sheba",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live entry on the revised injury count",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b38bec48f0848269f6e7692",
+          "dateLabel": "2 Jan 2027 · 09:14 GMT · 14:44 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Dubai Media Office revises its initial figures",
+          "url": "https://www.reuters.com/world/asia-pacific/one-killed-12-injured-by-debris-air-defence-interception-dubai-media-office-says-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · Earlier report"
+        }
+      ],
+      "sourceNote": "Both outlets cite the Dubai Media Office. The time marks the Guardian entry, not the first release of the revised figures."
+    },
+    {
+      "id": "hormuz-guidance",
+      "category": "World · Shipping",
+      "timeLabel": "The Wall Street Journal dispatch at 14:27 IST",
+      "title": "US pauses guidance for ships crossing Hormuz, officials tell the Journal",
+      "summary": "US officials and European tanker owners told The Wall Street Journal that the military had stopped guiding vessels through the Strait of Hormuz. Officials said the US would assess the threat to shipping before resuming.",
+      "paragraphs": [
+        "The US Navy had been helping tankers follow a narrow passage off Oman where mines had been cleared, the Journal reported. Bloomberg had earlier reported a suspension of security support, citing people involved in oil and gas shipments.",
+        "In a separate advisory, UK Maritime Trade Operations warned that electronic interference could disrupt navigation and communications in the strait. That warning concerns the equipment crews rely on during a crossing."
+      ],
+      "why": "A pause in US assistance leaves open whether individual ships are still making the passage. These reports establish neither a closure of the strait nor a date for guidance to resume.",
+      "sources": [
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "US officials and tanker owners describe the pause",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-navy-suspends-guidance-for-tankers-crossing-hormuz-XKtFk8H7x6XE9nAPQaqQ",
+          "dateLabel": "2 Jan 2027 · 08:57 UTC · 14:27 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Earlier Bloomberg reporting on support for shipping companies",
+          "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · 08:21 UTC · 13:51 IST"
+        },
+        {
+          "publisher": "UK Maritime Trade Operations",
+          "title": "Advisory 003-27 on electronic interference in the strait (PDF)",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf?rev=71b4e0d574a64f0b9e7d06acbb3c5759#page=1",
+          "dateLabel": "2 Jan 2027 · Advisory"
+        }
+      ],
+      "sourceNote": "US Central Command had yet to respond to the Journal when it published. The UK advisory addresses conditions at sea and does not confirm the US decision."
+    }
+  ],
+  "published": "2027-01-02T15:04:02+05:30"
+}

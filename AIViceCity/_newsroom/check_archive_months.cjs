@@ -187,5 +187,26 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert(!recent.hidden,"Tabbing between recent links hid them");
   recent.focusout({relatedTarget:search});
   assert(recent.hidden,"Fallback remained after focus left");
+  document.activeElement=document.body;
+  for(const query of ["30 Dec", "30 Dec 2025", "31 Feb 2026", "30 Dec 2026 · 22:00–00:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children[0].children.length,0,query);
+  }
+  for(const query of ["30 December 2026", "30 Dec 2026 22:00", "30 Dec 2026 · 22:00–23:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children[0].children[0].textContent,"Search December 2026");
+    assert.equal(month.value,"2027-01");
+    assert.equal(queue.length,0);
+  }
+  count.focused=false;
+  const switched=results.children[0].children[0].click();
+  assert.equal(month.value,"2026-12");
+  queue.shift()(response({entries:[{...entries("2026-12",1)[0],window:"30 Dec 2026 · 22:00–23:00 IST"}]}));
+  await switched;
+  assert.match(count.textContent,/1 result/);
+  assert(count.focused);
+  assert.equal(search.value,"30 Dec 2026 · 22:00–23:00 IST");
   console.log("Archive month and fallback tests passed");
 })().catch(error=>{console.error(error);process.exitCode=1;});

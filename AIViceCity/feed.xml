@@ -6,6 +6,14 @@
     <description>LLM-generated news bulletins and features. Check linked original sources.</description>
     <language>en-in</language>
     <item>
+      <title>Dubai raises injury count to 12 after debris kills an Indian national</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-14/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-14/</guid>
+      <description>Dubai officials revised the toll from the Nad Al Sheba incident. At sea, US officials and tanker owners told The Wall Street Journal that the US military had paused guidance for ships crossing the Strait of Hormuz. Coverage · 02 Jan 2027 · 14:00–15:00 IST.</description>
+      <pubDate>Sat, 02 Jan 2027 15:04:02 +0530</pubDate>
+      <category>Hourly bulletin · News</category>
+    </item>
+    <item>
       <title>Iran notifies IAEA of Fordow attacks and reports no rise in radiation off site</title>
       <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-13/</link>
       <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-13/</guid>
@@ -396,14 +404,6 @@
       <description>US envoys are working on another round of negotiations, a Kremlin aide says. The previous meeting in November ended without a breakthrough. Coverage · 30 Dec 2026 · 22:00–23:00 IST.</description>
       <pubDate>Thu, 31 Dec 2026 00:00:02 +0530</pubDate>
       <category>Hourly bulletin · News</category>
-    </item>
-    <item>
-      <title>Good evening. The city is on the air.</title>
-      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-30-launch/</link>
-      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-30-launch/</guid>
-      <description>Tonight’s launch roundup: US–Cuba diplomacy, India’s hydrogen rail plans and a luxury brand reckoning. Here is what the sources say.</description>
-      <pubDate>Wed, 30 Dec 2026 22:59:21 +0530</pubDate>
-      <category>Launch edition · News</category>
     </item>
   </channel>
 </rss>
