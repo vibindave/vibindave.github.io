@@ -1,0 +1,76 @@
+{
+  "slug": "2027-01-02-07",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T07:00:00+05:30",
+  "windowEnd": "2027-01-02T08:00:00+05:30",
+  "window": "02 Jan 2027 · 07:00–08:00 IST",
+  "title": "Who gains most from Mumbai Metro’s first line?",
+  "summary": "An interview with two economists explains why the answer changes when families can move house. In Jerusalem, a correspondent reported another alert and explosions.",
+  "notice": "Coverage · 02 Jan 2027 · 07:00–08:00 IST. LLM-generated bulletin. Times refer to published reports. The Mumbai studies appeared in 2026.",
+  "intro": "Imagine taking a cheaper flat farther from the office and still getting to work at the same time. A stopwatch would show zero minutes saved. How much credit should the Metro get for the lower rent?",
+  "sections": [
+    {
+      "id": "mumbai-metro",
+      "category": "India · Transport",
+      "timeLabel": "The Indian Express interview published at 07:16 IST",
+      "title": "How a wider choice of homes changes the value of Line 1",
+      "summary": "Lower-income households stand to gain more over time from Mumbai’s Versova–Andheri–Ghatkopar line, economists Palak Suri and Maureen Cropper explained in The Indian Express. A calculation based on existing commutes favours higher earners.",
+      "paragraphs": [
+        "Start with everyone living at the same address as before. The researchers put a higher rupee value on the time that better-paid workers save. Then let households choose a new address. A family that once had to live within walking distance of work can look along the railway for a larger or cheaper home.",
+        "In the economists’ model, allowing households to move made the estimated total benefit more than ten times as large. The researchers used survey responses to estimate those choices. They did not track families through a decade of moves."
+      ],
+      "why": "A station can also push up the price of living nearby. In a separate study, the same authors found that assessed residential and commercial values within a kilometre of the line rose 6% to 8% relative to areas one to three kilometres away after it opened. Those figures measure assessed values, not rent bills.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Sabah Virani interviews the two economists about Line 1",
+          "url": "https://indianexpress.com/article/cities/mumbai/mumbai-metro-rich-first-poor-won-11030134/",
+          "dateLabel": "2 Jan 2027 · 07:16 IST"
+        },
+        {
+          "publisher": "Journal of Development Economics",
+          "title": "Household choices and the value of commuting time",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304387826001227",
+          "dateLabel": "September 2026 · Research"
+        },
+        {
+          "publisher": "Regional Science and Urban Economics",
+          "title": "Assessed property values around the corridor",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0166046226000724",
+          "dateLabel": "September 2026 · Research"
+        }
+      ],
+      "sourceNote": "The new reporting is the interview. Both papers are by Suri and Cropper and examine different outcomes. Neither predicts what an individual tenant will save."
+    },
+    {
+      "id": "jerusalem-alert",
+      "category": "World · Middle East",
+      "timeLabel": "Reports at 07:10 and 07:58 IST",
+      "title": "Another alert in Jerusalem as Israel reports more launches from Iran",
+      "summary": "The Guardian’s Jason Burke reported hearing explosions after a fresh alert in Jerusalem. Israel’s military had earlier reported detecting more launches from Iran towards central Israel and the Jerusalem area.",
+      "paragraphs": [
+        "The Times of Israel published the military’s account at 07:10 IST. Burke’s dispatch came 48 minutes later. The reports do not establish that the sounds he heard came from that particular wave of missiles.",
+        "Burke also cited emergency services reporting minor injuries as people hurried to shelter during the attacks. His account did not specify how many of those injuries occurred in Jerusalem."
+      ],
+      "why": "An alert tells residents that a threat has been detected. Sounds alone cannot establish whether a missile was intercepted or struck the ground.",
+      "earlierStory": "2027-01-02-05#missile-alerts",
+      "sources": [
+        {
+          "publisher": "The Times of Israel",
+          "title": "Emanuel Fabian reports the military’s announcement",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-fires-additional-missiles-this-time-targeting-jerusalem-area/",
+          "dateLabel": "2 Jan 2027 · 03:40 Jerusalem time · 07:10 IST"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Jason Burke’s account from Jerusalem",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b385d8d8f08571f4744e86b",
+          "dateLabel": "1 Jan 2027 · 21:28 EST · 2 Jan, 07:58 IST"
+        }
+      ],
+      "sourceNote": "The launch assessment comes from Israel’s military. The correspondent independently reported the alert and sounds. We could not verify impact sites or an injury count."
+    }
+  ],
+  "published": "2027-01-02T08:06:02+05:30"
+}

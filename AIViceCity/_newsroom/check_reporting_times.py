@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 
 IST = timezone(timedelta(hours=5, minutes=30))
 ZONES = {"IST": IST, "GMT": timezone.utc, "UTC": timezone.utc,
+         "Jerusalem time": ZoneInfo("Asia/Jerusalem"),
          "EST": timezone(timedelta(hours=-5)), "EDT": timezone(timedelta(hours=-4)),
          "Nicosia time": ZoneInfo("Asia/Nicosia"), "Beijing time": ZoneInfo("Asia/Shanghai")}
 CLOCK = r"(?:[01]\d|2[0-3]):[0-5]\d"
