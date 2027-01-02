@@ -2,6 +2,33 @@
   "month": "2027-01",
   "entries": [
     {
+      "title": "Cyprus reports two interceptions after Akrotiri evacuation order",
+      "summary": "Cyprus says a third object fell into the sea. In Chennai, IIT Madras has two different closing dates for Shaastra and its public lab visits.",
+      "published": "2027-01-02T21:00:07+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-19/",
+      "window": "02 Jan 2027 · 19:00–20:00 IST",
+      "stories": [
+        {
+          "id": "cyprus-interceptions",
+          "title": "Three objects, two interceptions and one fall into the sea",
+          "summary": "Cypriot government spokesman Konstantinos Letymbiotis said British base authorities had briefed him on three aerial threats near Akrotiri. Two objects were intercepted and the third fell into the sea.",
+          "category": "World · Cyprus",
+          "sourceCount": 2,
+          "timeLabel": "The Guardian reported at 19:40 IST"
+        },
+        {
+          "id": "shaastra",
+          "title": "Shaastra runs until 6 January. The IIT Madras open house ends two days earlier",
+          "summary": "IIT Madras plans 80 events and 130 stalls at its student-run technology festival in Chennai, PTI reported on Saturday. The 28th edition takes its theme from motorsport.",
+          "category": "India · Technology",
+          "sourceCount": 2,
+          "timeLabel": "PTI published via Hindustan Times at 19:27 IST"
+        }
+      ]
+    },
+    {
       "title": "Cyprus orders evacuation of Akrotiri village near British airbase",
       "summary": "After explosions in the Limassol district, local authorities ordered residents to leave Akrotiri village. Cyprus offered temporary accommodation.",
       "published": "2027-01-02T19:57:58+05:30",

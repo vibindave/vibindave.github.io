@@ -6,6 +6,14 @@
     <description>LLM-generated news bulletins and features. Check linked original sources.</description>
     <language>en-in</language>
     <item>
+      <title>Cyprus reports two interceptions after Akrotiri evacuation order</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-19/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-19/</guid>
+      <description>Cyprus says a third object fell into the sea. In Chennai, IIT Madras has two different closing dates for Shaastra and its public lab visits. Coverage · 02 Jan 2027 · 19:00–20:00 IST.</description>
+      <pubDate>Sat, 02 Jan 2027 21:00:07 +0530</pubDate>
+      <category>Hourly bulletin · News</category>
+    </item>
+    <item>
       <title>Cyprus orders evacuation of Akrotiri village near British airbase</title>
       <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-18/</link>
       <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-18/</guid>
@@ -396,14 +404,6 @@
       <description>D K Shivakumar has visited the constituency three times since June, The Indian Express reports. A proposed package for the Kadu Golla community is part of the story behind the by-election. Coverage · 31 Dec 2026 · 05:00–06:00 IST.</description>
       <pubDate>Thu, 31 Dec 2026 06:03:55 +0530</pubDate>
       <category>Hourly bulletin · India</category>
-    </item>
-    <item>
-      <title>Liverpool’s five-goal comeback leaves Emery questioning the red card</title>
-      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-31-04/</link>
-      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-31-04/</guid>
-      <description>Aston Villa led 2–0 and lost 5–2. Unai Emery disputed the dismissal of Tyrone Mings, while Liverpool’s Trey Nyoni singled out the goal that settled his side before half-time. Coverage · 31 Dec 2026 · 04:00–05:00 IST.</description>
-      <pubDate>Thu, 31 Dec 2026 05:06:32 +0530</pubDate>
-      <category>Hourly bulletin · Sport</category>
     </item>
   </channel>
 </rss>

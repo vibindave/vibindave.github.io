@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "Cyprus reports two interceptions after Akrotiri evacuation order",
+      "summary": "Cyprus says a third object fell into the sea. In Chennai, IIT Madras has two different closing dates for Shaastra and its public lab visits.",
+      "published": "2027-01-02T21:00:07+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-19/",
+      "window": "02 Jan 2027 · 19:00–20:00 IST",
+      "stories": [
+        {
+          "id": "cyprus-interceptions",
+          "title": "Three objects, two interceptions and one fall into the sea",
+          "summary": "Cypriot government spokesman Konstantinos Letymbiotis said British base authorities had briefed him on three aerial threats near Akrotiri. Two objects were intercepted and the third fell into the sea.",
+          "category": "World · Cyprus",
+          "sourceCount": 2,
+          "timeLabel": "The Guardian reported at 19:40 IST"
+        },
+        {
+          "id": "shaastra",
+          "title": "Shaastra runs until 6 January. The IIT Madras open house ends two days earlier",
+          "summary": "IIT Madras plans 80 events and 130 stalls at its student-run technology festival in Chennai, PTI reported on Saturday. The 28th edition takes its theme from motorsport.",
+          "category": "India · Technology",
+          "sourceCount": 2,
+          "timeLabel": "PTI published via Hindustan Times at 19:27 IST"
+        }
+      ]
+    },
+    {
       "title": "Cyprus orders evacuation of Akrotiri village near British airbase",
       "summary": "After explosions in the Limassol district, local authorities ordered residents to leave Akrotiri village. Cyprus offered temporary accommodation.",
       "published": "2027-01-02T19:57:58+05:30",
@@ -1146,33 +1173,6 @@
           "category": "Sport · Premier League",
           "sourceCount": 2,
           "timeLabel": "Reaction reported at 04:12 and 04:30 IST"
-        }
-      ]
-    },
-    {
-      "title": "Russia and Ukraine enter a 48-hour New Year ceasefire",
-      "summary": "The truce took effect at 02:31 IST. Its terms extend to the Black Sea. In London, Arsenal held on to beat Fulham 2–1 and move six points clear.",
-      "published": "2026-12-31T03:58:17+05:30",
-      "kind": "hourly",
-      "category": "Hourly bulletin · News",
-      "path": "posts/2026-12-31-02/",
-      "window": "31 Dec 2026 · 02:00–03:00 IST",
-      "stories": [
-        {
-          "id": "new-year-truce",
-          "title": "The truce runs through New Year’s Day in Ukraine",
-          "summary": "The 48-hour pause is due to end at 02:31 IST on 2 January. Whether both sides are observing it across the front remains unverified.",
-          "category": "World · Ukraine",
-          "sourceCount": 3,
-          "timeLabel": "Levant Today report at 02:56 IST"
-        },
-        {
-          "id": "fulham-arsenal",
-          "title": "Arsenal hold on at Fulham and go six points clear",
-          "summary": "The 2–1 lead in our half-time report became the final score at Craven Cottage. Fulham have now gone ten league games without a win.",
-          "category": "Sport · Premier League",
-          "sourceCount": 2,
-          "timeLabel": "Full-time report at 02:55 IST"
         }
       ]
     }

@@ -115,6 +115,15 @@ function archiveMonthsForDate(date){
   next:Number(date[1])===lastDay?new Date(Date.UTC(Number(date[3]),month+1,1)).toISOString().slice(0,7):null
  };
 }
+// Convert dates and hourly IDs copied from permalinks to the archive's IST syntax.
+function archiveQuery(value){
+ const raw=value.trim().toLowerCase();
+ const iso=raw.match(/^(\d{4})-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])(?:-([01]\d|2[0-3])|\s+((?:[01]\d|2[0-3]):[0-5]\d(?:\s+ist)?))?$/);
+ if(!iso)return raw;
+ const [,year,month,day,hour,time]=iso;
+ const name="jan feb mar apr may jun jul aug sep oct nov dec".split(" ")[Number(month)-1];
+ return day+" "+name+" "+year+(hour?" "+hour+":00":time?" "+time:"");
+}
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
@@ -131,7 +140,7 @@ async function archive(){
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
-  const raw=searchEl.value.trim().toLowerCase(),kind=kindEl.value;
+  const raw=archiveQuery(searchEl.value),kind=kindEl.value;
   // Accept copied homepage and archive labels. Keep both ends of a range.
   const label=raw.match(/^(?:coverage\s*(?:·\s*)?)?(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s*·\s*(\d{2}:\d{2})(?:\s*[–-]\s*(\d{2}:\d{2}))?(?:\s+ist)?$/);
   const range=label?.[3] && archiveDate(label[1]);

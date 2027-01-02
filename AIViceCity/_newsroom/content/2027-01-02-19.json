@@ -1,0 +1,68 @@
+{
+  "slug": "2027-01-02-19",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "published": "2027-01-02T21:00:07+05:30",
+  "windowStart": "2027-01-02T19:00:00+05:30",
+  "windowEnd": "2027-01-02T20:00:00+05:30",
+  "window": "02 Jan 2027 · 19:00–20:00 IST",
+  "notice": "Coverage · 02 Jan 2027 · 19:00–20:00 IST. LLM-generated bulletin. Times refer to reporting. Earlier background and later corroboration are labelled.",
+  "title": "Cyprus reports two interceptions after Akrotiri evacuation order",
+  "summary": "Cyprus says a third object fell into the sea. In Chennai, IIT Madras has two different closing dates for Shaastra and its public lab visits.",
+  "intro": "The first reports from Akrotiri described what residents heard and where they were told to go. Cyprus has now given an account of what happened in the air.",
+  "sections": [
+    {
+      "id": "cyprus-interceptions",
+      "category": "World · Cyprus",
+      "timeLabel": "The Guardian reported at 19:40 IST",
+      "title": "Three objects, two interceptions and one fall into the sea",
+      "summary": "Cypriot government spokesman Konstantinos Letymbiotis said British base authorities had briefed him on three aerial threats near Akrotiri. Two objects were intercepted and the third fell into the sea.",
+      "paragraphs": [
+        "The account followed an order to evacuate Akrotiri village after explosions were heard in the Limassol district. The village sits beside a British airbase.",
+        "The Guardian placed the interceptions over the base. In a later report, Reuters said the spokesperson had given no precise location and had not identified who carried out the interceptions. Those details remain unclear."
+      ],
+      "earlierStory": "2027-01-02-18#akrotiri",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Dispatch on the briefing from British base authorities",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b39051e8f08571f4744eacf",
+          "dateLabel": "2 Jan 2027 · 09:10 EST · 19:40 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "What the Cypriot spokesperson confirmed about the three objects",
+          "url": "https://www.reuters.com/world/middle-east/cyprus-intercepts-aerial-threats-amid-iran-conflict-orders-evacuation-near-uk-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · Later corroboration"
+        }
+      ],
+      "sourceNote": "Both reports rely on the same government account. The reporting time does not establish when the interceptions took place."
+    },
+    {
+      "id": "shaastra",
+      "category": "India · Technology",
+      "timeLabel": "PTI published via Hindustan Times at 19:27 IST",
+      "title": "Shaastra runs until 6 January. The IIT Madras open house ends two days earlier",
+      "summary": "IIT Madras plans 80 events and 130 stalls at its student-run technology festival in Chennai, PTI reported on Saturday. The 28th edition takes its theme from motorsport.",
+      "paragraphs": [
+        "For anyone hoping to see the research labs, the key date is Monday, 4 January. That is the final day of the Institute Open House. In its November invitation, IIT Madras listed access to more than 100 labs and live demonstrations of student and faculty projects.",
+        "The institute gave 30 November as the registration deadline for those visits. The longer festival schedule does not establish whether visitors without a booking can enter the labs."
+      ],
+      "sources": [
+        {
+          "publisher": "PTI via Hindustan Times",
+          "title": "Festival dates and programme announced by IIT Madras",
+          "url": "https://www.hindustantimes.com/cities/others/iit-madras-28th-edition-of-shaastra-tech-fest-to-be-held-from-jan-2-101798898236910.html",
+          "dateLabel": "2 Jan 2027 · 19:27 IST"
+        },
+        {
+          "publisher": "IIT Madras",
+          "title": "Earlier open house invitation, laboratory access and registration deadline",
+          "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-invites-public-institute-open-house-2027-2-4-jan",
+          "dateLabel": "16 Nov 2026 · Background"
+        }
+      ],
+      "sourceNote": "PTI cites IIT Madras. The figures describe the planned festival programme. The earlier invitation covers only the open house."
+    }
+  ]
+}

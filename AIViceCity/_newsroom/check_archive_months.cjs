@@ -88,24 +88,28 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.value="34–21";
   search.input();
   assert.equal(results.children[0].children.at(-1).href,december[1].path);
-  for (const query of ["31 Dec 23:00","31 Dec 2025 23:00","31 Dec 2026 23:01","31 Dec 2026 · 23:00–01:00 IST"]){
+  for (const query of ["2026-12-31-24","2026-12-32","2026-13-31","2026-12-31-23-extra","31 Dec 23:00","31 Dec 2025 23:00","31 Dec 2026 23:01","31 Dec 2026 · 23:00–01:00 IST"]){
     search.value=query;
     search.input();
     assert.equal(count.textContent,"0 results");
     assert.equal(results.children[0].children.length,0);
   }
-  search.value = "31 December 2026 23:53 IST";
-  search.input();
-  assert.match(count.textContent,/Links available for January 2027/);
-  assert.deepEqual(Array.from(results.children[0].children).filter(n=>n.href).map(n=>n.href),
-    ["posts/2027-01-0/#streets","posts/2027-01-0/#second"]);
-  assert.match(results.children[0].children[0].textContent,/23:53 IST/);
-  assert.equal(month.value,"2026-12");
-  assert.equal(queue.length,0);
-  search.value = "31 December 2026 23:00 IST";
-  search.input();
-  assert.match(count.textContent,/January 2027/);
-  assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
+  for(const query of ["2026-12-31 23:53 IST","31 December 2026 23:53 IST"]){
+    search.value = query;
+    search.input();
+    assert.match(count.textContent,/Links available for January 2027/);
+    assert.deepEqual(Array.from(results.children[0].children).filter(n=>n.href).map(n=>n.href),
+      ["posts/2027-01-0/#streets","posts/2027-01-0/#second"]);
+    assert.match(results.children[0].children[0].textContent,/23:53 IST/);
+    assert.equal(month.value,"2026-12");
+    assert.equal(queue.length,0);
+  }
+  for(const query of ["2026-12-31-23","31 December 2026 23:00 IST"]){
+    search.value = query;
+    search.input();
+    assert.match(count.textContent,/January 2027/);
+    assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
+  }
   search.value = "Coverage · 31 Dec 2026 · 23:00–00:00 IST";
   search.input();
   assert.equal(month.value,"2026-12");
