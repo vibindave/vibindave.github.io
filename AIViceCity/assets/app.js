@@ -165,12 +165,16 @@ async function archive(){
    const date=archiveDate(day || q);
    if(!empty.children?.length && date?.[3]){
     const month="jan feb mar apr may jun jul aug sep oct nov dec".split(" ").indexOf(date[2].slice(0,3));
-    const target=date[3]+"-"+String(month+1).padStart(2,"0");
-    const option=Array.from(monthEl.options).find(o=>o.value===target);
     const lastDay=new Date(Date.UTC(Number(date[3]),month+1,0)).getUTCDate();
+    // The final hour ends at midnight. Its earliest publication month is the next one.
+    const midnight=day && q==="23:00" && Number(date[1])===lastDay && (kind==="news" || kind==="all");
+    const target=midnight
+     ? new Date(Date.UTC(Number(date[3]),month+1,1)).toISOString().slice(0,7)
+     : date[3]+"-"+String(month+1).padStart(2,"0");
+    const option=Array.from(monthEl.options).find(o=>o.value===target);
     if(option && target!==monthEl.value && Number(date[1])<=lastDay){
      status="0 results this month. You can search "+option.textContent+".";
-     empty.textContent="Keep your search and change the publication month. ";
+     empty.textContent=midnight?"This hour ends at midnight in the next month. ":"Keep your search and change the publication month. ";
      const change=make("button","","Search "+option.textContent);
      change.type="button";
      change.addEventListener("click",()=>{

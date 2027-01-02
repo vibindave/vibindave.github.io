@@ -208,5 +208,31 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   assert.match(count.textContent,/1 result/);
   assert(count.focused);
   assert.equal(search.value,"30 Dec 2026 · 22:00–23:00 IST");
+  // The December 23:00 edition is published in January. Simulate it
+  // dropping out of the recent list while remaining in the January archive.
+  const older=vm.runInNewContext(app.split("const today=")[0]+"\narchive", {document,
+    fetch:url=>url==="data/catalog.json"?response({archiveMonths:["2027-01","2026-12"],editions:[]}):fetch(url)});
+  month.children.length=0;
+  month.value="2026-12";
+  const oldLoad=older();
+  await new Promise(resolve=>setImmediate(resolve));
+  queue.shift()(response({entries:december}));
+  await oldLoad;
+  for(const query of ["30 Dec 2026 23:00","31 Dec 23:00","31 Dec 2026 · 23:00–01:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children[0].children.length,0,query);
+  }
+  for(const query of ["31 December 2026 23:00","31 Dec 2026 · 23:00–00:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children[0].children[0]?.textContent,"Search January 2027",query);
+    assert.equal(queue.length,0);
+  }
+  const midnight=results.children[0].children[0].click();
+  assert.equal(month.value,"2027-01");
+  queue.shift()(response({entries:[{...entries("2027-01",1)[0],window:"31 Dec 2026 · 23:00–00:00 IST"}]}));
+  await midnight;
+  assert.equal(results.children[0].children.at(-1).href,"posts/2027-01-0/");
   console.log("Archive month and fallback tests passed");
 })().catch(error=>{console.error(error);process.exitCode=1;});
