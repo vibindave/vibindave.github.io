@@ -86,6 +86,16 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.value="34–21";
   search.input();
   assert.equal(results.children[0].children.at(-1).href,december[1].path);
+  for (const query of ["31 Dec 23:00","31 Dec 2025 23:00","31 Dec 2026 23:01","31 Dec 2026 · 23:00–01:00 IST"]){
+    search.value=query;
+    search.input();
+    assert.equal(count.textContent,"0 results");
+    assert.equal(results.children[0].children.length,0);
+  }
+  search.value = "31 December 2026 23:00 IST";
+  search.input();
+  assert.match(count.textContent,/January 2027/);
+  assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
   search.value = "Coverage · 31 Dec 2026 · 23:00–00:00 IST";
   search.input();
   assert.equal(month.value,"2026-12");

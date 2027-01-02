@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.43
+Version: 1.44
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -44,7 +44,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 21. Use the archive status for counts, loading, failures and cross-month hints. Keep full results outside live regions. Check empty searches, retry, delayed loads and navigation to the linked story. Distinguish markup checks from listening tests.
 
-22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone. Test a pasted one-hour range as well as a dated start time. A wrong end time must never trigger suggestions.
+22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone. Test a pasted one-hour range as well as a dated start time. A wrong end time must never trigger suggestions. For cross-month links test the dated start with a year as well as the full window. Do not assume a year when searching outside the selected month.
 
 23. Include at least one HH:MM IST timestamp from the coverage hour in each hourly story’s timeLabel. The publisher checks the hour and minute format. It cannot verify the date, source or significance of the update. Check the actual source entry and its IST conversion separately. For a live page, use the individual entry time. When comparing growth claims, check that both accounts use the same baseline and explain any unresolved difference.
 
@@ -57,6 +57,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 27. When a follow-up depends on a specific earlier report, add earlierStory to the relevant hourly section as slug#section-id. Fetch the original bulletin JSON and page first. The publisher supplies its title and window. Verify the link with check_story_links.py and inspect the destination. Keep independent source links for every new development. For connectivity stories distinguish the measurement time from the outage onset, and check that different monitors use comparable units before drawing a trend.
 
 28. For Israeli local reporting, use a dated “Jerusalem time” label and verify it against the original entry. Reserve IST for India on the site. Prefer a link to the individual dispatch when a rolling page provides one. Separate launch warnings, sounds and confirmed impacts unless evidence connects them.
+
+29. Recompute percentages from listed counts. Check whether the period, geography and categories match the headline. If they disagree, show the arithmetic and say which totals are independently documented.
 
 ## Improvement backlog
 

@@ -140,8 +140,8 @@ async function archive(){
   let status=matching.length ? matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages : "0 results";
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
-   // Offer only a confirmed full-window match. Leave the selected month alone.
-   if(wholeHour && range[3] && (kind==="all" || kind==="news")){
+   // Require a year and a whole hour before linking beyond the selected month.
+   if(day && archiveDate(day)?.[3] && q.endsWith(":00") && (kind==="all" || kind==="news")){
     const other=recent.find(p=>p.kind==="hourly" && matchesArchive(p,day) && matchesArchive(p,q));
     if(other){
      const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});

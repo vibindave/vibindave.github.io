@@ -1,0 +1,131 @@
+{
+  "slug": "2027-01-02-10",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T10:00:00+05:30",
+  "windowEnd": "2027-01-02T11:00:00+05:30",
+  "window": "02 Jan 2027 · 10:00–11:00 IST",
+  "title": "Indian national killed as debris falls on Dubai building",
+  "summary": "Dubai officials reported two other injuries in Nad Al Sheba. India’s missions issued separate notices for Israel and Iran. Also inside, a US House proposal and a closer look at Delhi’s air pollution figures.",
+  "notice": "Coverage · 02 Jan 2027 · 10:00–11:00 IST. LLM-generated bulletin. Times mark reports or updates. The US documents and annual Delhi figures predate this hour.",
+  "intro": "Earlier reports from Dubai described warnings on phones. Now the city’s media office has reported a death on the ground. Its account describes what happened after an air defence interception.",
+  "sections": [
+    {
+      "id": "nad-al-sheba",
+      "category": "UAE · Dubai",
+      "timeLabel": "The Indian Express updated at 10:46 IST",
+      "title": "One killed and two injured in Nad Al Sheba",
+      "summary": "An Indian national died when debris from an air defence interception fell on a building in Dubai’s Nad Al Sheba area, according to the Dubai Media Office.",
+      "paragraphs": [
+        "Two other people were injured and received medical care, the office said in a statement reproduced by local broadcaster ARN. The statement gave no details about their condition.",
+        "The office did not identify the person who died or specify what the air defences intercepted. The reports also leave open how much damage the building sustained."
+      ],
+      "earlierStory": "2027-01-02-09#gulf-alerts",
+      "sources": [
+        {
+          "publisher": "ARN News Centre",
+          "title": "Dubai Media Office statement on the incident",
+          "url": "https://www.arnnewscentre.ae/news/uae/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/",
+          "dateLabel": "2 Jan 2027 · 08:57 local time"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Casualties reported in Nad Al Sheba",
+          "url": "https://indianexpress.com/article/world/indian-killed-in-dubai-missile-debris-falls-on-building-nad-al-sheba-11030338/",
+          "dateLabel": "2 Jan 2027 · Updated 10:46 IST"
+        }
+      ],
+      "sourceNote": "Both reports relay the official account. We could not independently establish the time of the incident or link it to a particular earlier alert."
+    },
+    {
+      "id": "embassy-notices",
+      "category": "India · Consular affairs",
+      "timeLabel": "The Times of India reported at 10:27 IST",
+      "title": "India issues separate notices for citizens in Israel and Iran",
+      "summary": "India’s embassy in Tel Aviv asked citizens to avoid non-essential travel to and within Israel. It said Israeli airspace was closed and asked people to stay away from Ben Gurion Airport until further notice.",
+      "paragraphs": [
+        "The Tel Aviv notice also asked Indians to stay close to shelters and follow Israel’s Home Front Command. The Indian Express reproduced the embassy’s message.",
+        "In Iran, the Indian embassy in Tehran asked citizens to limit movement, stay indoors where possible and watch for further instructions, according to The Times of India."
+      ],
+      "why": "The airport instruction applied to Ben Gurion in Israel. Anyone forwarding these notices should keep the country, issuing embassy and date attached so recipients can check for a newer instruction.",
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "title": "Notices from both Indian missions",
+          "url": "https://timesofindia.indiatimes.com/india/india-issues-advisories-for-citizens-in-israel-iran-as-tensions-escalate-shares-helpline-numbers/articleshow/137239226.cms",
+          "dateLabel": "2 Jan 2027 · 10:27 IST"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Text of the Tel Aviv mission’s notice",
+          "url": "https://indianexpress.com/article/world/india-advisory-israel-ben-gurion-airport-operation-true-alliance-iran-strikes-11030262/",
+          "dateLabel": "2 Jan 2027 · Updated 10:27 IST"
+        }
+      ],
+      "sourceNote": "The two reports quote the same Israeli travel notice. The Tehran guidance comes from the embassy statement quoted by The Times of India. Airport status can change."
+    },
+    {
+      "id": "house-rules",
+      "category": "US · Congress",
+      "timeLabel": "The Guardian live report at 10:21 IST",
+      "title": "What House Democrats want to do in their first 100 hours",
+      "summary": "Gregory Meeks said Democrats would seek passage of war powers measures on Iran and Cuba within the first 100 hours of the new US Congress. The Guardian reported his pledge on Saturday morning in India.",
+      "paragraphs": [
+        "Page 64 of the proposed House rules spells out the next step. If members adopt the package, the House can consider two separate resolutions calling for US forces to withdraw from hostilities that Congress has not authorised.",
+        "The draft allows three hours of debate on the Iran measure, split evenly between the two sides. Its resolution number is still blank. The 100 hours describe the political timetable Meeks set, while the three hours describe time on the House floor."
+      ],
+      "why": "Adopting the rules would open the way to a vote. It would leave the decision on withdrawal for a separate vote.",
+      "earlierStory": "2027-01-02-05#house-response",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live entry on Meeks’s pledge",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b3877268f080826ee1d893e",
+          "dateLabel": "2 Jan 2027 · 04:51 GMT · 10:21 IST"
+        },
+        {
+          "publisher": "House Foreign Affairs Democrats",
+          "title": "Statement from Gregory Meeks",
+          "url": "https://democrats-foreignaffairs.house.gov/2027/01/meeks-new-year-same-trump-failures/",
+          "dateLabel": "1 Jan 2027 · US date"
+        },
+        {
+          "publisher": "House Rules Democrats",
+          "title": "Proposed rules, page 64, paragraphs (f) and (g)",
+          "url": "https://democrats-rules.house.gov/sites/evo-subsites/democrats-rules.house.gov/files/documents/bills-119hres5.pdf#page=64",
+          "dateLabel": "1 Jan 2027 · Draft"
+        }
+      ],
+      "sourceNote": "The Guardian quotes Meeks. The draft independently documents the proposed procedure. It sets no precise vote date in these paragraphs."
+    },
+    {
+      "id": "delhi-air",
+      "category": "India · Environment",
+      "timeLabel": "The Indian Express published at 10:50 IST",
+      "title": "Delhi recorded 226 days with AQI at or below 200. Only one was rated good.",
+      "summary": "Delhi’s annual air quality index averaged 187 in 2026, down from 201 in 2025. The Indian Express reported that only 9 July reached the best category, with an AQI of 48.",
+      "paragraphs": [
+        "The air quality commission groups days from good through moderate together. That range stretches to 200. The good category alone stops at 50. The wider group grew by 26 days in a year.",
+        "The paper also reported December complaint figures for the wider capital region. Open dumping drew 381 complaints, construction and demolition 159, and road dust 108. Those add up to 648 of the 966 complaints cited, or 67.1%.",
+        "Where does a figure above 80% fit? For 21–27 December, the report lists 315 complaints about dumping, 137 about construction, 52 about dust and 70 about burning rubbish. That fourth category brings the weekly tally to 574 of 711, or 80.7%."
+      ],
+      "why": "Complaints tell us what people reported. They cannot measure how much each source contributed to the pollution in the air.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Daily reading and complaint breakdowns for Delhi and NCR",
+          "url": "https://indianexpress.com/article/cities/delhi/delhi-2026-aqi-187-lowest-since-2018-caqm-garbage-dumping-complaints-11030330/",
+          "dateLabel": "2 Jan 2027 · 10:50 IST"
+        },
+        {
+          "publisher": "Press Information Bureau",
+          "title": "Commission for Air Quality Management annual data",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357856&lang=1&reg=48",
+          "dateLabel": "31 Dec 2026 · Background"
+        }
+      ],
+      "sourceNote": "The official release confirms the annual figures. The newspaper’s opening claim of over 80% for three December categories does not match its listed counts. We calculated both shares from those counts and could not independently verify the monthly total."
+    }
+  ],
+  "published": "2027-01-02T11:03:46+05:30"
+}
