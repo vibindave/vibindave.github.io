@@ -15,15 +15,29 @@ def require(ok, detail):
         raise ValueError(detail)
 
 
+def check_catalog(catalog, archived, sitemap):
+    paths = {BASE + e["path"] for e in archived}
+    require(len(paths) == len(archived), "Duplicate archive path")
+    require(paths <= sitemap, f"Archived URLs missing from sitemap: {paths - sitemap}")
+    # Compare with uncapped monthly records. A feed and a truncated catalog
+    # can agree with each other even when a recent story is missing.
+    ordered = sorted(archived, key=lambda e: datetime.fromisoformat(e["published"]), reverse=True)
+    for bucket, limit in (("editions", 48), ("features", 12)):
+        expected = [e for e in ordered if (e["kind"] in {"launch", "hourly"}) == (bucket == "editions")]
+        require(catalog[bucket] == expected[:limit], f"Check catalog {bucket} against monthly archives")
+    return paths
+
+
 def check(root, previous=None):
     catalog = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
     entries = catalog["editions"] + catalog["features"]
     entries.sort(key=lambda e: datetime.fromisoformat(e["published"]), reverse=True)
-    archive = set()
+    archived = []
     for month in catalog["archiveMonths"]:
         data = json.loads((root / "data/archive" / (month + ".json")).read_text(encoding="utf-8"))
-        archive.update(BASE + e["path"] for e in data["entries"])
+        archived.extend(data["entries"])
     sitemap = {e.text for e in ET.parse(root / "sitemap.xml").findall(".//{*}loc")}
+    archive = check_catalog(catalog, archived, sitemap)
     items = ET.parse(root / "feed.xml").findall("./channel/item")
     require(len(items) == min(50, len(entries)), "Unexpected RSS length")
     current = set()

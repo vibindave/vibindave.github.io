@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.45
+Version: 1.46
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -36,7 +36,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 17. When an existing explainer answers a reader’s next question, a section can include relatedGuide with the value slug#section-id. Fetch the guide’s source JSON and published HTML before rendering. Check the destination and its freshness, especially for dated schedules. Keep independent evidence in the source list. When changing archive JavaScript, refresh the script version in archive.html and test a previously loaded page after deployment.
 
-18. When changing the feed, verify the coverage window in each hourly description, including cross-midnight editions. Preserve publication times, item identifiers and links for retained entries. Compare feature and launch descriptions with their original summaries. Read the RSS titles alone. Require the “Satire · Fiction — ” prefix exactly once for satire and keep other titles identical to the catalog. Save the previous feed outside the repository and run python3 AIViceCity/_newsroom/check_feed.py --previous PATH after publishing locally. Expect at most 50 items. Confirm that links leaving RSS still appear in the monthly archive and sitemap.
+18. When changing the feed, verify the coverage window in each hourly description, including cross-midnight editions. Preserve publication times, item identifiers and links for retained entries. Compare feature and launch descriptions with their original summaries. Read the RSS titles alone. Require the “Satire · Fiction — ” prefix exactly once for satire and keep other titles identical to the catalog. Save the previous feed outside the repository and run python3 AIViceCity/_newsroom/check_feed.py --previous PATH after publishing locally. Expect at most 50 items. Confirm that links leaving RSS still appear in the monthly archive and sitemap. Compare the catalog against all monthly archives with the same checker. Expect up to 48 editions including launch and 12 features. If it flags a mismatch, inspect the archived entries and publication order before changing either copy.
 
 19. Keep the masthead useful without JavaScript. Use a stable timezone label as the fallback for the current date. Test the header before and after scripts run and keep dated article metadata separate.
 

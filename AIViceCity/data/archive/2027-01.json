@@ -2,6 +2,25 @@
   "month": "2027-01",
   "entries": [
     {
+      "title": "Iran notifies IAEA of Fordow attacks and reports no rise in radiation off site",
+      "summary": "Iran’s nuclear regulator has now given the UN watchdog a formal account of the Fordow attacks. Its public filing gives no radiation readings or monitoring locations.",
+      "published": "2027-01-02T14:03:23+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-13/",
+      "window": "02 Jan 2027 · 13:00–14:00 IST",
+      "stories": [
+        {
+          "id": "fordow-notification",
+          "title": "What Iran’s regulator told the UN watchdog about Fordow",
+          "summary": "The IAEA says Iran’s nuclear regulator formally notified it of air and missile attacks on the Fordow nuclear facility. Iran reported no increase in radiation levels outside the site.",
+          "category": "World · Nuclear safety",
+          "sourceCount": 3,
+          "timeLabel": "The Wall Street Journal dispatch at 13:28 IST"
+        }
+      ]
+    },
+    {
       "title": "Modi highlights seafarers’ safety ahead of India’s West Asia review",
       "summary": "India’s Cabinet Committee on Security was due to review the conflict. Separately, the UN nuclear watchdog said it was waiting for a response from Iran after Tehran reported an attack at Fordow.",
       "published": "2027-01-02T13:03:50+05:30",

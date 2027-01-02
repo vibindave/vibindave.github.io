@@ -1,0 +1,49 @@
+{
+  "slug": "2027-01-02-13",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T13:00:00+05:30",
+  "windowEnd": "2027-01-02T14:00:00+05:30",
+  "window": "02 Jan 2027 · 13:00–14:00 IST",
+  "title": "Iran notifies IAEA of Fordow attacks and reports no rise in radiation off site",
+  "summary": "Iran’s nuclear regulator has now given the UN watchdog a formal account of the Fordow attacks. Its public filing gives no radiation readings or monitoring locations.",
+  "notice": "Coverage · 02 Jan 2027 · 13:00–14:00 IST. LLM-generated bulletin. The time below dates the news report. The attacks were reported earlier.",
+  "intro": "Last hour, the International Atomic Energy Agency was waiting to hear directly from Iran. Now there is a public record of what Iran told it.",
+  "sections": [
+    {
+      "id": "fordow-notification",
+      "category": "World · Nuclear safety",
+      "timeLabel": "The Wall Street Journal dispatch at 13:28 IST",
+      "title": "What Iran’s regulator told the UN watchdog about Fordow",
+      "summary": "The IAEA says Iran’s nuclear regulator formally notified it of air and missile attacks on the Fordow nuclear facility. Iran reported no increase in radiation levels outside the site.",
+      "paragraphs": [
+        "The regulator puts one time on the record. At about 3:45 a.m. in Iran, it says, it learned of the attacks. That leaves two other times unspecified in the filing — when the strikes took place and when the IAEA received the notice.",
+        "The form asks whether any release exceeded authorised limits. Iran answered “No”. That answer leaves open whether any smaller release occurred. The filing gives no measurements, sampling times or locations that would let readers assess the off-site finding independently."
+      ],
+      "why": "The IAEA hosts the public record, but Iran’s regulator wrote it. The agency says it continues to monitor the situation. The sources below contain no independent radiation survey.",
+      "earlierStory": "2027-01-02-12#fordow",
+      "sources": [
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "Dispatch on the IAEA’s receipt of the report",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-fordow-nuclear-site-came-under-attack-u-n-watchdog-says-zHBegHkHrD9aQjdZqJOk",
+          "dateLabel": "2 Jan 2027 · 07:58 UTC · 13:28 IST"
+        },
+        {
+          "publisher": "Iran Nuclear Regulatory Authority",
+          "title": "Fordow event report and impact checklist hosted by the IAEA",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e",
+          "dateLabel": "2 Jan 2027 · Filing date"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Updated account of the notification and continuing monitoring",
+          "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · Updated report"
+        }
+      ],
+      "sourceNote": "Both news reports draw on the IAEA’s account of the same notification. Reuters updated the link used in our earlier bulletin. The timing here comes from the Journal dispatch."
+    }
+  ],
+  "published": "2027-01-02T14:03:23+05:30"
+}
