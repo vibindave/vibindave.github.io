@@ -158,17 +158,19 @@ async function archive(){
   }
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
-   // Require a year and a whole hour before linking beyond the selected month.
-   if(day && archiveDate(day)?.[3] && q.endsWith(":00") && (kind==="all" || kind==="news")){
-    const other=recent.find(p=>p.kind==="hourly" && matchesArchive(p,day) && matchesArchive(p,q));
-    if(other){
-     const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
-     const published=monthName(other.published);
-     if(published!==monthName(monthEl.value+"-15T12:00:00Z")){
-      status="0 results this month. Link available for "+published+".";
-      empty.textContent="This bulletin was published in "+published+". ";
-      empty.append(link(htmlPath(other.path),"Read "+other.title+" →"));
-     }
+   // A dated start names the edition. A minute names matching stories only.
+   const other=day && months && includeNews && recent.find(p=>p.kind==="hourly" &&
+    matchesArchive(p,day) && matchesArchive(p,q.slice(0,2)+":00"));
+   if(other){
+    const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
+    const published=monthName(other.published);
+    const links=q.endsWith(":00")?[link(htmlPath(other.path),"Read "+other.title+" →")]:
+     (other.stories||[]).filter(s=>storyMatches(s,q) && /^[a-z0-9-]+$/.test(s.id||""))
+      .map(s=>link(htmlPath(other.path)+"#"+s.id,s.title+" · "+s.timeLabel+" →"));
+    if(links.length && published!==monthName(monthEl.value+"-15T12:00:00Z")){
+     status="0 results this month. "+(links.length===1?"Link":"Links")+" available for "+published+".";
+     empty.textContent="This bulletin was published in "+published+". ";
+     links.forEach((item,index)=>{if(index)empty.append(make("br"));empty.append(item)});
     }
    }
    if(day && !empty.children?.length && (kind==="all" || kind==="news")){
@@ -180,8 +182,8 @@ async function archive(){
     }
    }
    // A date can outlive the recent catalog. Only fetch on an explicit choice.
-   if(!empty.children?.length && months){
-    const midnight=day && q==="23:00" && months.next && includeNews;
+   if(!empty.children?.length && months && !other){
+    const midnight=day && q.startsWith("23:") && months.next && includeNews;
     const target=midnight?months.next:months.current;
     const option=optionFor(target);
     if(option && target!==monthEl.value){

@@ -35,7 +35,7 @@ document.body = new Element();
 document.activeElement = document.body;
 function fetch(url){
   if(url === "data/catalog.json") return response({archiveMonths:["2026-12","2027-01"],
-    editions:[{...entries("2027-01",1)[0],window:"31 Dec 2026 · 23:00–00:00 IST"}]});
+    editions:[{...entries("2027-01",1)[0],stories:[{id:"streets",title:"New Year",timeLabel:"Published 23:53 IST"}],window:"31 Dec 2026 · 23:00–00:00 IST"}]});
   assert.equal(url, "data/archive/"+month.value+".json");
 
   return new Promise(resolve=>queue.push(resolve));
@@ -92,6 +92,12 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
     assert.equal(count.textContent,"0 results");
     assert.equal(results.children[0].children.length,0);
   }
+  search.value = "31 December 2026 23:53 IST";
+  search.input();
+  assert.equal(results.children[0].children[0]?.href,"posts/2027-01-0/#streets");
+  assert.match(results.children[0].children[0].textContent,/23:53 IST/);
+  assert.equal(month.value,"2026-12");
+  assert.equal(queue.length,0);
   search.value = "31 December 2026 23:00 IST";
   search.input();
   assert.match(count.textContent,/January 2027/);
@@ -223,7 +229,7 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
     search.input();
     assert.equal(results.children[0].children.length,0,query);
   }
-  for(const query of ["31 December 2026 23:00","31 Dec 2026 · 23:00–00:00 IST"]){
+  for(const query of ["31 December 2026 23:00","31 Dec 2026 · 23:00–00:00 IST","31 Dec 2026 23:53 IST"]){
     search.value=query;
     search.input();
     assert.equal(results.children[0].children[0]?.textContent,"Search January 2027",query);
