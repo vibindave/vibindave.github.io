@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.48
+Version: 1.49
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -44,7 +44,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 21. Use the archive status for counts, loading, failures and cross-month hints. Keep full results outside live regions. Check empty searches, retry, delayed loads and navigation to the linked story. Distinguish markup checks from listening tests.
 
-22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone. Test a pasted one-hour range as well as a dated start time. A wrong end time must never trigger suggestions. For cross-month links test the dated start with a year as well as the full window. Do not assume a year when searching outside the selected month. For dated searches outside the recent catalog, test the explicit month switch with no request while typing. Check that the search text and filters survive, focus returns to results and a known direct link still takes priority. Repeat the last-day 23:00 search with an empty recent list. Check the next publication month and the original permalink after selecting it.
+22. Keep missing coverage distinct from a quiet-hour bulletin. For a dated whole-hour search with no match, suggest adjacent editions only if both exist on that coverage date in the selected month. Keep the count at zero and check each destination. Never infer the reason for an absent edition from the archive alone. Test a pasted one-hour range as well as a dated start time. A wrong end time must never trigger suggestions. For cross-month links test the dated start with a year as well as the full window. Do not assume a year when searching outside the selected month. For dated searches outside the recent catalog, test the explicit month switch with no request while typing. Check that the search text and filters survive, focus returns to results and a known direct link still takes priority. Repeat the last-day 23:00 search with an empty recent list. Check the next publication month and the original permalink after selecting it. For a month-end date alone, compare both month hints and test All content separately from News bulletins. Features use the publication date.
 
 23. Include at least one HH:MM IST timestamp from the coverage hour in each hourly story’s timeLabel. The publisher checks the hour and minute format. It cannot verify the date, source or significance of the update. Check the actual source entry and its IST conversion separately. For a live page, use the individual entry time. When comparing growth claims, check that both accounts use the same baseline and explain any unresolved difference.
 
@@ -65,7 +65,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 These are hypotheses and directions, **not** measured problems or completed features. Validate before implementing; reorder, replace or retire them as evidence changes.
 
 - Evaluate date-boundary suggestions for missing hours only when adjacent dates and publication months can be verified.
-- Check date-only queries for the last day of a month when results span two publication months.
+- Evaluate a single combined view for coverage dates split across publication months, including sorting and failed requests.
 - Listen to archive search with a screen reader when available. Check typing, page changes and error recovery.
 - Evaluate readability, navigation, keyboard accessibility, color contrast, page-weight and mobile headline hierarchy with available tools.
 - Explore meaningful topical desk filters, an editorial “what changed since the previous edition” view, and clearer archive discovery as the catalog grows.

@@ -105,6 +105,16 @@ function adjacentEditions(posts,day,time){
  if(!pair.every(Boolean) || pair[0].window.split(" · ")[0]!==pair[1].window.split(" · ")[0])return [];
  return pair;
 }
+function archiveMonthsForDate(date){
+ if(!date?.[3])return null;
+ const month="jan feb mar apr may jun jul aug sep oct nov dec".split(" ").indexOf(date[2].slice(0,3));
+ const lastDay=new Date(Date.UTC(Number(date[3]),month+1,0)).getUTCDate();
+ if(Number(date[1])>lastDay)return null;
+ return {
+  current:date[3]+"-"+String(month+1).padStart(2,"0"),
+  next:Number(date[1])===lastDay?new Date(Date.UTC(Number(date[3]),month+1,1)).toISOString().slice(0,7):null
+ };
+}
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
@@ -138,6 +148,14 @@ async function archive(){
   page=Math.min(page,pages);
   const rows=matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q));
   let status=matching.length ? matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages : "0 results";
+  const months=archiveMonthsForDate(archiveDate(day || q));
+  const includeNews=kind==="news" || kind==="all";
+  const optionFor=value=>Array.from(monthEl.options).find(o=>o.value===value);
+  // A date can have matches on both sides of a publication boundary.
+  if(rows.length && !clock && includeNews && months?.next){
+   const other=optionFor(monthEl.value===months.current?months.next:months.current);
+   if(other)status+=" · For the same date, also check "+other.textContent+".";
+  }
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
    // Require a year and a whole hour before linking beyond the selected month.
@@ -162,17 +180,11 @@ async function archive(){
     }
    }
    // A date can outlive the recent catalog. Only fetch on an explicit choice.
-   const date=archiveDate(day || q);
-   if(!empty.children?.length && date?.[3]){
-    const month="jan feb mar apr may jun jul aug sep oct nov dec".split(" ").indexOf(date[2].slice(0,3));
-    const lastDay=new Date(Date.UTC(Number(date[3]),month+1,0)).getUTCDate();
-    // The final hour ends at midnight. Its earliest publication month is the next one.
-    const midnight=day && q==="23:00" && Number(date[1])===lastDay && (kind==="news" || kind==="all");
-    const target=midnight
-     ? new Date(Date.UTC(Number(date[3]),month+1,1)).toISOString().slice(0,7)
-     : date[3]+"-"+String(month+1).padStart(2,"0");
-    const option=Array.from(monthEl.options).find(o=>o.value===target);
-    if(option && target!==monthEl.value && Number(date[1])<=lastDay){
+   if(!empty.children?.length && months){
+    const midnight=day && q==="23:00" && months.next && includeNews;
+    const target=midnight?months.next:months.current;
+    const option=optionFor(target);
+    if(option && target!==monthEl.value){
      status="0 results this month. You can search "+option.textContent+".";
      empty.textContent=midnight?"This hour ends at midnight in the next month. ":"Keep your search and change the publication month. ";
      const change=make("button","","Search "+option.textContent);

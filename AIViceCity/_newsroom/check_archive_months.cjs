@@ -229,10 +229,24 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
     assert.equal(results.children[0].children[0]?.textContent,"Search January 2027",query);
     assert.equal(queue.length,0);
   }
+  december[2].window="31 Dec 2026 · 22:00–23:00 IST";
+  search.value="31 Dec 2026";
+  search.input();
+  assert.match(count.textContent,/1 result.*January 2027/);
+  assert.equal(queue.length,0);
+  search.value="31 Dec 2026 23:00";
+  search.input();
   const midnight=results.children[0].children[0].click();
   assert.equal(month.value,"2027-01");
   queue.shift()(response({entries:[{...entries("2027-01",1)[0],window:"31 Dec 2026 · 23:00–00:00 IST"}]}));
   await midnight;
   assert.equal(results.children[0].children.at(-1).href,"posts/2027-01-0/");
+  search.value="31 December 2026";
+  search.input();
+  assert.match(count.textContent,/1 result.*December 2026/);
+  assert.equal(month.value,"2027-01");
+  search.value="31 Dec";
+  search.input();
+  assert.doesNotMatch(count.textContent,/December 2026/);
   console.log("Archive month and fallback tests passed");
 })().catch(error=>{console.error(error);process.exitCode=1;});

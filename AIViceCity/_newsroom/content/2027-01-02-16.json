@@ -1,0 +1,88 @@
+{
+  "slug": "2027-01-02-16",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T16:00:00+05:30",
+  "windowEnd": "2027-01-02T17:00:00+05:30",
+  "window": "02 Jan 2027 · 16:00–17:00 IST",
+  "title": "Air France suspends flights to Dubai, Beirut and Tel Aviv",
+  "summary": "Emirates has resumed check-in in Dubai, but some flights remain cancelled. In Iran, The Guardian cites a government statement on the death of former nuclear negotiator Ali Bagheri Kani.",
+  "notice": "Coverage · 02 Jan 2027 · 16:00–17:00 IST. LLM-generated bulletin. Times mark published reports. The Emirates update and initial reports about Bagheri Kani came earlier.",
+  "intro": "Can check-in reopen in Dubai while flights to the city are suspended? Yes. The first announcement came from Emirates. The second applies to passengers flying Air France.",
+  "sections": [
+    {
+      "id": "air-france",
+      "category": "Travel · Aviation",
+      "timeLabel": "Reuters report at 16:10 IST",
+      "title": "Which flights does the Air France suspension cover?",
+      "summary": "Air France has halted flights in both directions on its Dubai, Beirut and Tel Aviv routes, citing the security situation in the Middle East. Its earlier suspension of Riyadh services continues through February.",
+      "paragraphs": [
+        "Reuters described a two-day pause on the three routes. Le Parisien reported that the suspension runs until 4 January. Neither account identifies the first flight that will operate again.",
+        "For a traveller connecting in Dubai, each leg needs a separate check. Emirates had already reopened check-in for departures from Dubai, according to Reuters. Its own notice still lists cancellations and asks passengers travelling on 2 or 3 January to check their flight before leaving for the airport."
+      ],
+      "why": "A boarding pass for a flight into Dubai cannot tell you whether your onward flight will leave. Look up the airline operating each flight and check its status for the date on your ticket.",
+      "earlierStory": "2027-01-02-09#flight-status",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Air France names the three affected cities and explains the separate Riyadh suspension",
+          "url": "https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · 10:40 UTC · 16:10 IST"
+        },
+        {
+          "publisher": "Le Parisien",
+          "title": "Flight suspension dates in the 10:56 Paris dispatch (French)",
+          "url": "https://www.leparisien.fr/international/iran/direct-guerre-en-iran-donald-trump-confirme-des-frappes-teheran-demande-une-reunion-durgence-de-lonu-02-01-2027-UGNFWGEX2NFU5DOVNHWO3DCI5M.php",
+          "dateLabel": "2 Jan 2027 · 10:56 Paris time"
+        },
+        {
+          "publisher": "Emirates",
+          "title": "Travel updates, cancelled flights and flight status",
+          "url": "https://www.emirates.com/ca/english/help/travel-updates/",
+          "dateLabel": "2 Jan 2027 · 12:25 Dubai time · 13:55 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Emirates reopens check-in for departures from Dubai",
+          "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · Background"
+        }
+      ],
+      "sourceNote": "Reuters and Le Parisien describe the same Air France announcement. The Emirates page changes as flights are updated."
+    },
+    {
+      "id": "bagheri-kani",
+      "category": "World · Iran",
+      "timeLabel": "The Guardian live entry at 16:31 IST",
+      "title": "Iran reports death of former nuclear negotiator Ali Bagheri Kani",
+      "summary": "The Guardian cited an Iranian government website saying Ali Bagheri Kani, deputy secretary of Iran’s Supreme National Security Council, was killed in the renewed US and Israeli strikes.",
+      "paragraphs": [
+        "Iran’s Tasnim news agency had reported his death. The Reuters account citing Tasnim said it had no official confirmation. The Guardian’s dispatch adds a government source to that account.",
+        "Bagheri Kani once argued against the 2015 nuclear agreement in Iran’s parliament. In 2021, President Ebrahim Raisi’s administration handed him the job of negotiating its revival. He took part in indirect talks with the US in Vienna and briefly served as acting foreign minister in 2024."
+      ],
+      "why": "The reports leave open who will take over his duties on the security council.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Dispatch citing the Iranian government account",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b38d8dd8f0848269f6e76e4",
+          "dateLabel": "2 Jan 2027 · 06:01 EST · 16:31 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Tasnim’s account and the limits of confirmation at the time of reporting",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "dateLabel": "2 Jan 2027 · Rolling report"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "From critic of the nuclear deal to chief negotiator",
+          "url": "https://www.iranintl.com/en/202701025928",
+          "dateLabel": "2 Jan 2027 · Background"
+        }
+      ],
+      "sourceNote": "The Guardian is the source for the government statement. We could not inspect the original notice or independently establish the time of death."
+    }
+  ],
+  "published": "2027-01-02T17:02:24+05:30"
+}
