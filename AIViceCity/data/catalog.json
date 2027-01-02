@@ -2,6 +2,41 @@
   "version": 1,
   "editions": [
     {
+      "title": "Air India and IndiGo warn of disruption as Gulf alerts spread",
+      "summary": "Emirates paused check-in for departures from Dubai. Here is how to check an individual flight. Also in this edition, JKBOSE released Class 12 Winter Zone results.",
+      "published": "2027-01-02T10:07:22+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-09/",
+      "window": "02 Jan 2027 · 09:00–10:00 IST",
+      "stories": [
+        {
+          "id": "flight-status",
+          "title": "What to check before leaving for the airport",
+          "summary": "Air India warned that restrictions on where aircraft can fly could force delays, detours or cancellations on some international services. IndiGo said the restrictions were already affecting parts of its overseas schedule.",
+          "category": "India · Aviation",
+          "sourceCount": 4,
+          "timeLabel": "The Indian Express reported at 09:03 IST"
+        },
+        {
+          "id": "gulf-alerts",
+          "title": "Saudi Arabia reports five interceptions as Dubai phones light up with warnings",
+          "summary": "Saudi Arabia’s defence ministry said it intercepted five ballistic missiles from Iran headed towards Al Kharj. In Dubai, residents received a warning on their phones that authorities lifted minutes later, The Guardian reported.",
+          "category": "World · Gulf",
+          "sourceCount": 2,
+          "timeLabel": "Reports at 09:23 and 09:38 IST"
+        },
+        {
+          "id": "winter-results",
+          "title": "JKBOSE releases Class 12 Winter Zone results",
+          "summary": "The Jammu and Kashmir Board of School Education has released results for the 2026 Winter Zone Class 12 exams. More than 82,000 candidates sat the exams across Kashmir, Ladakh and the winter areas of Jammu, according to The Indian Express.",
+          "category": "India · Education",
+          "sourceCount": 2,
+          "timeLabel": "The Indian Express updated at 09:48 IST"
+        }
+      ]
+    },
+    {
       "title": "Who gains most from Mumbai Metro’s first line?",
       "summary": "An interview with two economists explains why the answer changes when families can move house. In Jerusalem, a correspondent reported another alert and explosions.",
       "published": "2027-01-02T08:06:02+05:30",

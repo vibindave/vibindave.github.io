@@ -1,0 +1,106 @@
+{
+  "slug": "2027-01-02-09",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T09:00:00+05:30",
+  "windowEnd": "2027-01-02T10:00:00+05:30",
+  "window": "02 Jan 2027 · 09:00–10:00 IST",
+  "title": "Air India and IndiGo warn of disruption as Gulf alerts spread",
+  "summary": "Emirates paused check-in for departures from Dubai. Here is how to check an individual flight. Also in this edition, JKBOSE released Class 12 Winter Zone results.",
+  "notice": "Coverage · 02 Jan 2027 · 09:00–10:00 IST. LLM-generated bulletin. Times mark reports and updates. Some alerts and announcements came earlier. Travel conditions can change.",
+  "intro": "A flight can still appear on the departures board while the airline has stopped checking people in. That distinction matters for travellers reading this morning’s updates from India and Dubai.",
+  "sections": [
+    {
+      "id": "flight-status",
+      "category": "India · Aviation",
+      "timeLabel": "The Indian Express reported at 09:03 IST",
+      "title": "What to check before leaving for the airport",
+      "summary": "Air India warned that restrictions on where aircraft can fly could force delays, detours or cancellations on some international services. IndiGo said the restrictions were already affecting parts of its overseas schedule.",
+      "paragraphs": [
+        "Both airlines asked passengers to check their flight before setting out. Air India’s tracker accepts a flight number, booking reference or route. IndiGo also directs travellers to its app. For a connecting trip, look up each leg separately.",
+        "Emirates went further. It temporarily stopped checking in customers for departures from Dubai and asked them to stay away from the airport until further notice. That announcement covered one carrier’s check-in process. It did not say every flight at Dubai had been cancelled."
+      ],
+      "why": "Check the airline’s latest notice as well as the departure time. A revised departure time tells you when the aircraft may leave. A check-in notice tells you whether the airline is accepting passengers.",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Air India, IndiGo and Emirates advisories",
+          "url": "https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/",
+          "dateLabel": "2 Jan 2027 · Published 09:03 IST"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "Statements from both Indian carriers",
+          "url": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+          "dateLabel": "2 Jan 2027 · Earlier coverage and updates"
+        },
+        {
+          "publisher": "Air India",
+          "title": "Check your flight",
+          "url": "https://www.airindia.com/in/en/manage/flight-status.html",
+          "dateLabel": "Live service"
+        },
+        {
+          "publisher": "IndiGo",
+          "title": "Check your flight",
+          "url": "https://www.goindigo.in/check-flight-status.html",
+          "dateLabel": "Live service"
+        }
+      ],
+      "sourceNote": "Both reports quote the same Indian airline statements. The Indian Express also reproduced the Emirates notice. The trackers show changing information. We have no verified count of cancellations."
+    },
+    {
+      "id": "gulf-alerts",
+      "category": "World · Gulf",
+      "timeLabel": "Reports at 09:23 and 09:38 IST",
+      "title": "Saudi Arabia reports five interceptions as Dubai phones light up with warnings",
+      "summary": "Saudi Arabia’s defence ministry said it intercepted five ballistic missiles from Iran headed towards Al Kharj. In Dubai, residents received a warning on their phones that authorities lifted minutes later, The Guardian reported.",
+      "paragraphs": [
+        "Iran’s Revolutionary Guards said they had attacked targets in several Gulf states after renewed US and Israeli strikes on Iran. Kuwait’s military said it was responding to incoming missiles. Qatar also reported an attack.",
+        "The UAE defence ministry attributed sounds heard in the country to air defences. A warning reaching a phone in Dubai establishes where people received an alert. It cannot establish where a missile landed."
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Regional dispatch on the Dubai warning and Saudi statement",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b386e6a8f080826ee1d891c",
+          "dateLabel": "2 Jan 2027 · 03:53 GMT · 09:23 IST"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Defence statements from Saudi Arabia, Kuwait and the UAE",
+          "url": "https://indianexpress.com/article/world/iran-retaliatory-missile-attacks-saudi-arabia-kuwait-qatar-israel-dubai-uae-alerts-11030239/",
+          "dateLabel": "2 Jan 2027 · 09:38 IST"
+        }
+      ],
+      "sourceNote": "Both accounts cite Saudi authorities for the interception count. We could not independently verify that figure, the targets claimed by Iran or damage on the ground."
+    },
+    {
+      "id": "winter-results",
+      "category": "India · Education",
+      "timeLabel": "The Indian Express updated at 09:48 IST",
+      "title": "JKBOSE releases Class 12 Winter Zone results",
+      "summary": "The Jammu and Kashmir Board of School Education has released results for the 2026 Winter Zone Class 12 exams. More than 82,000 candidates sat the exams across Kashmir, Ladakh and the winter areas of Jammu, according to The Indian Express.",
+      "paragraphs": [
+        "The calendar can be confusing. Although the results arrived in January 2027, the exam listing to look for on jkbose.jk.gov.in is Class 12 Annual Regular, Winter Zone 2026. The exams ran from 21 October to 21 November.",
+        "The Indian Express says students need their roll and registration numbers to retrieve the provisional marksheet. Check the name and roll number against the exam paperwork before reviewing the subject marks and qualifying status."
+      ],
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Exam cohort and how to read the provisional marksheet",
+          "url": "https://indianexpress.com/article/education/jkbose-class-12-12th-result-2026-declared-winter-zone-marksheet-download-direct-link-jkbose-jk-gov-in-11030249/",
+          "dateLabel": "2 Jan 2027 · Updated 09:48 IST"
+        },
+        {
+          "publisher": "Daily Excelsior",
+          "title": "Students accessed the board’s results on Saturday morning",
+          "url": "https://www.dailyexcelsior.com/jkbose-class-12th-class-results-declared/",
+          "dateLabel": "2 Jan 2027 · Srinagar"
+        }
+      ],
+      "sourceNote": "Both outlets reported the release. We could not independently load the board portal to verify its current availability. The time above marks the report update, not the moment the results appeared."
+    }
+  ],
+  "published": "2027-01-02T10:07:22+05:30"
+}

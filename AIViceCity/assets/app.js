@@ -124,7 +124,11 @@ async function archive(){
   const raw=searchEl.value.trim().toLowerCase(),kind=kindEl.value;
   // Accept copied homepage and archive labels. Keep both ends of a range.
   const label=raw.match(/^(?:coverage\s*(?:·\s*)?)?(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s*·\s*(\d{2}:\d{2})(?:\s*[–-]\s*(\d{2}:\d{2}))?(?:\s+ist)?$/);
-  const input=!label?raw:label[3]?label[1]+" · "+label[2]+"–"+label[3]:label[1]+" "+label[2];
+  const range=label?.[3] && archiveDate(label[1]);
+  const wholeHour=range && /^([01]\d|2[0-3]):00$/.test(label[2]) &&
+   label[3]===String((Number(label[2].slice(0,2))+1)%24).padStart(2,"0")+":00";
+  // Only collapse a complete one-hour window after checking its end.
+  const input=!label?raw:label[3]&&!wholeHour?label[1]+" · "+label[2]+"–"+label[3]:label[1]+" "+label[2];
   // Keep coverage dates independent of the selected publication month.
   const clock=input.match(/^(?:(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s+)?((?:[01]\d|2[0-3]):[0-5]\d)(?:\s+ist)?$/);
   const day=clock?.[1],q=clock?clock[2]:input;
@@ -137,8 +141,8 @@ async function archive(){
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
    // Offer only a confirmed full-window match. Leave the selected month alone.
-   if(label?.[3] && (kind==="all" || kind==="news")){
-    const other=recent.find(p=>p.kind==="hourly" && p.window?.toLowerCase()===q+" ist");
+   if(wholeHour && range[3] && (kind==="all" || kind==="news")){
+    const other=recent.find(p=>p.kind==="hourly" && matchesArchive(p,day) && matchesArchive(p,q));
     if(other){
      const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
      const published=monthName(other.published);
@@ -149,7 +153,7 @@ async function archive(){
      }
     }
    }
-   if(day && (kind==="all" || kind==="news")){
+   if(day && !empty.children?.length && (kind==="all" || kind==="news")){
     const pair=adjacentEditions(posts,day,q);
     if(pair.length){
      status="0 results · Two nearby bulletins available";
