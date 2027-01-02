@@ -1,0 +1,76 @@
+{
+  "slug": "2027-01-02-06",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T06:00:00+05:30",
+  "windowEnd": "2027-01-02T07:00:00+05:30",
+  "window": "02 Jan 2027 · 06:00–07:00 IST",
+  "title": "Iran’s internet falters as Israel warns of a long campaign",
+  "summary": "A second network monitor recorded severe disruption in Iran. What does the widely reported 8% figure tell families trying to reach someone? Meanwhile, Israeli Prime Minister Gadi Eisenkot warned that the operation could last.",
+  "notice": "Coverage · 02 Jan 2027 · 06:00–07:00 IST. LLM-generated bulletin. The strikes and the first connectivity estimate predate this hour. Times refer to monitoring updates and published reports.",
+  "intro": "If a message to Tehran goes unanswered, is the phone offline or has the network failed? Two monitoring services now show a national disruption, but neither can answer that question for an individual household.",
+  "sections": [
+    {
+      "id": "iran-connectivity",
+      "category": "Technology · Iran",
+      "timeLabel": "Net Surveil updated at 06:49 IST",
+      "title": "What 8% means in Iran’s internet blackout",
+      "summary": "NetBlocks estimated that internet connectivity in Iran fell to 8% of normal levels during renewed US and Israeli strikes. That figure compares network activity with a baseline. It cannot tell us how many people were online.",
+      "paragraphs": [
+        "Iran International reported the NetBlocks reading at 05:24 IST. At 06:49 IST, a separate dashboard, Net Surveil, classified the disruption as a blackout. It cited checks on whether networks responded, changes in outgoing traffic and data from internet providers.",
+        "The two services use different scales. Net Surveil’s blackout rating supports the finding of severe disruption, but it cannot confirm the precise 8% estimate. Comparing the two readings as if they were successive measurements from one instrument would give a misleading picture of how quickly access changed."
+      ],
+      "why": "A national reading cannot establish whether a message reached a particular phone. The timing of the disruption alone also cannot establish who caused it or how long it will last.",
+      "sources": [
+        {
+          "publisher": "Net Surveil",
+          "title": "Iran dashboard and incident record for 2 January",
+          "url": "https://netsurveil.com/country/ir",
+          "dateLabel": "2 Jan 2027 · Updated 01:19 UTC · 06:49 IST"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "Earlier NetBlocks estimate and its baseline",
+          "url": "https://www.iranintl.com/en/202701015485",
+          "dateLabel": "1 Jan 2027 · 23:54 GMT · Background"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Connectivity loss and wider civilian impact",
+          "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+          "dateLabel": "1 Jan 2027 · 20:26 EST · 2 Jan, 06:56 IST"
+        }
+      ],
+      "sourceNote": "Iran International and The Guardian both cite NetBlocks. The dashboard changes over time. Its update time indicates when the data were refreshed, not when the outage began."
+    },
+    {
+      "id": "campaign-duration",
+      "category": "World · Middle East",
+      "timeLabel": "The Guardian live entries at 06:11 and 06:20 IST",
+      "title": "Saudi Arabia calls for a halt as Eisenkot warns the fighting could last",
+      "summary": "Saudi Arabia’s foreign ministry called for an end to the escalation. Israel’s prime minister, Gadi Eisenkot, said the joint operation with the US could take an extended period.",
+      "paragraphs": [
+        "Eisenkot said Israel aimed to weaken Iran’s nuclear and military capabilities over the long term. He also said Washington had concluded that talks with Tehran had gone as far as they could for now. That was his description of the US position.",
+        "The Saudi statement addressed the immediate fighting. It gave no timetable for talks. Iran’s military warned of consequences for the attacks, according to The Guardian."
+      ],
+      "why": "The duration of the campaign remains open. Eisenkot described an objective, but the remarks gave no end date or way to measure how much damage the strikes had done.",
+      "earlierStory": "2027-01-02-05#missile-alerts",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Saudi statement and Eisenkot’s remarks in two live entries",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "dateLabel": "1 Jan 2027 · 19:41 and 19:50 EST · 2 Jan, 06:11 and 06:20 IST"
+        },
+        {
+          "publisher": "ABC News Australia",
+          "title": "Statement from the Israeli prime minister’s office",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "dateLabel": "2 Jan 2027 · Australian live coverage"
+        }
+      ],
+      "sourceNote": "Both reports draw on the Israeli prime minister’s statement. The Guardian attributes the Saudi ministry’s remarks to AFP. We could not independently verify the military effects claimed by either side."
+    }
+  ],
+  "published": "2027-01-02T07:05:23+05:30"
+}

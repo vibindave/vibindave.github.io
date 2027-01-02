@@ -110,6 +110,24 @@ def related_guide(value):
             "Missing guide destination")
     return f'<p><strong>Related explainer</strong> · <a href="../{slug}/#{anchor}">{esc(title)}</a></p>'
 
+def earlier_story(post,value):
+    """Use a verified older bulletin section as context, never as a source."""
+    require(post["kind"]=="hourly" and isinstance(value,str) and value.count("#")==1,
+            "Expected earlier bulletin slug#section")
+    slug,anchor=value.split("#")
+    require(SLUG.fullmatch(slug) and SLUG.fullmatch(anchor),"Invalid earlier story reference")
+    prior=read(ROOT/"_newsroom/content"/(slug+".json"))
+    require(prior and prior.get("kind")=="hourly" and prior.get("slug")==slug
+            and parse(prior["windowEnd"])<=parse(post["windowStart"]) and key(prior)<key(post),
+            "Expected a previously published earlier bulletin")
+    titles=[s["title"] for s in prior["sections"] if s["id"]==anchor]
+    page=ROOT/"posts"/slug/"index.html"
+    require(len(titles)==1 and page.is_file() and
+            page.read_text(encoding="utf-8").count(f'<section id="{anchor}">')==1,
+            "Missing or ambiguous earlier story")
+    return (f'<p><strong>Earlier coverage</strong> · {esc(prior["window"])}<br>'
+            f'<a href="../{slug}/#{anchor}">{esc(titles[0])}</a></p>')
+
 def preview_title(post):
     return ("Satire · Fiction — " if post["kind"]=="satire" else "")+post["title"]
 
@@ -128,6 +146,7 @@ def render(post, path):
         body.extend(f'<p>{esc(p)}</p>' for p in section["paragraphs"])
         if "schedule" in section:body.append(render_schedule(section["schedule"],section.get("scheduleCaption")))
         if section.get("why"): body.append(f'<div class="why"><strong>Why it matters / what to watch</strong>{esc(section["why"])}</div>')
+        if "earlierStory" in section:body.append(earlier_story(post,section["earlierStory"]))
         if "relatedGuide" in section:body.append(related_guide(section["relatedGuide"]))
         if section.get("sources"):
             body.append('<div class="sources"><strong>Sources to check</strong><ul>')

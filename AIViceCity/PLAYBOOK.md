@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.39
+Version: 1.40
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -53,6 +53,8 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 25. For a bulletin published after midnight, verify the visible Published label against datePublished and the time element. Compare the previous day’s coverage date with the archive and RSS. Keep the two dates explicit in newly rendered posts.
 
 26. On headline cards count source links. Explain shared reporting or ownership in the source note when it affects corroboration. For draft prices, distinguish the official summary from reported details and check any example against the correct base.
+
+27. When a follow-up depends on a specific earlier report, add earlierStory to the relevant hourly section as slug#section-id. Fetch the original bulletin JSON and page first. The publisher supplies its title and window. Verify the link with check_story_links.py and inspect the destination. Keep independent source links for every new development. For connectivity stories distinguish the measurement time from the outage onset, and check that different monitors use comparable units before drawing a trend.
 
 ## Improvement backlog
 

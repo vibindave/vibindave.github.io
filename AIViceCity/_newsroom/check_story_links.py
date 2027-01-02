@@ -42,17 +42,28 @@ def main():
         entries.extend(json.loads(archive.read_text(encoding="utf-8"))["entries"])
     # An older edition can point to an explainer in another publication month.
     explainers = {e["path"] for e in entries if e["kind"] == "explainer"}
-    count = guides = 0
+    hourly = {e["path"]: e for e in entries if e["kind"] == "hourly"}
+    count = guides = prior_links = 0
     for entry in entries:
         if entry["kind"] != "hourly":
             continue
         path = entry["path"]
         page = (ROOT / path / "index.html").read_text(encoding="utf-8")
         guides += check_guides(page, path, explainers)
+        marker = "<strong>Earlier coverage</strong>"
+        links = re.findall(re.escape(marker) + r' · ([^<]+)<br><a href="\.\./([a-z0-9-]+)/#([a-z0-9-]+)">', page)
+        if len(links) != page.count(marker):
+            raise ValueError(f"{path} malformed earlier coverage link")
+        for window, slug, anchor in links:
+            prior = hourly.get(f"posts/{slug}/")
+            if (not prior or prior["window"] != unescape(window) or prior["path"] >= path
+                    or not any(s["id"] == anchor for s in prior["stories"])):
+                raise ValueError(f"{path} invalid earlier story {slug}#{anchor}")
+            prior_links += 1
         for story in entry["stories"]:
             check_story(page, story, path)
             count += 1
-    print(f"Verified {count} hourly archive destinations and {guides} related guide links")
+    print(f"Verified {count} hourly archive destinations, {guides} related guide links and {prior_links} earlier coverage link(s)")
 
 
 if __name__ == "__main__":
