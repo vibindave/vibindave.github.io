@@ -23,9 +23,9 @@ function storyCard(s,edition){
 function arrowLink(post,symbol){const a=link(htmlPath(post.path),symbol,"arrow");a.setAttribute("aria-label","Read "+post.title);return a}
 function featureCard(f){const row=make("article","feature"),div=make("div"),label=make("div","label"+(f.kind==="satire"?" satire":""),f.category);const h=make("h3");h.append(link(htmlPath(f.path),f.title));div.append(label,h,make("p","",f.summary));row.append(div,arrowLink(f,"↗"));return row}
 function storyText(s){return [s.title,s.category,s.summary,s.timeLabel].join(" ")}
-// Match scores such as 5-3 and 5–3 without changing displayed punctuation.
+// Match keyboard apostrophes and scores such as 5-3 and 5–3 without changing displayed punctuation.
 function archiveTextIncludes(value,q){
- const normalize=text=>text.toLowerCase().replace(/(\d)\s*[-–−]\s*(?=\d)/g,"$1-");
+ const normalize=text=>text.toLowerCase().replace(/[‘’]/g,"'").replace(/(\d)\s*[-–−]\s*(?=\d)/g,"$1-");
  return normalize(value).includes(normalize(q));
 }
 function storyMatches(story,q){

@@ -1,0 +1,87 @@
+{
+  "slug": "2027-01-02-05",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T05:00:00+05:30",
+  "windowEnd": "2027-01-02T06:00:00+05:30",
+  "window": "02 Jan 2027 · 05:00–06:00 IST",
+  "title": "US and Israel strike Iran again as sirens sound across Israel",
+  "summary": "Israel’s military said it detected missiles launched from Iran. In Washington, Hakeem Jeffries said House Democrats would move early next week to try to end US involvement in the war.",
+  "notice": "Coverage · 02 Jan 2027 · 05:00–06:00 IST. LLM-generated bulletin. Initial reports of the strikes predate this hour. The times below refer to reporting on the missile alerts and the response in Congress.",
+  "intro": "Explosions were reported in Tehran and Mashhad. In Jerusalem, residents heard blasts after alerts told them to take cover. By the end of the hour, the extent of the damage in either country was still unclear.",
+  "sections": [
+    {
+      "id": "missile-alerts",
+      "category": "World · Middle East",
+      "timeLabel": "The Guardian live report at 05:08 IST",
+      "title": "Israel’s missile alerts followed renewed strikes on Iran",
+      "summary": "Sirens sounded across Israel around 1am local time and again about 20 minutes later, The Guardian reported. The Israeli military said it had identified missile launches from Iran towards Israel.",
+      "paragraphs": [
+        "US President Donald Trump said the American attack involved missiles, aircraft and drones. Israel’s military confirmed a joint operation with the US. Iranian state media reported explosions in several cities, including Tehran.",
+        "Reuters reported the sound of interceptions in Israel. The Guardian’s Jerusalem correspondent reported detonations over the city around 1:30am. Those accounts alone cannot tell us how many missiles reached the ground or what they hit."
+      ],
+      "why": "Negotiations had stalled over Iran’s nuclear programme and shipping through the Strait of Hormuz. Trump threatened to strike Iranian energy infrastructure if Iran attacked energy targets in the region. We could not verify any such attack on energy facilities during this reporting window.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live entry on sirens and the Israeli military’s account",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "dateLabel": "1 Jan 2027 · 18:38 EST · 2 Jan, 05:08 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Joint strikes, missile launches and the negotiations over Hormuz",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "dateLabel": "2 Jan 2027 · Corroboration"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Reporting from Jerusalem and accounts from Iranian cities",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "dateLabel": "1 Jan 2027 · Updated 23:53 GMT · 2 Jan, 05:23 IST"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Statements from Washington and reports carried by Iranian state media",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063",
+          "dateLabel": "1 Jan 2027 · Updated 19:12 EST · Live page"
+        }
+      ],
+      "sourceNote": "The two Guardian links share a newsroom. The missile launch account comes from Israel’s military. We have no independently verified casualty total or assessment of damage."
+    },
+    {
+      "id": "house-response",
+      "category": "US · Congress",
+      "timeLabel": "The Guardian published at 05:43 IST",
+      "title": "Jeffries says House Democrats will seek to halt the war",
+      "summary": "Hakeem Jeffries said House Democrats would advance binding legislation early next week. The pledge came just before Democrats were due to take control of Congress.",
+      "paragraphs": [
+        "Senator Chris Van Hollen called for an immediate vote. Senator Chuck Schumer said he had spoken with Secretary of State Marco Rubio and urged an end to the war.",
+        "The distinction matters for timing. Van Hollen was pressing for a vote in the Senate. Jeffries was describing what his party planned to do in the House. Neither statement set a date for a vote in both chambers."
+      ],
+      "why": "The next things to look for are the text of a measure and a scheduled vote. The announcements themselves put no new limits on the strikes.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Jeffries’s timetable and Schumer’s account of his call with Rubio",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+          "dateLabel": "2 Jan 2027 · 00:13 GMT · 05:43 IST"
+        },
+        {
+          "publisher": "Axios",
+          "title": "What House and Senate Democrats said after the strikes",
+          "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+          "dateLabel": "1 Jan 2027 · US date"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Jeffries’s statement on the proposed legislation",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063",
+          "dateLabel": "1 Jan 2027 · Updated 19:12 EST · Live page"
+        }
+      ],
+      "sourceNote": "The reports draw on the lawmakers’ own statements. We could not verify a bill text or a floor vote on this proposal by 06:00 IST."
+    }
+  ],
+  "published": "2027-01-02T06:05:41+05:30"
+}
