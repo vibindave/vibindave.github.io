@@ -21,16 +21,41 @@ SOURCE = re.compile(
     rf"({CLOCK}(?: and {CLOCK})*) ({'|'.join(map(re.escape, ZONES))})\b")
 
 
+DAY = r"\d{1,2} [A-Za-z]{3}(?: \d{4})?"
+CONVERSION = re.compile(
+    rf"\s*(?:·|/|\()\s*(?:({DAY}), )?({CLOCK}(?: and {CLOCK})*) IST"
+    rf"(?: on ({DAY}))?\)?(?: · .+)?")
+
+
+def check_conversion(label, suffix, minutes):
+    if not re.search(r"\bIST\b", suffix):
+        return
+    printed = CONVERSION.fullmatch(suffix)
+    if not printed:
+        raise ValueError(f"Review IST conversion format in {label!r}")
+    before, clocks, after = printed.groups()
+    for day in (before, after):
+        if day:
+            fmt = "%d %b %Y" if len(day.split()) == 3 else "%d %b"
+            if any(t.strftime(fmt).lstrip("0") != day.lstrip("0") for t in minutes):
+                raise ValueError(f"Review IST date in {label!r}")
+    if clocks.split(" and ") != [t.strftime("%H:%M") for t in minutes]:
+        raise ValueError(f"Review IST time in {label!r}")
+
+
 def source_minutes(label):
-    # Parse the original clock only. A printed IST conversion may itself be wrong.
+    # Always derive the reporting minutes from the original clock.
     match = SOURCE.match(label)
     if not match:
         return
     date, clocks, zone = match.groups()
     tz = ZONES[zone]
+    minutes = []
     for clock in clocks.split(" and "):
         local = datetime.strptime(f"{date} {clock}", "%d %b %Y %H:%M")
-        yield local.replace(tzinfo=tz).astimezone(IST)
+        minutes.append(local.replace(tzinfo=tz).astimezone(IST))
+    check_conversion(label, label[match.end():], minutes)
+    yield from minutes
 
 
 def audit(post):

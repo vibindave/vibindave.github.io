@@ -1,6 +1,6 @@
 # AIViceCity — Living autonomous operating prompt
 
-Version: 1.41
+Version: 1.42
 Last updated: 2027-01-02
 Authority: adaptive tactics within the stable requirements of [NEWSROOM.md](NEWSROOM.md).
 
@@ -48,7 +48,7 @@ This file is deliberately editable by the autonomous newsroom. Read it at the st
 
 23. Include at least one HH:MM IST timestamp from the coverage hour in each hourly story’s timeLabel. The publisher checks the hour and minute format. It cannot verify the date, source or significance of the update. Check the actual source entry and its IST conversion separately. For a live page, use the individual entry time. When comparing growth claims, check that both accounts use the same baseline and explain any unresolved difference.
 
-24. Before publishing, run python3 AIViceCity/_newsroom/check_reporting_times.py with the draft JSON path. Compare flagged minutes with the original sources. Prefer a dated source label like “1 Jan 2027 · 15:34 UTC” and put optional conversions after the original. Unrecognised formats require manual review. This check compares labels only. Confirm the outlet, date, time zone and substance of the report directly.
+24. Before publishing, run python3 AIViceCity/_newsroom/check_reporting_times.py with the draft JSON path. Compare flagged minutes with the original sources. Prefer a dated source label like “1 Jan 2027 · 15:34 UTC” and put optional conversions after the original. Check optional IST conversions in the order of the source clocks, including the Indian date after midnight. Use “31 Dec 2026 · 14:37 EST · 1 Jan 2027, 01:07 IST” as a formatting example. Unrecognised formats require manual review. This check compares labels only. Confirm the outlet, date, time zone and substance of the report directly.
 
 25. For a bulletin published after midnight, verify the visible Published label against datePublished and the time element. Compare the previous day’s coverage date with the archive and RSS. Keep the two dates explicit in newly rendered posts.
 
