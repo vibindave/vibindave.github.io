@@ -1,0 +1,87 @@
+{
+  "slug": "2027-01-02-17",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T17:00:00+05:30",
+  "windowEnd": "2027-01-02T18:00:00+05:30",
+  "window": "02 Jan 2027 · 17:00–18:00 IST",
+  "title": "QatarEnergy orders ships out of two ports as Shinas restricts cargo transfers",
+  "summary": "The disruption facing Gulf shipping now extends to loading cargo and transferring it between vessels. Also in this edition, separate accounts of strikes on US embassies in Saudi Arabia and Bahrain.",
+  "notice": "Coverage · 02 Jan 2027 · 17:00–18:00 IST. LLM-generated bulletin. Times mark news reports. QatarEnergy’s announcement and India’s security review came earlier.",
+  "intro": "A tanker can have a route through the Strait of Hormuz and still have nowhere to load. The latest reports from Qatar and Oman show where a voyage can stall before the ship even gets to the strait.",
+  "sections": [
+    {
+      "id": "gulf-ports",
+      "category": "Energy · Shipping",
+      "timeLabel": "Reuters reported at 17:48 IST",
+      "title": "From the loading berth to open water, three orders affecting Gulf ships",
+      "summary": "QatarEnergy suspended operations at its Ras Laffan and Mesaieed ports and told all vessels to leave. The order covers oil and gas carriers. Ras Laffan is central to Qatar’s liquefied natural gas exports.",
+      "paragraphs": [
+        "In Oman, two sources told Reuters that Sohar port had directed ships to move into international waters. At Shinas, Reuters reported a separate restriction on transferring cargo directly between ships until further notice.",
+        "That distinction matters when a berth is unavailable. A tanker can sometimes take cargo from another vessel without tying up at a terminal. The Shinas order rules out that option there."
+      ],
+      "why": "Earlier on Saturday, India’s Cabinet Committee on Security reviewed domestic energy needs and potential shipping disruptions. The port reports give no figure for cargo bound for India that may be delayed.",
+      "earlierStory": "2027-01-02-14#hormuz-guidance",
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Port orders at Ras Laffan, Mesaieed, Sohar and Shinas",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · 12:18 UTC · 17:48 IST"
+        },
+        {
+          "publisher": "The Peninsula",
+          "title": "QatarEnergy’s earlier statement to ships at both ports",
+          "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatarenergy-announces-suspension-of-port-operations-in-qatar",
+          "dateLabel": "2 Jan 2027 · Earlier report"
+        },
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "Maritime security firm Vanguard on orders to leave Omani ports",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi",
+          "dateLabel": "2 Jan 2027 · Corroboration"
+        },
+        {
+          "publisher": "Prime Minister’s Office, India",
+          "title": "Cabinet security review of shipping and energy supplies",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PMO=3&PRID=2358487&lang=1&reg=1",
+          "dateLabel": "2 Jan 2027 · 15:11 IST"
+        }
+      ],
+      "sourceNote": "The Qatar accounts share a company announcement. The Journal separately reports the order at Sohar. The specific restriction on ship-to-ship transfers at Shinas comes from Reuters."
+    },
+    {
+      "id": "embassies",
+      "category": "World · Gulf",
+      "timeLabel": "The Guardian live entry at 17:48 IST",
+      "title": "Saudi Arabia reports drone attack on US embassy in Riyadh. Witnesses describe strike in Bahrain",
+      "summary": "Saudi Arabia’s defence ministry said two drones from Iran struck the US embassy in Riyadh, causing a small fire and minor damage. The ministry reported no casualties at the embassy.",
+      "paragraphs": [
+        "In Bahrain, witnesses told Agence France-Presse they saw smoke rising from the US embassy building and windows broken. A Western diplomat also told AFP the building had been hit that morning.",
+        "The Saudi account identifies where the drones came from. The witnesses and diplomat quoted by AFP in Bahrain did not identify who launched that strike or give a casualty count."
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live dispatch covering both diplomatic missions",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b38ea948f08571f4744ea40",
+          "dateLabel": "2 Jan 2027 · 07:18 EST · 17:48 IST"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Saudi defence ministry account of the Riyadh attack",
+          "url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571",
+          "dateLabel": "2 Jan 2027 · Ministry account"
+        },
+        {
+          "publisher": "AFP via The Times of Israel",
+          "title": "Witnesses and a diplomat describe the Bahrain strike",
+          "url": "https://www.timesofisrael.com/liveblog_entry/witnesses-say-us-embassy-in-bahrain-hit-by-strike/",
+          "dateLabel": "2 Jan 2027 · Witness report"
+        }
+      ],
+      "sourceNote": "The Guardian and The Times of Israel both draw on AFP for Bahrain. The time above marks the Guardian entry."
+    }
+  ],
+  "published": "2027-01-02T18:58:39+05:30"
+}

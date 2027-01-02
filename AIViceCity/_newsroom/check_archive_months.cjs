@@ -35,7 +35,9 @@ document.body = new Element();
 document.activeElement = document.body;
 function fetch(url){
   if(url === "data/catalog.json") return response({archiveMonths:["2026-12","2027-01"],
-    editions:[{...entries("2027-01",1)[0],stories:[{id:"streets",title:"New Year",timeLabel:"Published 23:53 IST"}],window:"31 Dec 2026 · 23:00–00:00 IST"}]});
+    editions:[{...entries("2027-01",1)[0],stories:[{id:"streets",title:"New Year",timeLabel:"Published 23:53 IST"},
+      {id:"second",title:"Second report",timeLabel:"Reported 23:53 IST"},
+      {id:"later",title:"Later report",timeLabel:"Reported 23:54 IST"}],window:"31 Dec 2026 · 23:00–00:00 IST"}]});
   assert.equal(url, "data/archive/"+month.value+".json");
 
   return new Promise(resolve=>queue.push(resolve));
@@ -94,7 +96,9 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   }
   search.value = "31 December 2026 23:53 IST";
   search.input();
-  assert.equal(results.children[0].children[0]?.href,"posts/2027-01-0/#streets");
+  assert.match(count.textContent,/Links available for January 2027/);
+  assert.deepEqual(Array.from(results.children[0].children).filter(n=>n.href).map(n=>n.href),
+    ["posts/2027-01-0/#streets","posts/2027-01-0/#second"]);
   assert.match(results.children[0].children[0].textContent,/23:53 IST/);
   assert.equal(month.value,"2026-12");
   assert.equal(queue.length,0);
