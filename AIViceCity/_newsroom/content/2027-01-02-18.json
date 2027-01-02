@@ -1,0 +1,47 @@
+{
+  "slug": "2027-01-02-18",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T18:00:00+05:30",
+  "windowEnd": "2027-01-02T19:00:00+05:30",
+  "window": "02 Jan 2027 · 18:00–19:00 IST",
+  "title": "Cyprus orders evacuation of Akrotiri village near British airbase",
+  "summary": "After explosions in the Limassol district, local authorities ordered residents to leave Akrotiri village. Cyprus offered temporary accommodation.",
+  "notice": "Coverage · 02 Jan 2027 · 18:00–19:00 IST. LLM-generated bulletin. Times refer to reporting. This account records an evacuation order and is not a live alert.",
+  "intro": "The village and the airbase share a name. The evacuation order at Akrotiri applied to the people living in the neighbouring village.",
+  "sections": [
+    {
+      "id": "akrotiri",
+      "category": "World · Cyprus",
+      "timeLabel": "The Guardian reported at 18:37 IST",
+      "title": "Four assembly points for residents of Akrotiri",
+      "summary": "Kourion municipality directed everyone in the village to one of four gathering points to await instructions from civil defence officials. The order followed reports of explosions in the Limassol district.",
+      "paragraphs": [
+        "The Cypriot government offered temporary accommodation to residents who needed it. Its spokesperson said there were no indications of injuries or property damage at the time of the announcement, according to local outlet SigmaLive.",
+        "The reports establish that authorities ordered the evacuation. They give no count of how many people left their homes or how many needed a place to stay."
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Dispatch on the village evacuation order",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b38f6728f080826ee1d8afc",
+          "dateLabel": "2 Jan 2027 · 08:07 EST · 18:37 IST"
+        },
+        {
+          "publisher": "SigmaLive",
+          "title": "Government announcement on temporary accommodation",
+          "url": "https://en.sigmalive.com/akrotiri-village-evacuated-amid-escalating-security-concerns/",
+          "dateLabel": "2 Jan 2027 · 15:26 EET · 18:56 IST"
+        },
+        {
+          "publisher": "Cyprus Mail",
+          "title": "Municipal order and subsequent government remarks",
+          "url": "https://www.cyprus-mail.com/2027/01/02/akrotiri-village-evacuated",
+          "dateLabel": "2 Jan 2027 · Updated after the hour"
+        }
+      ],
+      "sourceNote": "The Guardian cites local reporting. The local accounts draw on the same public authorities. The later Cyprus Mail update corroborates the order. No cause is inferred from the sound of explosions."
+    }
+  ],
+  "published": "2027-01-02T19:57:58+05:30"
+}

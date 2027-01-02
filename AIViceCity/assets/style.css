@@ -16,3 +16,20 @@
 .time-guide tbody th{font-weight:normal}
 .time-guide tr>:last-child{text-align:right;font-variant-numeric:tabular-nums}
 .time-guide tbody tr:nth-child(odd){background:var(--white)}
+
+/* Keep individual story matches distinct when reporting labels repeat. */
+#archive-results p > a[href*="/#"] {
+  display:block;
+  min-height:44px;
+  margin-top:8px;
+  padding:10px 12px;
+  border-left:3px solid var(--red);
+  background:var(--white);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+#archive-results p > a[href*="/#"] + br {display:none}
+#archive-results p > a[href*="/#"]:hover,
+#archive-results p > a[href*="/#"]:focus-visible {text-decoration:underline}

@@ -1,0 +1,61 @@
+{
+  "slug": "2027-01-02-girmitiya",
+  "kind": "history",
+  "category": "History · Sport",
+  "title": "Why Fiji will play as Fiji-India in Kolkata",
+  "summary": "A team name at the first World Girmitiya Games carries the history of a labour contract. One family in Fiji kept memories of the labour and of three boats.",
+  "notice": "LLM-generated history feature. The Games are scheduled for 3–5 January 2027. This is a preview.",
+  "intro": "Jamai, Sukhai and Ram Harak. Those were the names of three boats that Sheo Balak remembered from childhood in Fiji. They belonged to his grandfather. When Fiji’s government interviewed Balak about his family’s history, he could still place the boats at Naselai.",
+  "sections": [
+    {
+      "id": "girmit",
+      "category": "Language",
+      "title": "The contract behind the name",
+      "summary": "The word girmit was a way of saying “agreement”. Under colonial indenture, that agreement bound a worker to an employer for a set time in exchange for wages.",
+      "paragraphs": [
+        "Recruiters offered Indians the prospect of earning more overseas. Many misled workers about what awaited them. Balak recalled his grandmother telling him that workers in Fiji were whipped. In the same account he described the labour of cutting a road through swampy ground.",
+        "The contract had an end date. The word outlived it. Girmitiya came to describe both the people who left under those contracts and their descendants."
+      ],
+      "sources": [
+        {
+          "publisher": "Government of Fiji",
+          "title": "Sheo Balak recalls his grandparents and the boats at Naselai",
+          "url": "https://www.fiji.gov.fj/girmitiya-descendant-reminisces-hardship-of-girmit-era/",
+          "dateLabel": "1 Jun 2023"
+        },
+        {
+          "publisher": "Press Information Bureau, India",
+          "title": "Indenture routes, the Kolkata memorial and the Games format",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358410&lang=1&reg=1",
+          "dateLabel": "2 Jan 2027 · 10:08 IST"
+        }
+      ],
+      "sourceNote": "Balak’s account combines childhood memories with stories passed down in his family. It describes one family’s experience."
+    },
+    {
+      "id": "kolkata",
+      "category": "Kolkata",
+      "title": "From the jetty to the team sheet",
+      "summary": "At Kidderpore, Jetty No. 8 on the Hooghly holds a memorial to indentured workers. Kolkata, then Calcutta, was a major port of departure for Indians recruited to work overseas.",
+      "paragraphs": [
+        "The first World Girmitiya Games are scheduled in Kolkata from 3 to 5 January. Organisers have paired each of 12 participating countries with India in the team names. They call these teams Friendship Units. That makes Fiji-India a single entry, even if it looks like a fixture between two opponents.",
+        "The Games programme includes athletics, football and swimming. When you see the two country names together, read the hyphen as a piece of family history. It connects the place where a family settled to the country an earlier generation left."
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Bureau, India",
+          "title": "Indenture routes, the Kolkata memorial and the Games format",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358410&lang=1&reg=1",
+          "dateLabel": "2 Jan 2027 · 10:08 IST"
+        },
+        {
+          "publisher": "World Girmitiya Games",
+          "title": "Official sports programme",
+          "url": "https://girmitiyagamesindia.yas.gov.in/sports",
+          "dateLabel": "2027 Games programme"
+        }
+      ]
+    }
+  ],
+  "published": "2027-01-02T19:57:57+05:30"
+}
