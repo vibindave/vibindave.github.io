@@ -34,14 +34,14 @@ function storyMatches(story,q){
  }
  return archiveTextIncludes(storyText(story),q);
 }
-function editionRow(p,query=""){const row=make("article","edition-row");const meta=make("div","edition-date");
+function editionRow(p,query="",storyId=""){const row=make("article","edition-row");const meta=make("div","edition-date");
  if(p.kind==="hourly" && p.window)meta.append(make("div","","Coverage "+p.window));
  meta.append(make("div","","Published "+timestamp(p)));
  if(p.corrected)meta.append(make("strong","","Correction · "+p.corrected));
  const body=make("div");const h=make("h3");h.append(link(htmlPath(p.path),p.title));body.append(h,make("p","",p.summary));
  if(typeof query==="string" && query){
   for(const story of p.stories||[]){
-   if(!story.id || !/^[a-z0-9-]+$/.test(story.id) || !storyMatches(story,query))continue;
+   if(!story.id || !/^[a-z0-9-]+$/.test(story.id) || (storyId ? story.id!==storyId : !storyMatches(story,query)))continue;
    const match=make("p");
    match.append(link(htmlPath(p.path)+"#"+story.id,"Read story → "+story.title+((/^\d{2}:\d{2}$/.test(query)||(story.timeLabel||"").toLowerCase().includes(query))?" · "+story.timeLabel:"")));
    body.append(match);
@@ -71,7 +71,7 @@ async function home(){
    earlier?{...s,timeLabel:[source.window?"Coverage · "+source.window:"Published "+timestamp(source),s.timeLabel].filter(Boolean).join(" · ")}:s,source));
   replace($("#story-grid"),cards.length?cards:[link(htmlPath(latest.path),"Read the quiet-hour desk note","archive-empty")]);
   replace($("#feature-list"),features.length?features.slice(0,4).map(featureCard):[make("p","archive-empty","Features will appear here.")]);
-  $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(editionRow));setText("#feed-status","");
+  $("#edition-list").closest("section").hidden=editions.length===1;replace($("#edition-list"),editions.slice(1,6).map(p=>editionRow(p)));setText("#feed-status","");
  }catch(e){setText("#feed-status","The live catalog could not load. You can still read the edition shown above.");}
 }
 function archiveDate(q){return q.match(/^(0?[1-9]|[12]\d|3[01])\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:\s+(\d{4}))?$/);}
@@ -124,6 +124,14 @@ function archiveQuery(value){
  const name="jan feb mar apr may jun jul aug sep oct nov dec".split(" ")[Number(month)-1];
  return day+" "+name+" "+year+(hour?" "+hour+":00":time?" "+time:"");
 }
+// Only resolve canonical hourly URLs against indexed entries. Never fetch pasted text.
+function hourlyLink(value){
+ const text=value.trim();
+ if(!text.startsWith(SITE))return null;
+ const match=text.slice(SITE.length).match(/^posts\/(\d{4}-\d{2}-\d{2}-(?:[01]\d|2[0-3]))\/(?:#([a-z0-9-]+))?$/);
+ if(!match)return null;
+ return {slug:match[1],path:"posts/"+match[1]+"/",id:match[2]||""};
+}
 async function archive(){
  const monthEl=$("#archive-month"),kindEl=$("#archive-kind"),searchEl=$("#archive-search"),results=$("#archive-results"),prev=$("#prev-page"),next=$("#next-page");
  if(!monthEl)return;
@@ -140,7 +148,10 @@ async function archive(){
  function draw(){
   // A pending or failed request has no searchable dataset.
   if(posts===null)return;
-  const raw=archiveQuery(searchEl.value),kind=kindEl.value;
+  const pasted=hourlyLink(searchEl.value);
+  const raw=archiveQuery(pasted?.slug || searchEl.value),kind=kindEl.value;
+  const matchesLink=p=>!pasted || (p.path===pasted.path &&
+   (!pasted.id || p.stories?.some(s=>s.id===pasted.id)));
   // Accept copied homepage and archive labels. Keep both ends of a range.
   const label=raw.match(/^(?:coverage\s*(?:·\s*)?)?(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s*·\s*(\d{2}:\d{2})(?:\s*[–-]\s*(\d{2}:\d{2}))?(?:\s+ist)?$/);
   const range=label?.[3] && archiveDate(label[1]);
@@ -151,11 +162,11 @@ async function archive(){
   // Keep coverage dates independent of the selected publication month.
   const clock=input.match(/^(?:(\d{1,2}\s+[a-z]+(?:\s+\d{4})?)\s+)?((?:[01]\d|2[0-3]):[0-5]\d)(?:\s+ist)?$/);
   const day=clock?.[1],q=clock?clock[2]:input;
-  const matching=posts.filter(p=>validPost(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&
+  const matching=posts.filter(p=>validPost(p)&&matchesLink(p)&&(kind==="all"||(kind==="news"?["launch","hourly"].includes(p.kind):p.kind===kind))&&
    (!day||matchesArchive(p,day))&&matchesArchive(p,q)).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published));
   const pages=Math.max(1,Math.ceil(matching.length/pageSize));
   page=Math.min(page,pages);
-  const rows=matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q));
+  const rows=matching.slice((page-1)*pageSize,page*pageSize).map(p=>editionRow(p,q,pasted?.id));
   let status=matching.length ? matching.length+" result"+(matching.length===1?"":"s")+" · Page "+page+" of "+pages : "0 results";
   const months=archiveMonthsForDate(archiveDate(day || q));
   const includeNews=kind==="news" || kind==="all";
@@ -168,13 +179,13 @@ async function archive(){
   if(!rows.length){
    const empty=make("p","archive-empty","No posts match. Try changing your filters.");
    // A dated start names the edition. A minute names matching stories only.
-   const other=day && months && includeNews && recent.find(p=>p.kind==="hourly" &&
+   const other=day && months && includeNews && recent.find(p=>matchesLink(p) && p.kind==="hourly" &&
     matchesArchive(p,day) && matchesArchive(p,q.slice(0,2)+":00"));
    if(other){
     const monthName=value=>dateFmt(value,{day:undefined,month:"long",year:"numeric"});
     const published=monthName(other.published);
-    const links=q.endsWith(":00")?[link(htmlPath(other.path),"Read "+other.title+" →")]:
-     (other.stories||[]).filter(s=>storyMatches(s,q) && /^[a-z0-9-]+$/.test(s.id||""))
+    const links=!pasted?.id && q.endsWith(":00")?[link(htmlPath(other.path),"Read "+other.title+" →")]:
+     (other.stories||[]).filter(s=>(pasted?.id ? s.id===pasted.id : storyMatches(s,q)) && /^[a-z0-9-]+$/.test(s.id||""))
       .map(s=>link(htmlPath(other.path)+"#"+s.id,s.title+" · "+s.timeLabel+" →"));
     if(links.length && published!==monthName(monthEl.value+"-15T12:00:00Z")){
      status="0 results this month. "+(links.length===1?"Link":"Links")+" available for "+published+".";
@@ -182,7 +193,7 @@ async function archive(){
      links.forEach((item,index)=>{if(index)empty.append(make("br"));empty.append(item)});
     }
    }
-   if(day && !empty.children?.length && (kind==="all" || kind==="news")){
+   if(!pasted && day && !empty.children?.length && (kind==="all" || kind==="news")){
     const pair=adjacentEditions(posts,day,q);
     if(pair.length){
      status="0 results · Two nearby bulletins available";

@@ -1,0 +1,68 @@
+{
+  "slug": "2027-01-02-20",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "published": "2027-01-02T21:58:24+05:30",
+  "windowStart": "2027-01-02T20:00:00+05:30",
+  "windowEnd": "2027-01-02T21:00:00+05:30",
+  "window": "02 Jan 2027 · 20:00–21:00 IST",
+  "notice": "Coverage · 02 Jan 2027 · 20:00–21:00 IST. LLM-generated bulletin. Times mark reporting, not the strikes or flight cancellations.",
+  "title": "US military reports strikes on more than 1,000 targets in Iran",
+  "summary": "General Dan Caine gave an opening tally for the US operation. In Dubai, a family booked on an overnight flight to Pune struggled to find another way home.",
+  "intro": "Two numbers tell very different parts of this story. One is the US military’s count of targets. The other is a flight number, 6E1484, that a family had counted on to get home.",
+  "sections": [
+    {
+      "id": "caine-briefing",
+      "category": "World · Iran",
+      "timeLabel": "The Guardian reported at 20:49 IST",
+      "title": "What the US target count can tell us",
+      "summary": "General Dan Caine, chairman of the US Joint Chiefs of Staff, said American forces struck more than 1,000 targets in Iran in the opening phase of the campaign.",
+      "paragraphs": [
+        "Caine said the initial aim was to give US aircraft control of the skies by suppressing Iranian missile and air defence systems. He also described strikes on manufacturing and transport infrastructure.",
+        "The distinction between a target and the result of a strike matters here. The tally alone cannot tell us how many facilities were put out of operation, for how long, or what happened to people nearby."
+      ],
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live account of General Caine’s briefing",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b3915658f080826ee1d8bb9",
+          "dateLabel": "2 Jan 2027 · 10:19 EST · 20:49 IST"
+        },
+        {
+          "publisher": "The Wall Street Journal",
+          "title": "Michael R. Gordon on the opening phase of the US strikes",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-resumed-war-on-iran-by-striking-more-than-1-000-targets-in-first-few-hours-qtmhieCM8wABMncWSOMf",
+          "dateLabel": "2 Jan 2027 · Later coverage"
+        }
+      ],
+      "sourceNote": "Both outlets report the same briefing. AIViceCity could not independently verify the military’s count or assess the damage."
+    },
+    {
+      "id": "dubai-pune",
+      "category": "India · Travel",
+      "timeLabel": "India Today updated at 20:03 IST",
+      "title": "A cancelled Dubai–Pune flight leaves a family searching for seats",
+      "summary": "A passenger travelling with a child and an infant said he could not book another flight online after IndiGo cancelled 6E1484 from Dubai to Pune, India Today reported.",
+      "paragraphs": [
+        "The family had been due to leave Dubai on Saturday night and reach Pune at 3:30 am on Sunday, 3 January. The Indian Express reported earlier that Pune airport director Santosh Dhoke had confirmed cancellations in both directions. The other service was 6E1483 from Pune.",
+        "A second traveller in Dubai, booked with Air India, described difficulty reaching customer support. For passengers facing another night away, the immediate question was when they could get a seat. Neither account established a new departure time."
+      ],
+      "earlierStory": "2027-01-02-09#flight-status",
+      "sources": [
+        {
+          "publisher": "India Today",
+          "title": "Travellers describe trying to rebook from Dubai",
+          "url": "https://www.indiatoday.in/amp/lifestyle/travel/story/new-year-holiday-dubai-flight-cancellations-strand-indians-west-asia-conflict-3074007-2027-01-02",
+          "dateLabel": "2 Jan 2027 · 20:03 IST"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Pune airport confirms the two IndiGo cancellations",
+          "url": "https://indianexpress.com/article/cities/pune/pune-dubai-indigo-flights-6e1484-6e1483-cancelled-west-asia-airspace-closures-us-israel-iran-strikes-11030919/",
+          "dateLabel": "2 Jan 2027 · 18:11 IST · Earlier report"
+        }
+      ],
+      "sourceNote": "The airport confirmation covers the cancellations. The individual rebooking accounts come from India Today and do not establish seat availability across airlines."
+    }
+  ]
+}

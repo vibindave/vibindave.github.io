@@ -35,7 +35,7 @@ document.body = new Element();
 document.activeElement = document.body;
 function fetch(url){
   if(url === "data/catalog.json") return response({archiveMonths:["2026-12","2027-01"],
-    editions:[{...entries("2027-01",1)[0],stories:[{id:"streets",title:"New Year",timeLabel:"Published 23:53 IST"},
+    editions:[{...entries("2027-01",1)[0],path:"posts/2026-12-31-23/",stories:[{id:"streets",title:"New Year",timeLabel:"Published 23:53 IST"},
       {id:"second",title:"Second report",timeLabel:"Reported 23:53 IST"},
       {id:"later",title:"Later report",timeLabel:"Reported 23:54 IST"}],window:"31 Dec 2026 · 23:00–00:00 IST"}]});
   assert.equal(url, "data/archive/"+month.value+".json");
@@ -99,21 +99,33 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
     search.input();
     assert.match(count.textContent,/Links available for January 2027/);
     assert.deepEqual(Array.from(results.children[0].children).filter(n=>n.href).map(n=>n.href),
-      ["posts/2027-01-0/#streets","posts/2027-01-0/#second"]);
+      ["posts/2026-12-31-23/#streets","posts/2026-12-31-23/#second"]);
     assert.match(results.children[0].children[0].textContent,/23:53 IST/);
     assert.equal(month.value,"2026-12");
     assert.equal(queue.length,0);
   }
-  for(const query of ["2026-12-31-23","31 December 2026 23:00 IST"]){
+  const url="https://vibindave.github.io/AIViceCity/posts/2026-12-31-23/";
+  search.value=url+"#second";
+  search.input();
+  assert.equal(count.textContent,"0 results this month. Link available for January 2027.");
+  assert.equal(results.children[0].children.length,1);
+  assert.equal(results.children[0].children[0].href,"posts/2026-12-31-23/#second");
+  for(const query of [url+"#missing",url+"#second/extra",url.replace("github.io","example.org")]){
+    search.value=query;
+    search.input();
+    assert.equal(results.children[0].children.filter(n=>n.href).length,0);
+  }
+  assert.equal(queue.length,0);
+  for(const query of [url,"2026-12-31-23","31 December 2026 23:00 IST"]){
     search.value = query;
     search.input();
     assert.match(count.textContent,/January 2027/);
-    assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
+    assert.equal(results.children[0].children[0].href,"posts/2026-12-31-23/");
   }
   search.value = "Coverage · 31 Dec 2026 · 23:00–00:00 IST";
   search.input();
   assert.equal(month.value,"2026-12");
-  assert.equal(results.children[0].children[0].href,"posts/2027-01-0/");
+  assert.equal(results.children[0].children[0].href,"posts/2026-12-31-23/");
   assert.match(results.children[0].textContent,/January 2027/);
   assert.match(count.textContent,/January 2027/);
   field("#archive-kind").value="satire";
@@ -248,13 +260,13 @@ const archive = vm.runInNewContext(app.split("const today=")[0]+"\narchive", {do
   search.input();
   assert.match(count.textContent,/1 result.*January 2027/);
   assert.equal(queue.length,0);
-  search.value="31 Dec 2026 23:00";
+  search.value=url;
   search.input();
   const midnight=results.children[0].children[0].click();
   assert.equal(month.value,"2027-01");
-  queue.shift()(response({entries:[{...entries("2027-01",1)[0],window:"31 Dec 2026 · 23:00–00:00 IST"}]}));
+  queue.shift()(response({entries:[{...entries("2027-01",1)[0],path:"posts/2026-12-31-23/",window:"31 Dec 2026 · 23:00–00:00 IST"}]}));
   await midnight;
-  assert.equal(results.children[0].children.at(-1).href,"posts/2027-01-0/");
+  assert.equal(results.children[0].children.at(-1).href,"posts/2026-12-31-23/");
   search.value="31 December 2026";
   search.input();
   assert.match(count.textContent,/1 result.*December 2026/);

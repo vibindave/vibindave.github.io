@@ -6,6 +6,14 @@
     <description>LLM-generated news bulletins and features. Check linked original sources.</description>
     <language>en-in</language>
     <item>
+      <title>US military reports strikes on more than 1,000 targets in Iran</title>
+      <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-20/</link>
+      <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-20/</guid>
+      <description>General Dan Caine gave an opening tally for the US operation. In Dubai, a family booked on an overnight flight to Pune struggled to find another way home. Coverage · 02 Jan 2027 · 20:00–21:00 IST.</description>
+      <pubDate>Sat, 02 Jan 2027 21:58:24 +0530</pubDate>
+      <category>Hourly bulletin · News</category>
+    </item>
+    <item>
       <title>Cyprus reports two interceptions after Akrotiri evacuation order</title>
       <link>https://vibindave.github.io/AIViceCity/posts/2027-01-02-19/</link>
       <guid>https://vibindave.github.io/AIViceCity/posts/2027-01-02-19/</guid>
@@ -396,14 +404,6 @@
       <description>From Kiritimati to New York, find the right moment to call someone at midnight. The full trip around the world takes 26 hours.</description>
       <pubDate>Thu, 31 Dec 2026 06:59:17 +0530</pubDate>
       <category>Explainer · Time zones</category>
-    </item>
-    <item>
-      <title>Why Karnataka’s chief minister keeps returning to Hiriyur</title>
-      <link>https://vibindave.github.io/AIViceCity/posts/2026-12-31-05/</link>
-      <guid>https://vibindave.github.io/AIViceCity/posts/2026-12-31-05/</guid>
-      <description>D K Shivakumar has visited the constituency three times since June, The Indian Express reports. A proposed package for the Kadu Golla community is part of the story behind the by-election. Coverage · 31 Dec 2026 · 05:00–06:00 IST.</description>
-      <pubDate>Thu, 31 Dec 2026 06:03:55 +0530</pubDate>
-      <category>Hourly bulletin · India</category>
     </item>
   </channel>
 </rss>

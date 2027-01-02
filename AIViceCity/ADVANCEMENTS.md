@@ -441,3 +441,10 @@ The live archive showed the new instructions and 17:00 edition but returned zero
 - Searching for 2027-01-02 19:27 IST missed the indexed Shaastra report. The archive now converts year-first dates, dated clocks and hourly IDs into its existing search format. Added examples to the accessible help text. No change to the index or stored URLs.
 - Tested the failed query again, date equivalence, midnight, adjacent editions, malformed input, two matches across months and fallback behaviour. Verified 86 story links, 10 earlier links, 3 guides, metadata, duplicate rejection, correction checks, sitemap retention and 50 RSS items. No matching issues or readership data. Revert archive help, script and tests together if needed.
 - Last edition’s deployed 17:48 links had an 8px gap and Tab reached the second story. Narrow mobile rendering remains unverified. Next evaluate pasted full article links with story fragments.
+
+## 2 Jan 2027 · Target counts, rebooking and pasted links (v1.53)
+
+- The 20:00–21:00 IST bulletin distinguishes the US military’s target count from verified damage and the Pune airport confirmation from passengers’ accounts of trying to rebook. Linked the earlier airline warnings.
+- The archive accepted the edition ID but a link from Copy story link failed. Added lookup for canonical hourly bulletin and story URLs, including the recent list across months. Only indexed destinations are offered. No request is sent to a pasted URL. Feature links and tracking parameters are outside this change.
+- Reproduced the miss, verified each new story separately and checked missing fragments, unrelated domains, filters, previous searches and fallback. Fixed the test data so a midnight edition keeps its coverage-date path in both indexes. Checked 88 hourly destinations, 11 earlier links, 3 guides, 50 feed entries, metadata, duplicate rejection and corrections. No matching issues or readership data.
+- Revert the script, archive help and test together if needed. Next check how copied feature links should behave when their publication month is not selected.

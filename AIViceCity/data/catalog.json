@@ -2,6 +2,33 @@
   "version": 1,
   "editions": [
     {
+      "title": "US military reports strikes on more than 1,000 targets in Iran",
+      "summary": "General Dan Caine gave an opening tally for the US operation. In Dubai, a family booked on an overnight flight to Pune struggled to find another way home.",
+      "published": "2027-01-02T21:58:24+05:30",
+      "kind": "hourly",
+      "category": "Hourly bulletin · News",
+      "path": "posts/2027-01-02-20/",
+      "window": "02 Jan 2027 · 20:00–21:00 IST",
+      "stories": [
+        {
+          "id": "caine-briefing",
+          "title": "What the US target count can tell us",
+          "summary": "General Dan Caine, chairman of the US Joint Chiefs of Staff, said American forces struck more than 1,000 targets in Iran in the opening phase of the campaign.",
+          "category": "World · Iran",
+          "sourceCount": 2,
+          "timeLabel": "The Guardian reported at 20:49 IST"
+        },
+        {
+          "id": "dubai-pune",
+          "title": "A cancelled Dubai–Pune flight leaves a family searching for seats",
+          "summary": "A passenger travelling with a child and an infant said he could not book another flight online after IndiGo cancelled 6E1484 from Dubai to Pune, India Today reported.",
+          "category": "India · Travel",
+          "sourceCount": 2,
+          "timeLabel": "India Today updated at 20:03 IST"
+        }
+      ]
+    },
+    {
       "title": "Cyprus reports two interceptions after Akrotiri evacuation order",
       "summary": "Cyprus says a third object fell into the sea. In Chennai, IIT Madras has two different closing dates for Shaastra and its public lab visits.",
       "published": "2027-01-02T21:00:07+05:30",
@@ -1154,25 +1181,6 @@
           "category": "Karnataka · Election analysis",
           "sourceCount": 3,
           "timeLabel": "The Indian Express reported at 05:20 IST"
-        }
-      ]
-    },
-    {
-      "title": "Liverpool’s five-goal comeback leaves Emery questioning the red card",
-      "summary": "Aston Villa led 2–0 and lost 5–2. Unai Emery disputed the dismissal of Tyrone Mings, while Liverpool’s Trey Nyoni singled out the goal that settled his side before half-time.",
-      "published": "2026-12-31T05:06:32+05:30",
-      "kind": "hourly",
-      "category": "Hourly bulletin · Sport",
-      "path": "posts/2026-12-31-04/",
-      "window": "31 Dec 2026 · 04:00–05:00 IST",
-      "stories": [
-        {
-          "id": "villa-liverpool",
-          "title": "A red card, then a lifeline in the eighth minute of added time",
-          "summary": "Emery argued that a yellow card would have been enough for Mings. Nyoni said scoring just before the break helped Liverpool regain their composure.",
-          "category": "Sport · Premier League",
-          "sourceCount": 2,
-          "timeLabel": "Reaction reported at 04:12 and 04:30 IST"
         }
       ]
     }
