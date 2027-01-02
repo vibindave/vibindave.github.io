@@ -1,0 +1,76 @@
+{
+  "slug": "2027-01-02-12",
+  "kind": "hourly",
+  "category": "Hourly bulletin · News",
+  "windowStart": "2027-01-02T12:00:00+05:30",
+  "windowEnd": "2027-01-02T13:00:00+05:30",
+  "window": "02 Jan 2027 · 12:00–13:00 IST",
+  "title": "Modi highlights seafarers’ safety ahead of India’s West Asia review",
+  "summary": "India’s Cabinet Committee on Security was due to review the conflict. Separately, the UN nuclear watchdog said it was waiting for a response from Iran after Tehran reported an attack at Fordow.",
+  "notice": "Coverage · 02 Jan 2027 · 12:00–13:00 IST. LLM-generated bulletin. Times refer to published reports. The reported attack on Fordow predates this window.",
+  "intro": "India’s earlier embassy notices addressed people on land. In his response to the renewed fighting, Prime Minister Narendra Modi singled out another group of Indians working in the region, the crews at sea.",
+  "sections": [
+    {
+      "id": "seafarers",
+      "category": "India · Foreign affairs",
+      "timeLabel": "Reports at 12:25 and 12:34 IST",
+      "title": "India plans security review as Modi calls for restraint",
+      "summary": "Modi said protecting Indian citizens across West Asia, including seafarers, was his government’s priority. He was due to chair a meeting of the Cabinet Committee on Security to assess the implications for India and its citizens.",
+      "paragraphs": [
+        "Modi warned that the fighting could disrupt energy supplies and trade beyond the region. He called on the parties to protect civilians and offered India’s help with efforts to restore peace.",
+        "Earlier, India’s missions in Tel Aviv and Tehran had issued separate instructions for citizens in Israel and Iran. Neither of the reports on the planned cabinet review described a new operation to bring crews home."
+      ],
+      "why": "For families waiting to hear from a ship, the next useful details would be which vessels need help and what arrangements have been made. The reports gave no vessel list or timetable.",
+      "earlierStory": "2027-01-02-10#embassy-notices",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Modi’s statement on seafarers and the planned security review",
+          "url": "https://indianexpress.com/article/india/pm-modi-on-indians-sailors-safety-cabinet-security-meeting-west-asia-war-11030469/",
+          "dateLabel": "2 Jan 2027 · Published 12:25 IST"
+        },
+        {
+          "publisher": "The Times of India",
+          "title": "Scope of the Cabinet Committee on Security meeting",
+          "url": "https://timesofindia.indiatimes.com/india/india-stands-ready-to-contribute-to-restoring-peace-pm-modi-urges-restraint-as-middle-east-conflict-flares-up-again-to-hold-security-meeting/articleshow/137241569.cms",
+          "dateLabel": "2 Jan 2027 · 12:34 IST"
+        }
+      ],
+      "sourceNote": "The outlets quote the same statement but differ on the day Modi posted it. The times above date their reports. Neither account establishes the outcome of the meeting."
+    },
+    {
+      "id": "fordow",
+      "category": "World · Nuclear safety",
+      "timeLabel": "The Guardian live entry at 12:09 IST",
+      "title": "IAEA seeks safety information after Iran reports an attack at Fordow",
+      "summary": "The International Atomic Energy Agency said it had asked Iranian authorities for information on nuclear safety and security and was still awaiting a reply at the time of its statement.",
+      "paragraphs": [
+        "Iran’s atomic energy organisation had reported an attack on the Fordow nuclear facility near Qom. It said it saw no risk of radioactive contamination from the attack.",
+        "How could the UN agency know about that statement and still be waiting for an answer? The IAEA said it had seen the Iranian announcement. Its request for information went directly to the authorities. The public announcement and a reply to that request are separate records."
+      ],
+      "why": "The assessment of contamination risk came from Iran. The reports did not provide independent measurements from the site or establish the extent of damage.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Live dispatch on the IAEA request",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations?page=with:block-6b3895898f08571f4744e910",
+          "dateLabel": "2 Jan 2027 · 01:39 EST · 12:09 IST"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "What the IAEA said it had received",
+          "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/",
+          "dateLabel": "2 Jan 2027 · Agency report"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "title": "Earlier statement from Iran’s atomic energy organisation",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-says-its-fordow-nuclear-facility-attacked-in-strike/",
+          "dateLabel": "2 Jan 2027 · Background"
+        }
+      ],
+      "sourceNote": "The Guardian and Reuters relay the same IAEA update. The Iranian statement is the source of the account of the attack. The 12:09 time refers to the live entry."
+    }
+  ],
+  "published": "2027-01-02T13:03:50+05:30"
+}
